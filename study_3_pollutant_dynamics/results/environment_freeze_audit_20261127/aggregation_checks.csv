@@ -1,0 +1,5 @@
+case,co2_score,regional_scores,global_risk
+regional_collapse_without_global,0.0,"(0.8, 0.0, 0.0, 0.0)",0.32000000000000006
+combined_regional_pollution,0.0,"(0.6, 0.6, 0.6, 0.6)",0.66637824
+co2_only_global_collapse,0.65,"(0.0, 0.0, 0.0, 0.0)",0.65
+low_risk_sustainable,0.2,"(0.1, 0.1, 0.1, 0.1)",0.320522752

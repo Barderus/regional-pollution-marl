@@ -1,0 +1,27 @@
+{
+  "experiment": "Threshold-policy Monte Carlo Q initialization",
+  "environment": "Frozen Study 3 v2; adverse external CO2 for demonstrations, training and evaluations",
+  "algorithm": "IQL",
+  "reward_mode": "mixed",
+  "gamma": 0.95,
+  "alpha": 0.2,
+  "episodes_per_training_seed": 1000,
+  "training_seeds": [
+    11,
+    23,
+    37
+  ],
+  "heldout_evaluation_seeds": [
+    100011,
+    100023,
+    100037
+  ],
+  "demonstration_seeds": [
+    200011,
+    200023,
+    200037
+  ],
+  "initialization": "Initialize each demonstrated Q(s,a) to the mean discounted Monte Carlo return-to-go (gamma=.95) across deterministic adverse threshold-policy demonstrations. Unvisited actions stay zero. Reset action_visits counters to zero, preserving the standard learning-rate schedule.",
+  "epsilon_schedule": "Same geometric 1.0 to 0.05 schedule over 1,000 global training episodes.",
+  "training": "Adverse condition only; same observation encoder, discrete action set, reward and training budget as direct-adverse IQL control."
+}

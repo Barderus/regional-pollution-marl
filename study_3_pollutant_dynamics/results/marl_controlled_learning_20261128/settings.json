@@ -1,0 +1,54 @@
+{
+  "environment": "Study 3 v2 frozen; local reference, external CO2 adverse, 40-year episodes",
+  "algorithm": "IQL only",
+  "reward_mode": "mixed",
+  "episodes_per_run": 1000,
+  "training_seeds": [
+    11,
+    23,
+    37
+  ],
+  "heldout_evaluation_seeds": [
+    100011,
+    100023,
+    100037
+  ],
+  "conditions": {
+    "control_gamma_095": {
+      "gamma": 0.95,
+      "reward": "original",
+      "epsilon": "standard"
+    },
+    "gamma_098": {
+      "gamma": 0.98,
+      "reward": "original",
+      "epsilon": "standard"
+    },
+    "gamma_099": {
+      "gamma": 0.99,
+      "reward": "original",
+      "epsilon": "standard"
+    },
+    "risk_level_010": {
+      "gamma": 0.95,
+      "reward": "persistent_risk",
+      "epsilon": "standard"
+    },
+    "exploration_extended": {
+      "gamma": 0.95,
+      "reward": "original",
+      "epsilon": "extended"
+    }
+  },
+  "reward_coefficients": {
+    "pollution_weight": 1.0,
+    "mixed_local_weight": 0.7,
+    "regional_collapse_penalty": 10.0,
+    "global_collapse_penalty": 20.0
+  },
+  "persistent_risk_weight": 0.1,
+  "persistent_risk_definition": "Original mixed reward plus -0.10*next regional risk (local component) and -0.10*next global risk (global component); on global collapse, carry terminal risk levels through the unelapsed 40-year horizon using gamma-discounted tail annuity.",
+  "extended_exploration_schedule": "Follow standard exponential schedule until epsilon reaches 0.5 around episode 232; hold at 0.5 through episode 500; geometrically decay from 0.5 to 0.05 over episodes 501-1000.",
+  "control_reproduction": "Instrumented control Q tables must exactly match the saved 1,000-episode IQL mixed control before proceeding.",
+  "action_selection_logging": "Per-action exploration/exploitation counts by 100-episode block, region, action, and source."
+}

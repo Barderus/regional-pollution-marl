@@ -1,0 +1,55 @@
+{
+  "environment": "Study 3 v2 frozen; local reference, 40-year episodes; final policy evaluation always adverse CO2",
+  "algorithm": "Independent tabular Q-learning (IQL)",
+  "reward_mode": "mixed",
+  "gamma": 0.95,
+  "alpha": 0.2,
+  "total_episodes_per_approach_seed": 1000,
+  "training_seeds": [
+    11,
+    23,
+    37
+  ],
+  "heldout_evaluation_seeds": [
+    100011,
+    100023,
+    100037
+  ],
+  "approaches": {
+    "direct_adverse": [
+      {
+        "co2_condition": "adverse",
+        "episodes": 1000
+      }
+    ],
+    "progressive_favorable_reference_adverse": [
+      {
+        "co2_condition": "favorable",
+        "episodes": 333
+      },
+      {
+        "co2_condition": "reference",
+        "episodes": 333
+      },
+      {
+        "co2_condition": "adverse",
+        "episodes": 334
+      }
+    ],
+    "reference_then_adverse": [
+      {
+        "co2_condition": "reference",
+        "episodes": 500
+      },
+      {
+        "co2_condition": "adverse",
+        "episodes": 500
+      }
+    ]
+  },
+  "epsilon": "same geometric schedule 1.0 to 0.05 over global episode index 1..1000; never reset at stages",
+  "same_state_encoder_action_space_reward_learning_rate_and_gamma": true,
+  "environment_dynamics_modified": false,
+  "evaluation": "Greedy policy evaluated under adverse external CO2 after each stage and at final stage; same paired held-out seed.",
+  "caveat": "Small three-seed exploratory comparison; intermediate checkpoint evaluations are repeated measures, not independent seeds."
+}

@@ -1,0 +1,600 @@
+{
+  "environment_version": "Study3IntegratedEnvironmentV2",
+  "primary_local_pollution_scenario": "reference",
+  "primary_external_co2_condition": "adverse",
+  "episode_years": 40,
+  "initial_CO2_ppm": 425.62,
+  "regional_reference_CO2_gt_year": {
+    "Northeast": 0.5956,
+    "Midwest": 1.1551,
+    "South": 2.127,
+    "West": 0.9074
+  },
+  "synthetic_external_keyframes_gt_year": {
+    "favorable": [
+      [
+        0,
+        38.2808
+      ],
+      [
+        40,
+        0.0
+      ],
+      [
+        200,
+        0.0
+      ]
+    ],
+    "reference": [
+      [
+        0,
+        38.2808
+      ],
+      [
+        40,
+        25.0
+      ],
+      [
+        100,
+        10.0
+      ],
+      [
+        200,
+        0.0
+      ]
+    ],
+    "adverse": [
+      [
+        0,
+        38.2808
+      ],
+      [
+        40,
+        38.2808
+      ],
+      [
+        100,
+        25.0
+      ],
+      [
+        200,
+        0.0
+      ]
+    ],
+    "extreme": [
+      [
+        0,
+        38.2808
+      ],
+      [
+        200,
+        38.2808
+      ]
+    ]
+  },
+  "primary_external_annual_path_gt_year": [
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.2808,
+    38.05945333333333,
+    37.83810666666667,
+    37.61676,
+    37.39541333333333,
+    37.17406666666667,
+    36.95272,
+    36.73137333333333,
+    36.51002666666667,
+    36.28868,
+    36.06733333333333,
+    35.84598666666667,
+    35.62464,
+    35.40329333333333,
+    35.18194666666667,
+    34.9606,
+    34.73925333333333,
+    34.51790666666667,
+    34.29656,
+    34.07521333333333,
+    33.85386666666667,
+    33.63252,
+    33.41117333333333,
+    33.18982666666667,
+    32.96848,
+    32.74713333333333,
+    32.52578666666667,
+    32.30444,
+    32.08309333333333,
+    31.861746666666665,
+    31.6404,
+    31.41905333333333,
+    31.197706666666665,
+    30.97636,
+    30.755013333333334,
+    30.533666666666665,
+    30.31232,
+    30.09097333333333,
+    29.86962666666667,
+    29.64828,
+    29.426933333333334,
+    29.20558666666667,
+    28.98424,
+    28.76289333333333,
+    28.54154666666667,
+    28.3202,
+    28.09885333333333,
+    27.87750666666667,
+    27.65616,
+    27.43481333333333,
+    27.213466666666665,
+    26.99212,
+    26.77077333333333,
+    26.54942666666667,
+    26.32808,
+    26.106733333333334,
+    25.88538666666667,
+    25.66404,
+    25.44269333333333,
+    25.22134666666667,
+    25.0,
+    24.75,
+    24.5,
+    24.25,
+    24.0,
+    23.75,
+    23.5,
+    23.25,
+    23.0,
+    22.75,
+    22.5,
+    22.25,
+    22.0,
+    21.75,
+    21.5,
+    21.25,
+    21.0,
+    20.75,
+    20.5,
+    20.25,
+    20.0,
+    19.75,
+    19.5,
+    19.25,
+    19.0,
+    18.75,
+    18.5,
+    18.25,
+    18.0,
+    17.75,
+    17.5,
+    17.25,
+    17.0,
+    16.75,
+    16.5,
+    16.25,
+    16.0,
+    15.75,
+    15.5,
+    15.25,
+    15.0,
+    14.75,
+    14.5,
+    14.25,
+    14.0,
+    13.75,
+    13.5,
+    13.25,
+    13.0,
+    12.75,
+    12.5,
+    12.25,
+    12.0,
+    11.75,
+    11.5,
+    11.249999999999998,
+    10.999999999999998,
+    10.750000000000002,
+    10.500000000000002,
+    10.25,
+    10.0,
+    9.75,
+    9.5,
+    9.25,
+    9.0,
+    8.75,
+    8.5,
+    8.25,
+    8.0,
+    7.75,
+    7.5,
+    7.25,
+    7.0,
+    6.75,
+    6.5,
+    6.25,
+    6.0,
+    5.75,
+    5.5,
+    5.25,
+    5.0,
+    4.75,
+    4.5,
+    4.25,
+    4.0,
+    3.75,
+    3.5,
+    3.25,
+    3.0,
+    2.75,
+    2.5,
+    2.25,
+    2.0,
+    1.75,
+    1.5,
+    1.25,
+    1.0,
+    0.75,
+    0.5,
+    0.25,
+    0.0
+  ],
+  "global_aggregation_weights": [
+    0.4,
+    0.4,
+    0.4,
+    0.4
+  ],
+  "global_critical_threshold": 0.65,
+  "regional_critical_threshold": 0.75,
+  "regional_aggregation": "noisy_or",
+  "global_aggregation": "noisy_or",
+  "catastrophe_probability_per_episode": 0.01,
+  "v2_candidate_parameters": {
+    "regional_aggregation": "noisy_or",
+    "regional_aggregation_weights": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "regional_aggregation_power": 2.0,
+    "global_aggregation": "noisy_or",
+    "global_aggregation_region_weights": [
+      0.4,
+      0.4,
+      0.4,
+      0.4
+    ],
+    "global_aggregation_power": 2.0,
+    "severity_score_knots": {
+      "PM2.5": [
+        [
+          5.0,
+          0.0
+        ],
+        [
+          9.0,
+          0.2
+        ],
+        [
+          15.0,
+          0.45
+        ],
+        [
+          35.0,
+          0.75
+        ],
+        [
+          70.0,
+          1.0
+        ]
+      ],
+      "CO2": [
+        [
+          350.0,
+          0.0
+        ],
+        [
+          420.0,
+          0.2
+        ],
+        [
+          560.0,
+          0.45
+        ],
+        [
+          840.0,
+          0.75
+        ],
+        [
+          1680.0,
+          1.0
+        ]
+      ],
+      "Nitrate-N": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          3.0,
+          0.2
+        ],
+        [
+          10.0,
+          0.45
+        ],
+        [
+          30.0,
+          0.75
+        ],
+        [
+          60.0,
+          1.0
+        ]
+      ],
+      "Lead": [
+        [
+          18.1,
+          0.0
+        ],
+        [
+          44.5,
+          0.2
+        ],
+        [
+          200.0,
+          0.45
+        ],
+        [
+          600.0,
+          0.75
+        ],
+        [
+          1200.0,
+          1.0
+        ]
+      ]
+    },
+    "regional_critical_threshold": 0.75,
+    "global_critical_threshold": 0.65,
+    "collapse_base_years": 6,
+    "collapse_minimum_years": 1,
+    "countdown_shortening_years_per_damage": 1,
+    "countdown_hysteresis": 0.02,
+    "extreme_accelerates_countdown": false,
+    "growth_damage_weights": {
+      "PM2.5": 0.25,
+      "CO2": 0.25,
+      "Nitrate-N": 0.25,
+      "Lead": 0.25
+    },
+    "exposure_response_years": {
+      "PM2.5": 0.0,
+      "CO2": 10.0,
+      "Nitrate-N": 0.0,
+      "Lead": 5.0
+    },
+    "minimum_development_productivity": 0.25,
+    "edi_regression_coefficient": 8.0,
+    "edi_regression_threshold": 0.75,
+    "sector_investment_share_shift": 0.1,
+    "sector_cost_reference": 25.0,
+    "sector_cost_curvature": 1.0,
+    "sector_growth_contribution_edi_points": {
+      "Agriculture": 1.0,
+      "Manufacturing": 1.0,
+      "Energy": 1.0,
+      "Technology": 1.0,
+      "Services": 1.0
+    },
+    "sector_flow_compression": 0.25,
+    "sector_missing_intensity_multipliers": {
+      "Nitrate-N": {
+        "Agriculture": 1.0,
+        "Manufacturing": 1.0,
+        "Energy": 1.0,
+        "Technology": 1.0
+      },
+      "Lead": {
+        "Agriculture": 1.0,
+        "Technology": 1.0
+      }
+    },
+    "sector_emission_activity_elasticity": 0.8,
+    "mitigation_projects": {
+      "prevention": {
+        "PM2.5": {
+          "cost": 15.0,
+          "emissions_reduction_fraction": 0.25,
+          "delay_years": 1,
+          "persistence_years": 5
+        },
+        "CO2": {
+          "cost": 40.0,
+          "emissions_reduction_fraction": 0.15,
+          "delay_years": 1,
+          "persistence_years": 5
+        },
+        "Nitrate-N": {
+          "cost": 15.0,
+          "emissions_reduction_fraction": 0.2,
+          "delay_years": 1,
+          "persistence_years": 5
+        },
+        "Lead": {
+          "cost": 10.0,
+          "emissions_reduction_fraction": 0.25,
+          "delay_years": 1,
+          "persistence_years": 5
+        }
+      },
+      "cleanup": {
+        "CO2": {
+          "cost": 45.0,
+          "capacity_fraction_reference_emissions": 0.005,
+          "delay_years": 3,
+          "persistence_years": 10
+        },
+        "Nitrate-N": {
+          "cost": 25.0,
+          "capacity_fraction_initial_stock": 0.05,
+          "delay_years": 2,
+          "persistence_years": 5
+        },
+        "Lead": {
+          "cost": 30.0,
+          "capacity_fraction_initial_stock": 0.005,
+          "delay_years": 3,
+          "persistence_years": 10
+        }
+      },
+      "containment": {
+        "Lead": {
+          "cost": 20.0,
+          "mobile_fraction_multiplier": 0.5,
+          "delay_years": 2,
+          "persistence_years": 10
+        }
+      }
+    },
+    "prevention_fraction_cap": 0.75,
+    "project_purchase_frequency_years": 5,
+    "initial_dpi": 0.0,
+    "dpi_annual_decay_fraction": 0.05,
+    "dpi_investment_tiers": [
+      [
+        5.0,
+        10.0
+      ],
+      [
+        15.0,
+        30.0
+      ]
+    ],
+    "dpi_saturation_constant": 40.0,
+    "hazard_preparedness_effectiveness": {
+      "Drought": 0.25,
+      "Flood": 0.45,
+      "Hurricane": 0.45,
+      "Tornado": 0.35,
+      "Wildfire": 0.4,
+      "Winter storm": 0.3,
+      "Earthquake": 0.4,
+      "Tsunami": 0.35,
+      "Volcanic eruption": 0.2
+    },
+    "residual_emissions_fraction": {
+      "PM2.5": 0.25,
+      "CO2": 0.25,
+      "Nitrate-N": 0.25,
+      "Lead": 0.25
+    },
+    "catastrophe_probability_per_episode": 0.01,
+    "catastrophe_weather_mix_fraction": 0.9,
+    "catastrophe_geophysical_type_weights": {
+      "Earthquake": 0.3333333333333333,
+      "Tsunami": 0.3333333333333333,
+      "Volcanic eruption": 0.3333333333333333
+    },
+    "catastrophe_region_pseudocount": 0.5,
+    "catastrophe_severity_weights": {
+      "low": 0.5,
+      "moderate": 0.35,
+      "high": 0.15
+    },
+    "catastrophe_footprint_expansion_probabilities": {
+      "Drought": 0.35,
+      "Flood": 0.2,
+      "Hurricane": 0.35,
+      "Tornado": 0.05,
+      "Wildfire": 0.15,
+      "Winter storm": 0.2,
+      "Earthquake": 0.1,
+      "Tsunami": 0.05,
+      "Volcanic eruption": 0.05
+    },
+    "catastrophe_flow_multiplier_overrides": {},
+    "catastrophe_production_disruption": {
+      "low": 0.05,
+      "moderate": 0.15,
+      "high": 0.3
+    },
+    "catastrophe_recovery_years": {
+      "low": 1,
+      "moderate": 2,
+      "high": 3
+    },
+    "catastrophe_edi_loss": {
+      "low": 1.0,
+      "moderate": 3.0,
+      "high": 6.0
+    },
+    "catastrophe_denitrification_multiplier": 0.75
+  },
+  "regional_economic_initialization": [
+    {
+      "region": "Northeast",
+      "initial_edi": 70.0,
+      "initial_currency": 700.0,
+      "annual_income": 65.0,
+      "annual_income_growth_rate": 0.015
+    },
+    {
+      "region": "Midwest",
+      "initial_edi": 60.0,
+      "initial_currency": 550.0,
+      "annual_income": 55.0,
+      "annual_income_growth_rate": 0.012
+    },
+    {
+      "region": "South",
+      "initial_edi": 55.0,
+      "initial_currency": 450.0,
+      "annual_income": 50.0,
+      "annual_income_growth_rate": 0.02
+    },
+    {
+      "region": "West",
+      "initial_edi": 75.0,
+      "initial_currency": 800.0,
+      "annual_income": 75.0,
+      "annual_income_growth_rate": 0.018
+    }
+  ]
+}

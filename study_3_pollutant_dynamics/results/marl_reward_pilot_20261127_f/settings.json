@@ -1,0 +1,74 @@
+{
+  "environment_version": "v2",
+  "primary_external_condition": "adverse",
+  "scenario_key": "high",
+  "episode_years": 40,
+  "training_episodes": 3,
+  "training_seeds": [
+    11
+  ],
+  "evaluation_seed_rule": "100000 + training seed",
+  "reward_coefficients": {
+    "pollution_weight": 1.0,
+    "mixed_local_weight": 0.7,
+    "regional_collapse_penalty": 10.0,
+    "global_collapse_penalty": 20.0
+  },
+  "reward_equations": {
+    "local_i": "dEDI_i - 1.0*dRegionalRisk_i - 10*newRegionalCollapse_i - 20*globalCollapse",
+    "global": "mean_i(local_i) - 1.0*dGlobalRisk; local_i includes both collapse penalties",
+    "mixed_i": "0.7*local_i + 0.3*global"
+  },
+  "iql": {
+    "learning_rate": 0.2,
+    "discount_factor": 0.95,
+    "epsilon_start": 1.0,
+    "epsilon_minimum": 0.05,
+    "epsilon_decay": 0.3684031498640387
+  },
+  "idqn": {
+    "learning_rate": 0.001,
+    "discount_factor": 0.95,
+    "epsilon_start": 1.0,
+    "epsilon_minimum": 0.05,
+    "epsilon_decay": 0.3684031498640387,
+    "replay_buffer_size": 20000,
+    "batch_size": 64,
+    "learning_starts": 256,
+    "train_frequency": 4,
+    "target_update_frequency": 250,
+    "hidden_size": 128
+  },
+  "action_names": [
+    "maintain",
+    "develop_Agriculture",
+    "develop_Manufacturing",
+    "develop_Energy",
+    "develop_Technology",
+    "develop_Services",
+    "mitigate_prevention",
+    "mitigate_cleanup",
+    "mitigate_containment",
+    "mitigate_balanced",
+    "prepare_small",
+    "prepare_large",
+    "assist_Northeast_small",
+    "assist_Northeast_large",
+    "assist_Midwest_small",
+    "assist_Midwest_large",
+    "assist_South_small",
+    "assist_South_large",
+    "assist_West_small",
+    "assist_West_large"
+  ],
+  "observation": {
+    "IQL": "discretized ordered bins",
+    "IDQN": "continuous numerical features scaled by final feature edge and clipped to [0,2]"
+  },
+  "training_and_evaluation_seeds_separate": true,
+  "limitations": [
+    "Short training budget; do not infer convergence.",
+    "Single held-out deterministic evaluation seed per training seed.",
+    "No PPO or other algorithms are trained."
+  ]
+}

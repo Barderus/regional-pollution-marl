@@ -9,13 +9,20 @@ import os
 from datetime import datetime
 
 from study_3_pollutant_dynamics.agents import TabularQLearner
+from study_3_pollutant_dynamics.config import EnvironmentConfig
 from study_3_pollutant_dynamics.policy_evaluation import run_fixed_policy_episode
 from study_3_pollutant_dynamics.rl_experiments import (_make_environment, evaluate_agent_policy,
                                                        make_state_encoder, summarize_episode_metrics,
+                                                       summarize_v2_episode_metrics,
                                                        train_agents_across_scenarios, train_agents_with_checkpoints)
 from study_3_pollutant_dynamics.rl_formulation import (ACTION_NAMES, STATE_BIN_EDGES, build_no_action_reference,
                                                        decode_actions, make_reward_function)
 from study_3_pollutant_dynamics.train import load_q_table, save_q_table
+from study_3_pollutant_dynamics.integrated_environment_v2 import Study3IntegratedEnvironmentV2
+from study_3_pollutant_dynamics.scenario_parameters import get_parameters
+from study_3_pollutant_dynamics.rl_formulation_v2 import (ACTION_NAMES_V2, STATE_BIN_EDGES_V2,
+                                                         decode_actions_v2, make_reward_function_v2,
+                                                         make_state_encoder_v2, encode_dqn_observation_v2)
 
 
 RUNS_DIRECTORY = "../results/cli_runs"
@@ -72,6 +79,8 @@ def choose_integer(prompt, default, minimum=1):
 
 
 def choose_training_settings():
+    environment_choice = choose_option("Environment version:", {"1": "Current Study 3 baseline",
+                                                                 "2": "Environmental redesign v2"}, "1")
     algorithm_choice = choose_option("Available algorithms:", {"1": "Independent tabular Q-Learning",
                                                                 "2": "Independent Deep Q-Network (DQN)",
                                                                 "3": "Independent Proximal Policy Optimization (PPO)"}, "1")
@@ -81,6 +90,7 @@ def choose_training_settings():
                                                                "3": "Low pollution only",
                                                                "4": "High pollution only"}, "1")
     reward_mode = REWARD_MODES[int(reward_choice) - 1]
+    environment_version = "legacy" if environment_choice == "1" else "v2"
     algorithm_name = "independent_tabular_q_learning"
     learning_rate = LEARNING_RATE
 
@@ -97,7 +107,8 @@ def choose_training_settings():
         scenario_by_choice = {"2": "reference", "3": "low", "4": "high"}
         training_scenarios = [scenario_by_choice[scenario_choice]]
 
-    settings = {"algorithm": algorithm_name, "reward_mode": reward_mode,
+    settings = {"algorithm": algorithm_name, "environment_version": environment_version,
+                "reward_mode": reward_mode,
                 "training_scenarios": training_scenarios,
                 "training_episodes": choose_integer("Training episodes", 1000),
                 "training_seed": choose_integer("Training seed", 11, 0),
@@ -112,8 +123,13 @@ def choose_training_settings():
         settings.update(PPO_SETTINGS)
 
     settings["epsilon_decay"] = (EPSILON_MINIMUM / EPSILON_START) ** (1 / settings["training_episodes"])
-    settings["state_bin_edges"] = STATE_BIN_EDGES
-    settings["action_names"] = ACTION_NAMES
+    settings["state_bin_edges"] = STATE_BIN_EDGES if environment_version == "legacy" else STATE_BIN_EDGES_V2
+    settings["action_names"] = ACTION_NAMES if environment_version == "legacy" else ACTION_NAMES_V2
+    if environment_version == "v2":
+        settings["v2_reward_coefficients"] = {"pollution_weight": 1.0, "mixed_local_weight": 0.7,
+                                              "regional_collapse_penalty": 10.0,
+                                              "global_collapse_penalty": 20.0,
+                                              "classification": "provisional candidates; not selected coefficients"}
     settings["algorithm_menu_choice"] = algorithm_choice
     return settings
 
@@ -132,6 +148,8 @@ def show_training_progress(row, total_episodes, default_scenario="mixed sampled"
 
 
 def train_selected_model(settings):
+    if settings.get("environment_version", "legacy") == "v2" and settings["algorithm"] == "independent_tabular_q_learning":
+        return train_v2_tabular_model(settings)
     if settings["algorithm"] == "independent_dqn":
         return train_dqn_model(settings)
     if settings["algorithm"] == "independent_ppo":
@@ -179,20 +197,67 @@ def train_selected_model(settings):
     return agents, history
 
 
-def train_dqn_model(settings):
-    from study_3_pollutant_dynamics.dqn_training import train_dqn_agents
+def _make_environment_v2(pollution_scenario, settings):
+    local_scenario = settings.get("local_pollution_scenario", pollution_scenario)
+    parameters = get_parameters(scenarios={"pm25": local_scenario, "co2": local_scenario,
+                                          "nitrate": local_scenario, "lead": local_scenario},
+                                episode_steps=settings["episode_years"],
+                                co2_external_condition=settings.get("co2_external_condition"))
+    config = EnvironmentConfig(parameters)
+    environment = Study3IntegratedEnvironmentV2(
+        config, income_retention_fraction=settings["income_retention_fraction"],
+        starting_currency_multiplier=1.0,
+    )
+    return config, environment
 
+
+def _make_training_context(settings):
     environments = {}
     reward_functions = {}
-
     for scenario in settings["training_scenarios"]:
-        config, environment = _make_environment(scenario, settings["episode_years"], 1.0,
-                                                settings["income_retention_fraction"],
-                                                settings["development_cost_shape"])
+        if settings.get("environment_version", "legacy") == "v2":
+            _, environment = _make_environment_v2(scenario, settings)
+            reward_function = make_reward_function_v2(
+                settings["reward_mode"], **{key: value for key, value in settings["v2_reward_coefficients"].items()
+                                             if key != "classification"})
+        else:
+            config, environment = _make_environment(scenario, settings["episode_years"], 1.0,
+                                                    settings["income_retention_fraction"],
+                                                    settings["development_cost_shape"])
+            reference_states = build_no_action_reference(
+                config, income_retention_fraction=settings["income_retention_fraction"])
+            reward_function = make_reward_function(settings["reward_mode"], reference_states)
         environments[scenario] = environment
-        reference_states = build_no_action_reference(config,
-                                                     income_retention_fraction=settings["income_retention_fraction"])
-        reward_functions[scenario] = make_reward_function(settings["reward_mode"], reference_states)
+        reward_functions[scenario] = reward_function
+    return environments, reward_functions
+
+
+def train_v2_tabular_model(settings):
+    environments, reward_functions = _make_training_context(settings)
+    state_encoder = make_state_encoder_v2(settings["state_bin_edges"])
+    checkpoints = [settings["training_episodes"]]
+    if len(environments) == 1:
+        scenario = next(iter(environments))
+        checkpoint_agents, history = train_agents_with_checkpoints(
+            environments[scenario], len(ACTION_NAMES_V2), settings["training_seed"], checkpoints,
+            state_encoder, decode_actions_v2, reward_functions[scenario], settings["learning_rate"],
+            settings["discount_factor"], settings["epsilon_start"], settings["epsilon_decay"],
+            settings["epsilon_minimum"], lambda row, total: show_training_progress(row, total, scenario),
+        )
+    else:
+        checkpoint_agents, history = train_agents_across_scenarios(
+            environments, len(ACTION_NAMES_V2), settings["training_seed"], checkpoints,
+            state_encoder, decode_actions_v2, reward_functions, settings["learning_rate"],
+            settings["discount_factor"], settings["epsilon_start"], settings["epsilon_decay"],
+            settings["epsilon_minimum"], lambda row, total: show_training_progress(row, total),
+        )
+    print()
+    return checkpoint_agents[settings["training_episodes"]], history
+
+
+def train_dqn_model(settings):
+    from study_3_pollutant_dynamics.dqn_training import train_dqn_agents
+    environments, reward_functions = _make_training_context(settings)
 
     training_options = {"learning_rate": settings["learning_rate"],
                         "discount_factor": settings["discount_factor"],
@@ -214,17 +279,7 @@ def train_dqn_model(settings):
 
 def train_ppo_model(settings):
     from study_3_pollutant_dynamics.ppo_training import train_ppo_agents
-
-    environments = {}
-    reward_functions = {}
-    for scenario in settings["training_scenarios"]:
-        config, environment = _make_environment(scenario, settings["episode_years"], 1.0,
-                                                settings["income_retention_fraction"],
-                                                settings["development_cost_shape"])
-        environments[scenario] = environment
-        reference_states = build_no_action_reference(config,
-                                                     income_retention_fraction=settings["income_retention_fraction"])
-        reward_functions[scenario] = make_reward_function(settings["reward_mode"], reference_states)
+    environments, reward_functions = _make_training_context(settings)
 
     training_options = {key: settings[key] for key in PPO_SETTINGS}
     training_options["progress_callback"] = show_training_progress
@@ -295,7 +350,8 @@ def summarize_training(settings, agents, history, run_directory):
 
     for region, agent in enumerate(agents):
         if settings["algorithm"] in ("independent_dqn", "independent_ppo"):
-            state_counts.append(len(agent.training_states))
+            state_counts.append(len(agent.training_states) if settings["algorithm"] == "independent_dqn"
+                                else agent.training_state_count)
         else:
             state_counts.append(len(agent.q_values))
 
@@ -312,6 +368,13 @@ def summarize_training(settings, agents, history, run_directory):
 def load_saved_model(settings):
     agents = []
     model_directory = settings["model_directory"]
+    state_edges = settings.get("state_bin_edges", STATE_BIN_EDGES)
+    action_names = settings.get("action_names", ACTION_NAMES)
+    ppo_state_encoder = None
+
+    if settings.get("environment_version", "legacy") == "v2":
+        _, reference_environment = _make_environment_v2("reference", settings)
+        ppo_state_encoder = reference_environment.encode_agent_observation
 
     if settings["algorithm"] == "independent_dqn":
         from study_3_pollutant_dynamics.dqn_agent import DQNAgent
@@ -320,20 +383,21 @@ def load_saved_model(settings):
 
     for region in range(4):
         if settings["algorithm"] == "independent_dqn":
-            agent = DQNAgent(len(STATE_BIN_EDGES), len(ACTION_NAMES), settings["training_seed"] * 10 + region,
+            agent = DQNAgent(len(state_edges), len(action_names), settings["training_seed"] * 10 + region,
                              settings["learning_rate"], settings["discount_factor"], 0.0,
                              settings["replay_buffer_size"], settings["batch_size"], settings["learning_starts"],
                              settings["train_frequency"], settings["target_update_frequency"], settings["hidden_size"])
             agent.load(model_directory + "/region_" + str(region) + ".pt")
             agent.training_state_count = settings["training_state_counts"][region]
         elif settings["algorithm"] == "independent_ppo":
-            agent = PPOAgent(len(STATE_BIN_EDGES), len(ACTION_NAMES), settings["training_seed"] * 10 + region,
+            agent = PPOAgent(len(state_edges), len(action_names), settings["training_seed"] * 10 + region,
                              settings["learning_rate"], settings["discount_factor"], settings["gae_lambda"],
                              settings["clip_ratio"], settings["entropy_coefficient"], settings["value_coefficient"],
-                             settings["update_epochs"], settings["minibatch_size"], settings["hidden_size"])
+                             settings["update_epochs"], settings["minibatch_size"], settings["hidden_size"],
+                             ppo_state_encoder)
             agent.load(model_directory + "/region_" + str(region) + ".pt")
         else:
-            agent = TabularQLearner(len(ACTION_NAMES), settings["training_seed"] * 10 + region,
+            agent = TabularQLearner(len(action_names), settings["training_seed"] * 10 + region,
                                     settings["learning_rate"], settings["discount_factor"], 0.0)
             load_q_table(agent, model_directory + "/region_" + str(region) + ".json")
         agents.append(agent)
@@ -343,7 +407,11 @@ def load_saved_model(settings):
 
 def evaluate_saved_model(run_directory, settings):
     agents = load_saved_model(settings)
-    encoder = make_state_encoder(STATE_BIN_EDGES)
+    is_v2 = settings.get("environment_version", "legacy") == "v2"
+    state_edges = settings.get("state_bin_edges", STATE_BIN_EDGES)
+    action_names = settings.get("action_names", ACTION_NAMES)
+    encoder = make_state_encoder_v2(state_edges) if is_v2 else make_state_encoder(state_edges)
+    action_decoder = decode_actions_v2 if is_v2 else decode_actions
     dqn_evaluator = None
 
     if settings["algorithm"] == "independent_dqn":
@@ -362,29 +430,45 @@ def evaluate_saved_model(run_directory, settings):
     evaluation_rows = []
 
     for scenario in selected_scenarios:
-        config, environment = _make_environment(scenario, settings["episode_years"], 1.0,
-                                                settings["income_retention_fraction"],
-                                                settings["development_cost_shape"])
-        reference_states = build_no_action_reference(config,
-                                                     income_retention_fraction=settings["income_retention_fraction"])
-        reward_function = make_reward_function(settings["reward_mode"], reference_states)
+        if is_v2:
+            config, environment = _make_environment_v2(scenario, settings)
+            reward_function = make_reward_function_v2(
+                settings["reward_mode"], **{key: value for key, value in settings["v2_reward_coefficients"].items()
+                                             if key != "classification"})
+        else:
+            config, environment = _make_environment(scenario, settings["episode_years"], 1.0,
+                                                    settings["income_retention_fraction"],
+                                                    settings["development_cost_shape"])
+            reference_states = build_no_action_reference(config,
+                                                         income_retention_fraction=settings["income_retention_fraction"])
+            reward_function = make_reward_function(settings["reward_mode"], reference_states)
         if settings["algorithm"] == "independent_dqn":
             learned = dqn_evaluator(environment, agents, reward_function)
         elif settings["algorithm"] == "independent_ppo":
             learned = ppo_evaluator(environment, agents, reward_function)
         else:
-            learned = evaluate_agent_policy(environment, agents, encoder, decode_actions, reward_function)
+            learned = evaluate_agent_policy(environment, agents, encoder, action_decoder, reward_function)
         learned_actions = learned.pop("action_counts_by_region")
         learned.pop("trajectory")
         learned["policy"] = "learned_" + settings["algorithm"].replace("independent_", "")
         learned["evaluation_scenario"] = scenario
         evaluation_rows.append(learned)
-        _, baseline_environment = _make_environment(scenario, settings["episode_years"], 1.0,
-                                                    settings["income_retention_fraction"],
-                                                    settings["development_cost_shape"])
-        baseline_trajectory, terminated, truncated = run_fixed_policy_episode("balanced", baseline_environment, 0)
-        baseline = summarize_episode_metrics(baseline_trajectory, baseline_environment)
-        baseline["policy"] = "balanced_fixed"
+        if is_v2:
+            _, baseline_environment = _make_environment_v2(scenario, settings)
+            baseline_environment.reset(0)
+            baseline_trajectory = []
+            while not baseline_environment.done:
+                _, terminated, truncated, baseline_info = baseline_environment.step(["maintain"] * 4)
+                baseline_trajectory.append(baseline_info)
+                baseline_environment.done = terminated or truncated
+        else:
+            _, baseline_environment = _make_environment(scenario, settings["episode_years"], 1.0,
+                                                        settings["income_retention_fraction"],
+                                                        settings["development_cost_shape"])
+            baseline_trajectory, terminated, truncated = run_fixed_policy_episode("balanced", baseline_environment, 0)
+        baseline = (summarize_v2_episode_metrics(baseline_trajectory, baseline_environment)
+                    if is_v2 else summarize_episode_metrics(baseline_trajectory, baseline_environment))
+        baseline["policy"] = "no_action_fixed" if is_v2 else "balanced_fixed"
         baseline["evaluation_scenario"] = scenario
         evaluation_rows.append(baseline)
         print("\nScenario:", scenario)

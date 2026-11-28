@@ -1,0 +1,67 @@
+{
+  "environment": "Frozen Study 3 v2; local reference, adverse external CO2, 40 years",
+  "algorithms": [
+    "ippo",
+    "mappo"
+  ],
+  "reward_modes": [
+    "local",
+    "global",
+    "mixed"
+  ],
+  "episodes_per_run": 1000,
+  "training_seeds": [
+    11,
+    23,
+    37
+  ],
+  "heldout_evaluation_seeds": [
+    100011,
+    100023,
+    100037
+  ],
+  "gamma": 0.95,
+  "ppo": {
+    "learning_rate": 0.0003,
+    "gae_lambda": 0.95,
+    "clip_ratio": 0.2,
+    "entropy_coefficient": 0.01,
+    "value_coefficient": 0.5,
+    "update_epochs": 4,
+    "minibatch_size": 64,
+    "hidden_size": 128
+  },
+  "reward_coefficients": {
+    "pollution_weight": 1.0,
+    "mixed_local_weight": 0.7,
+    "regional_collapse_penalty": 10.0,
+    "global_collapse_penalty": 20.0
+  },
+  "observation": "Per-region 18-dimensional numerical observation scaled by existing v2 encoder; no discretization.",
+  "actions": [
+    "maintain",
+    "develop_Agriculture",
+    "develop_Manufacturing",
+    "develop_Energy",
+    "develop_Technology",
+    "develop_Services",
+    "mitigate_prevention",
+    "mitigate_cleanup",
+    "mitigate_containment",
+    "mitigate_balanced",
+    "prepare_small",
+    "prepare_large",
+    "assist_Northeast_small",
+    "assist_Northeast_large",
+    "assist_Midwest_small",
+    "assist_Midwest_large",
+    "assist_South_small",
+    "assist_South_large",
+    "assist_West_small",
+    "assist_West_large"
+  ],
+  "ippo": "Each regional actor and critic sees only that agent's local numerical observation.",
+  "mappo": "Each regional actor sees only its local numerical observation. One centralized critic sees the concatenated four regional observations and outputs one value per region during training; actors use no critic or other-region observation during execution.",
+  "termination": "Global termination/truncation ends each agent's GAE trace. Regional collapse does not terminate the joint episode; inactive-region masks permit only maintain. IPPO's masked policy has zero actor entropy/gradient on the forced action. MAPPO explicitly excludes inactive rows from actor and entropy losses while retaining critic value training and pre-collapse return credit.",
+  "budget_reporting": "Count environment step calls, total region-action decisions, active region-action decisions, wall training time, and realized throughput."
+}

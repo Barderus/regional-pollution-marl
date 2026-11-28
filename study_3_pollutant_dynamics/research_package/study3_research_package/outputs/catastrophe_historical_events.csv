@@ -1,0 +1,3499 @@
+hazard,region,episode_id,year,deaths,injuries,reported_property_plus_crop_damage_nominal_usd,states
+Drought,Midwest,1099559,2000,0,0,150080000.0,Iowa
+Drought,Midwest,1101924,2000,0,0,240000000.0,Nebraska
+Drought,Midwest,1102940,2000,0,0,160960000.0,Iowa
+Drought,Midwest,1119942,2001,0,0,150000000.0,Michigan
+Drought,Midwest,1120185,2001,0,0,578850000.0,Iowa
+Drought,Midwest,1145335,2002,0,0,480000000.0,Nebraska
+Drought,Midwest,1158905,2003,0,0,645150000.0,Iowa
+Drought,Midwest,1162174,2003,0,0,312480000.0,Iowa
+Drought,Midwest,1195540,2005,0,0,180110000.0,Illinois
+Drought,Midwest,1195542,2005,0,0,154690000.0,Iowa
+Drought,Midwest,64742,2012,0,0,2385000000.0,Iowa
+Drought,Midwest,65333,2012,0,0,278610000.0,Nebraska
+Drought,Midwest,66150,2012,0,0,312000000.0,Iowa
+Drought,Midwest,67868,2012,0,0,178476950.0,Missouri
+Drought,Midwest,68942,2012,0,0,119000000.0,Nebraska
+Drought,Midwest,68979,2012,0,0,981500000.0,Illinois
+Drought,Midwest,69334,2012,0,0,177500000.0,Illinois
+Drought,Midwest,78171,2013,0,0,945000000.0,Iowa
+Drought,Midwest,170624,2022,0,0,101334000.0,South Dakota
+Drought,Midwest,172487,2022,0,0,135110000.0,South Dakota
+Drought,Midwest,174718,2022,0,350,12851600.0,Missouri
+Drought,South,1097852,2000,0,0,306722320.0,Georgia
+Drought,South,1100755,2000,0,0,100000000.0,Louisiana
+Drought,South,1101413,2000,0,0,399840000.0,Oklahoma
+Drought,South,1103429,2000,0,0,102300000.0,Texas
+Drought,South,1104473,2000,0,0,515000000.0,Texas
+Drought,South,1105558,2000,0,0,169598000.0,Louisiana
+Drought,South,1112752,2001,0,0,100000000.0,Florida
+Drought,South,1125035,2001,0,0,420000000.0,Texas
+Drought,South,1164688,2003,0,0,240000000.0,Texas
+Drought,South,1201782,2005,0,0,120000000.0,Texas
+Drought,South,1202842,2005,0,0,120000000.0,Texas
+Drought,South,1219533,2005,0,0,230360000.0,Texas
+Drought,South,1203990,2006,0,0,1000000000.0,Texas
+Drought,South,1204668,2006,0,0,300000000.0,Texas
+Drought,South,1206533,2006,0,0,200000000.0,Texas
+Drought,South,1209143,2006,0,0,100000000.0,Texas
+Drought,South,1212115,2006,0,0,100000000.0,Texas
+Drought,South,1213063,2006,0,0,151000000.0,Oklahoma
+Drought,South,1213485,2006,0,0,100000000.0,Texas
+Drought,South,1216479,2006,0,0,135000000.0,Texas
+Drought,South,1217414,2006,0,0,100000000.0,Texas
+Drought,South,1219722,2006,0,0,100000000.0,Texas
+Drought,South,10813,2007,0,0,144500000.0,Virginia
+Drought,South,11187,2007,0,0,344000000.0,Georgia
+Drought,South,7401,2007,0,0,748500000.0,Mississippi
+Drought,South,51761,2011,0,0,245000000.0,Texas
+Drought,South,51783,2011,0,0,1250000000.0,Texas
+Drought,South,53560,2011,0,0,500000000.0,Texas
+Drought,South,53579,2011,0,0,100000000.0,Texas
+Drought,South,54991,2011,0,0,100000000.0,Texas
+Drought,South,56528,2011,0,0,100000000.0,Texas
+Drought,South,57165,2011,0,0,100000000.0,Georgia
+Drought,South,69145,2012,0,0,120000000.0,Texas
+Drought,South,69885,2012,0,0,508000000.0,Texas
+Drought,South,70488,2012,0,0,415000000.0,Texas
+Drought,South,71412,2013,0,0,391000000.0,Texas
+Drought,South,72293,2013,0,0,127000000.0,Texas
+Drought,South,73244,2013,0,0,125000000.0,Texas
+Drought,South,73394,2013,0,0,207000000.0,Texas
+Drought,South,73426,2013,0,0,100000000.0,Texas
+Drought,South,75548,2013,0,0,410000000.0,Texas
+Drought,South,77117,2013,0,0,317000000.0,Texas
+Drought,South,78339,2013,0,0,128000000.0,Texas
+Drought,South,79455,2013,0,0,200000000.0,Texas
+Drought,South,174064,2022,0,0,107820000.0,Texas
+Drought,South,186941,2023,0,0,110000000.0,Texas
+Drought,West,91468,2014,0,0,1500000000.0,California
+Flood,Midwest,1090667,2000,1,0,2175000.0,Ohio
+Flood,Midwest,1091505,2000,2,2,20000.0,Ohio
+Flood,Midwest,1095039,2000,2,0,100000000.0,Missouri
+Flood,Midwest,1096072,2000,2,0,64200000.0,North Dakota
+Flood,Midwest,1096075,2000,0,0,125500000.0,North Dakota
+Flood,Midwest,1098260,2000,1,0,0.0,Iowa
+Flood,Midwest,1098262,2000,1,0,0.0,Iowa
+Flood,Midwest,1099616,2000,1,0,0.0,Illinois
+Flood,Midwest,1100099,2000,1,0,20000000.0,Minnesota
+Flood,Midwest,1100504,2000,1,0,22000.0,Ohio
+Flood,Midwest,1102929,2000,3,0,1000000.0,Illinois
+Flood,Midwest,1103965,2000,1,0,0.0,Indiana
+Flood,Midwest,1104033,2000,1,1,3300000.0,Wisconsin
+Flood,Midwest,1110870,2001,1,0,0.0,Kansas
+Flood,Midwest,1111477,2001,3,0,25000.0,Michigan
+Flood,Midwest,1113721,2001,3,1,200000000.0,Minnesota
+Flood,Midwest,1117107,2001,1,0,0.0,Missouri
+Flood,Midwest,1118633,2001,3,0,8020000.0,Ohio
+Flood,Midwest,1119596,2001,1,0,0.0,Illinois
+Flood,Midwest,1119781,2001,2,0,0.0,Missouri
+Flood,Midwest,1125277,2001,1,0,0.0,Indiana
+Flood,Midwest,1125319,2001,1,0,0.0,Indiana
+Flood,Midwest,1130295,2002,1,0,0.0,Illinois
+Flood,Midwest,1132627,2002,1,0,40000.0,Ohio
+Flood,Midwest,1134327,2002,1,0,5500000.0,Missouri
+Flood,Midwest,1134964,2002,1,0,1104000.0,Missouri
+Flood,Midwest,1135510,2002,1,0,0.0,Missouri
+Flood,Midwest,1135511,2002,2,0,14455000.0,Missouri
+Flood,Midwest,1137085,2002,1,0,0.0,Illinois
+Flood,Midwest,1137523,2002,0,0,200000000.0,Minnesota
+Flood,Midwest,1138231,2002,1,0,870000.0,Nebraska
+Flood,Midwest,1152368,2003,1,0,0.0,Missouri
+Flood,Midwest,1152411,2003,1,0,0.0,Illinois
+Flood,Midwest,1157545,2003,1,0,16500000.0,Indiana
+Flood,Midwest,1157571,2003,2,0,31100000.0,Indiana
+Flood,Midwest,1158264,2003,4,0,198750000.0,Ohio
+Flood,Midwest,1160916,2003,6,0,250000.0,Kansas
+Flood,Midwest,1161493,2003,1,0,0.0,Kansas
+Flood,Midwest,1162490,2003,1,0,0.0,Indiana
+Flood,Midwest,1165509,2004,3,0,0.0,Indiana
+Flood,Midwest,1168939,2004,1,0,30000.0,Wisconsin
+Flood,Midwest,1171011,2004,0,0,100000000.0,Michigan
+Flood,Midwest,1173471,2004,0,0,251550000.0,Wisconsin
+Flood,Midwest,1176424,2004,1,1,0.0,Missouri
+Flood,Midwest,1177316,2004,1,0,0.0,Nebraska
+Flood,Midwest,1177648,2004,1,1,50000.0,Iowa
+Flood,Midwest,1179981,2004,1,0,200000.0,Ohio
+Flood,Midwest,1179993,2004,1,0,13300000.0,Ohio
+Flood,Midwest,1180752,2004,1,0,1385000.0,Minnesota
+Flood,Midwest,1182705,2005,1,0,8970000.0,Ohio
+Flood,Midwest,1183676,2005,1,0,9000000.0,Indiana
+Flood,Midwest,1183883,2005,2,0,0.0,Missouri
+Flood,Midwest,1183936,2005,1,0,0.0,Missouri
+Flood,Midwest,1190289,2005,1,0,465000.0,Iowa
+Flood,Midwest,1193363,2005,1,1,650000.0,Minnesota
+Flood,Midwest,1193537,2005,1,0,850000.0,Kansas
+Flood,Midwest,1195622,2005,2,0,1600000.0,Ohio
+Flood,Midwest,1205608,2006,2,0,500000.0,Indiana
+Flood,Midwest,1205806,2006,1,0,25000.0,Missouri
+Flood,Midwest,1209146,2006,2,0,6040000.0,North Dakota
+Flood,Midwest,1209657,2006,3,0,10000.0,Indiana
+Flood,Midwest,1211648,2006,1,2,10000.0,Missouri
+Flood,Midwest,1213946,2006,1,0,199400000.0,Ohio
+Flood,Midwest,1217771,2006,1,1,1315000.0,Ohio
+Flood,Midwest,1217772,2006,1,0,361451800.0,Ohio
+Flood,Midwest,1217778,2006,1,0,0.0,Ohio
+Flood,Midwest,10750,2007,1,0,200000.0,Minnesota
+Flood,Midwest,1177,2007,1,0,15000.0,Indiana
+Flood,Midwest,12456,2007,0,0,500350000.0,Missouri
+Flood,Midwest,2406,2007,1,0,10000.0,Indiana
+Flood,Midwest,2408,2007,1,0,40000.0,Indiana
+Flood,Midwest,2906,2007,1,0,0.0,Missouri
+Flood,Midwest,7707,2007,1,0,160000.0,Missouri
+Flood,Midwest,8007,2007,1,0,1150000.0,Kansas
+Flood,Midwest,8445,2007,1,0,148888000.0,Kansas
+Flood,Midwest,8549,2007,7,32,181694000.0,Minnesota
+Flood,Midwest,8552,2007,1,0,83873000.0,Wisconsin
+Flood,Midwest,9223,2007,1,0,21950000.0,Missouri
+Flood,Midwest,9591,2007,1,0,1010000.0,Iowa
+Flood,Midwest,9784,2007,0,0,254662000.0,Ohio
+Flood,Midwest,9913,2007,2,1,5025000.0,Indiana
+Flood,Midwest,13320,2008,1,1,6015000.0,Illinois
+Flood,Midwest,13321,2008,1,0,3350000.0,Indiana
+Flood,Midwest,13578,2008,2,1,3660000.0,Indiana
+Flood,Midwest,14344,2008,1,0,10000.0,Indiana
+Flood,Midwest,14479,2008,1,0,10000.0,Indiana
+Flood,Midwest,14663,2008,1,0,500000.0,Missouri
+Flood,Midwest,14942,2008,2,2,30233000.0,Illinois
+Flood,Midwest,14945,2008,1,0,23100000.0,Missouri
+Flood,Midwest,15010,2008,1,0,600000.0,Missouri
+Flood,Midwest,15098,2008,1,0,10000.0,Missouri
+Flood,Midwest,15136,2008,2,0,33657000.0,Missouri
+Flood,Midwest,15310,2008,3,0,2500000.0,Indiana
+Flood,Midwest,15410,2008,1,0,158000.0,Ohio
+Flood,Midwest,16129,2008,2,0,3558000.0,Iowa
+Flood,Midwest,16345,2008,2,0,920000.0,Missouri
+Flood,Midwest,17807,2008,0,0,310425000.0,Iowa
+Flood,Midwest,18136,2008,1,0,30000.0,Illinois
+Flood,Midwest,19039,2008,3,0,8000000.0,Michigan
+Flood,Midwest,19086,2008,1,0,10000.0,Michigan
+Flood,Midwest,19167,2008,0,0,405957500.0,Wisconsin
+Flood,Midwest,19265,2008,1,0,77750.0,Indiana
+Flood,Midwest,19338,2008,0,0,130020000.0,Indiana
+Flood,Midwest,19524,2008,3,2,500000.0,Minnesota
+Flood,Midwest,19583,2008,0,0,390000000.0,Indiana
+Flood,Midwest,19585,2008,0,0,438050000.0,Indiana
+Flood,Midwest,19645,2008,1,0,103478560.0,Wisconsin
+Flood,Midwest,19743,2008,1,0,0.0,Iowa
+Flood,Midwest,19760,2008,0,0,1056835000.0,Iowa
+Flood,Midwest,19894,2008,3,0,284675000.0,Indiana
+Flood,Midwest,20308,2008,1,0,2360000.0,Illinois
+Flood,Midwest,20360,2008,1,0,0.0,South Dakota
+Flood,Midwest,20738,2008,1,0,26000.0,Ohio
+Flood,Midwest,21119,2008,2,1,4731200.0,Kansas
+Flood,Midwest,22987,2008,2,3,41015000.0,Illinois
+Flood,Midwest,23241,2008,2,0,12250000.0,Indiana
+Flood,Midwest,23403,2008,4,0,0.0,Missouri
+Flood,Midwest,26727,2009,3,2,7250000.0,Kansas
+Flood,Midwest,26889,2009,1,0,10100.0,Kansas
+Flood,Midwest,27257,2009,1,0,0.0,Missouri
+Flood,Midwest,27809,2009,1,0,0.0,Ohio
+Flood,Midwest,29123,2009,1,0,0.0,Illinois
+Flood,Midwest,29138,2009,1,0,5500000.0,Illinois
+Flood,Midwest,33962,2009,1,0,5000.0,Missouri
+Flood,Midwest,34136,2009,1,0,0.0,Illinois
+Flood,Midwest,34150,2009,1,0,0.0,Illinois
+Flood,Midwest,34406,2009,3,1,20000.0,Missouri
+Flood,Midwest,35053,2009,2,0,0.0,Missouri
+Flood,Midwest,38343,2010,2,0,2530000.0,Ohio
+Flood,Midwest,39618,2010,2,0,3000.0,Ohio
+Flood,Midwest,39646,2010,1,1,11031000.0,Nebraska
+Flood,Midwest,39780,2010,1,0,0.0,Missouri
+Flood,Midwest,40184,2010,0,0,1040000000.0,Iowa
+Flood,Midwest,40909,2010,1,0,0.0,Missouri
+Flood,Midwest,41208,2010,1,4,52420000.0,Iowa
+Flood,Midwest,42091,2010,1,4,300000.0,Ohio
+Flood,Midwest,42717,2010,1,0,260120000.0,Illinois
+Flood,Midwest,42771,2010,1,0,400000.0,Missouri
+Flood,Midwest,43234,2010,1,0,27711000.0,Wisconsin
+Flood,Midwest,43856,2010,0,100,165000.0,Iowa
+Flood,Midwest,44472,2010,1,0,0.0,Illinois
+Flood,Midwest,47859,2011,1,0,0.0,Minnesota
+Flood,Midwest,48298,2011,2,0,14310000.0,Ohio
+Flood,Midwest,49052,2011,2,0,32660000.0,Missouri
+Flood,Midwest,49273,2011,2,0,0.0,North Dakota
+Flood,Midwest,49278,2011,1,0,0.0,Minnesota
+Flood,Midwest,50447,2011,2,0,4315000.0,Nebraska
+Flood,Midwest,50729,2011,1,0,383000.0,Ohio
+Flood,Midwest,51724,2011,0,0,295170000.0,Missouri
+Flood,Midwest,53384,2011,0,0,163000000.0,Illinois
+Flood,Midwest,53398,2011,1,0,850000.0,Illinois
+Flood,Midwest,54318,2011,2,0,0.0,South Dakota
+Flood,Midwest,54870,2011,5,0,7750000.0,Illinois
+Flood,Midwest,56150,2011,1,0,2000.0,Missouri
+Flood,Midwest,57968,2011,1,0,7000.0,Wisconsin
+Flood,Midwest,59614,2011,0,0,110250000.0,North Dakota
+Flood,Midwest,62282,2012,1,0,745000.0,Ohio
+Flood,Midwest,63250,2012,1,0,0.0,Kansas
+Flood,Midwest,63989,2012,1,0,2000000.0,South Dakota
+Flood,Midwest,64876,2012,3,0,20000.0,Wisconsin
+Flood,Midwest,71530,2013,1,0,0.0,Indiana
+Flood,Midwest,71553,2013,1,0,0.0,Missouri
+Flood,Midwest,72722,2013,1,0,119200000.0,Illinois
+Flood,Midwest,72853,2013,2,0,65000.0,North Dakota
+Flood,Midwest,73110,2013,0,2,218100000.0,Illinois
+Flood,Midwest,73257,2013,1,0,2220000.0,Iowa
+Flood,Midwest,73504,2013,2,0,0.0,Missouri
+Flood,Midwest,73541,2013,1,0,0.0,Missouri
+Flood,Midwest,73959,2013,2,0,32500.0,Indiana
+Flood,Midwest,74886,2013,1,0,295000.0,North Dakota
+Flood,Midwest,75317,2013,1,0,27210000.0,Ohio
+Flood,Midwest,75608,2013,1,0,49700000.0,Illinois
+Flood,Midwest,76349,2013,3,0,19225000.0,Missouri
+Flood,Midwest,76768,2013,1,0,0.0,Illinois
+Flood,Midwest,80538,2013,1,0,1162000.0,Ohio
+Flood,Midwest,81122,2013,1,1,72000.0,Indiana
+Flood,Midwest,81123,2013,1,0,36000.0,Illinois
+Flood,Midwest,81872,2013,1,0,199000.0,Indiana
+Flood,Midwest,84973,2014,1,0,20000.0,Nebraska
+Flood,Midwest,85009,2014,3,0,31600.0,Indiana
+Flood,Midwest,86372,2014,1,0,0.0,Missouri
+Flood,Midwest,86394,2014,1,1,0.0,Iowa
+Flood,Midwest,87357,2014,1,1,500000.0,South Dakota
+Flood,Midwest,89491,2014,0,0,1800000000.0,Michigan
+Flood,Midwest,100011,2015,1,0,0.0,Missouri
+Flood,Midwest,100237,2015,1,0,0.0,Illinois
+Flood,Midwest,100970,2015,1,0,0.0,Missouri
+Flood,Midwest,101275,2015,15,0,44850000.0,Missouri
+Flood,Midwest,101505,2015,2,4,0.0,Missouri
+Flood,Midwest,102004,2015,4,0,7200000.0,Illinois
+Flood,Midwest,102302,2015,1,0,0.0,Illinois
+Flood,Midwest,102600,2015,1,0,243750000.0,Missouri
+Flood,Midwest,102601,2015,6,0,0.0,Illinois
+Flood,Midwest,102699,2015,1,0,0.0,Missouri
+Flood,Midwest,110288,2015,1,0,0.0,Missouri
+Flood,Midwest,92120,2015,1,0,40000.0,Illinois
+Flood,Midwest,92703,2015,1,0,20000.0,Indiana
+Flood,Midwest,93141,2015,2,0,10000.0,Ohio
+Flood,Midwest,93642,2015,1,1,50000.0,Indiana
+Flood,Midwest,93649,2015,1,0,10000.0,Illinois
+Flood,Midwest,94168,2015,1,0,211830000.0,Nebraska
+Flood,Midwest,94569,2015,1,0,20000.0,Missouri
+Flood,Midwest,96637,2015,1,0,140000.0,Indiana
+Flood,Midwest,96962,2015,1,0,0.0,Kansas
+Flood,Midwest,96993,2015,2,2,97500.0,Indiana
+Flood,Midwest,97250,2015,1,0,0.0,Missouri
+Flood,Midwest,97954,2015,1,0,0.0,Illinois
+Flood,Midwest,98122,2015,1,0,0.0,Missouri
+Flood,Midwest,98290,2015,3,3,3000000.0,Ohio
+Flood,Midwest,98395,2015,1,0,500.0,Indiana
+Flood,Midwest,99706,2015,2,0,4750000.0,Missouri
+Flood,Midwest,105922,2016,3,2,9000.0,Wisconsin
+Flood,Midwest,106612,2016,1,0,0.0,Kansas
+Flood,Midwest,106673,2016,1,1,15000.0,Illinois
+Flood,Midwest,108916,2016,1,0,220000.0,Missouri
+Flood,Midwest,109571,2016,1,0,7261000.0,Iowa
+Flood,Midwest,109758,2016,1,0,0.0,Kansas
+Flood,Midwest,110219,2016,2,0,21853000.0,Wisconsin
+Flood,Midwest,110328,2016,1,0,0.0,Indiana
+Flood,Midwest,110474,2016,1,0,40000.0,Kansas
+Flood,Midwest,110539,2016,1,0,0.0,Missouri
+Flood,Midwest,110741,2016,1,0,29500.0,Indiana
+Flood,Midwest,112040,2016,1,0,0.0,Wisconsin
+Flood,Midwest,114084,2017,2,0,115980000.0,Missouri
+Flood,Midwest,114198,2017,1,0,10000.0,Missouri
+Flood,Midwest,114775,2017,1,0,620000.0,Missouri
+Flood,Midwest,115177,2017,3,0,550000.0,Missouri
+Flood,Midwest,115396,2017,1,0,0.0,Missouri
+Flood,Midwest,115620,2017,1,0,850000.0,Illinois
+Flood,Midwest,116192,2017,1,0,18300000.0,Missouri
+Flood,Midwest,116461,2017,1,0,1000000.0,Indiana
+Flood,Midwest,116770,2017,1,0,50000.0,Wisconsin
+Flood,Midwest,117751,2017,0,0,119400000.0,Michigan
+Flood,Midwest,119804,2017,1,1,1000.0,Indiana
+Flood,Midwest,119888,2017,1,0,0.0,Kansas
+Flood,Midwest,120416,2017,2,0,650000.0,Michigan
+Flood,Midwest,122345,2018,1,0,3000.0,Ohio
+Flood,Midwest,122352,2018,1,0,0.0,Ohio
+Flood,Midwest,123798,2018,1,0,2600000.0,Illinois
+Flood,Midwest,125245,2018,1,0,2200000.0,Wisconsin
+Flood,Midwest,125747,2018,1,0,0.0,Indiana
+Flood,Midwest,126392,2018,1,0,1510000.0,Minnesota
+Flood,Midwest,126624,2018,1,0,100210000.0,Michigan
+Flood,Midwest,127578,2018,1,0,8875000.0,Iowa
+Flood,Midwest,129256,2018,2,0,0.0,Kansas
+Flood,Midwest,129415,2018,1,0,36844000.0,Wisconsin
+Flood,Midwest,129710,2018,0,0,107208000.0,Wisconsin
+Flood,Midwest,131056,2018,1,0,55000.0,Missouri
+Flood,Midwest,132059,2018,1,0,0.0,Kansas
+Flood,Midwest,132251,2018,1,0,2000.0,Indiana
+Flood,Midwest,133004,2019,1,0,47000.0,Ohio
+Flood,Midwest,133333,2019,1,0,17000.0,Ohio
+Flood,Midwest,135252,2019,1,2,49637000.0,Iowa
+Flood,Midwest,135253,2019,3,0,494191000.0,Nebraska
+Flood,Midwest,135532,2019,1,0,26630000.0,Nebraska
+Flood,Midwest,135873,2019,1,0,0.0,Wisconsin
+Flood,Midwest,136046,2019,2,0,4000.0,Missouri
+Flood,Midwest,136054,2019,1,0,5000.0,Missouri
+Flood,Midwest,137041,2019,1,0,30000.0,Illinois
+Flood,Midwest,137101,2019,1,0,0.0,Illinois
+Flood,Midwest,137177,2019,0,0,100000000.0,Iowa
+Flood,Midwest,137423,2019,1,1,0.0,Wisconsin
+Flood,Midwest,137719,2019,2,0,0.0,South Dakota
+Flood,Midwest,137737,2019,2,0,3000000.0,Missouri
+Flood,Midwest,137742,2019,2,2,840000.0,North Dakota
+Flood,Midwest,138153,2019,1,0,1000.0,Wisconsin
+Flood,Midwest,138456,2019,1,0,0.0,South Dakota
+Flood,Midwest,138835,2019,1,0,1380000.0,Missouri
+Flood,Midwest,138848,2019,1,0,0.0,Kansas
+Flood,Midwest,138860,2019,1,0,0.0,Missouri
+Flood,Midwest,138929,2019,1,1,32810000.0,Nebraska
+Flood,Midwest,140942,2019,1,1,8170000.0,Ohio
+Flood,Midwest,142230,2019,1,0,0.0,Indiana
+Flood,Midwest,142605,2019,1,0,0.0,Minnesota
+Flood,Midwest,143673,2019,0,0,617230000.0,South Dakota
+Flood,Midwest,143762,2019,0,0,131680000.0,Minnesota
+Flood,Midwest,143778,2019,3,2,50000.0,Missouri
+Flood,Midwest,143854,2019,0,0,306844500.0,South Dakota
+Flood,Midwest,144632,2020,1,0,40000.0,Missouri
+Flood,Midwest,144781,2020,1,0,35000.0,Ohio
+Flood,Midwest,145330,2020,6,0,100000.0,Indiana
+Flood,Midwest,146317,2020,2,0,150000.0,Ohio
+Flood,Midwest,146685,2020,0,0,223000000.0,Michigan
+Flood,Midwest,146765,2020,1,0,199000.0,Ohio
+Flood,Midwest,146915,2020,1,2,154000.0,Wisconsin
+Flood,Midwest,147162,2020,1,0,0.0,Illinois
+Flood,Midwest,147906,2020,1,0,8000000.0,Wisconsin
+Flood,Midwest,149867,2020,1,0,15000.0,Missouri
+Flood,Midwest,153097,2020,1,0,0.0,Illinois
+Flood,Midwest,153774,2020,2,0,0.0,Missouri
+Flood,Midwest,158305,2021,1,1,47625000.0,Indiana
+Flood,Midwest,160029,2021,0,0,149500000.0,Michigan
+Flood,Midwest,160069,2021,1,3,10000.0,Missouri
+Flood,Midwest,160198,2021,1,0,63000.0,Illinois
+Flood,Midwest,164067,2021,1,0,20000.0,Indiana
+Flood,Midwest,165136,2021,1,1,10000.0,Missouri
+Flood,Midwest,167771,2022,1,0,0.0,Illinois
+Flood,Midwest,169590,2022,2,0,30000.0,North Dakota
+Flood,Midwest,169617,2022,1,0,15000.0,Missouri
+Flood,Midwest,169771,2022,3,0,0.0,Wisconsin
+Flood,Midwest,172018,2022,2,0,145075000.0,Missouri
+Flood,Midwest,172393,2022,1,0,200000.0,Indiana
+Flood,Midwest,172532,2022,1,0,0.0,South Dakota
+Flood,Midwest,176783,2023,1,0,0.0,Ohio
+Flood,Midwest,177140,2023,1,0,0.0,Indiana
+Flood,Midwest,178341,2023,1,0,40000.0,Missouri
+Flood,Midwest,178556,2023,3,2,28000.0,Missouri
+Flood,Midwest,178799,2023,1,0,1910000.0,North Dakota
+Flood,Midwest,182350,2023,2,0,552000.0,Indiana
+Flood,Midwest,184328,2023,0,0,500000000.0,Illinois
+Flood,Midwest,189704,2024,1,0,20000.0,Ohio
+Flood,Midwest,189724,2024,1,0,6000.0,Ohio
+Flood,Midwest,190666,2024,1,0,60000.0,Ohio
+Flood,Midwest,191894,2024,1,0,101125000.0,South Dakota
+Flood,Midwest,191899,2024,2,0,60760000.0,Iowa
+Flood,Midwest,192055,2024,1,1,500000.0,Illinois
+Flood,Midwest,196444,2024,4,0,53562500.0,Missouri
+Flood,Midwest,196734,2024,3,0,420000.0,Missouri
+Flood,Northeast,1101471,2000,0,0,179000000.0,New Jersey
+Flood,Northeast,1105029,2000,1,0,2381000.0,New York
+Flood,Northeast,1117695,2001,1,0,35000000.0,Pennsylvania
+Flood,Northeast,1135561,2002,1,0,0.0,Pennsylvania
+Flood,Northeast,1153412,2003,1,0,0.0,Pennsylvania
+Flood,Northeast,1155340,2003,5,0,100000.0,New York
+Flood,Northeast,1158265,2003,1,0,40250000.0,Pennsylvania
+Flood,Northeast,1163461,2003,2,1,50000.0,New York
+Flood,Northeast,1166887,2004,1,0,25000.0,Pennsylvania
+Flood,Northeast,1171051,2004,2,0,5500000.0,Pennsylvania
+Flood,Northeast,1178433,2004,2,0,0.0,New York
+Flood,Northeast,1180001,2004,1,92,26000000.0,Pennsylvania
+Flood,Northeast,1180645,2004,2,0,50000000.0,Pennsylvania
+Flood,Northeast,1180744,2004,0,0,100000000.0,Pennsylvania
+Flood,Northeast,1181015,2004,1,0,3710000.0,New York
+Flood,Northeast,1181387,2004,1,0,0.0,Pennsylvania
+Flood,Northeast,1181418,2004,1,0,2000000.0,Pennsylvania
+Flood,Northeast,1188256,2005,2,0,1000000.0,New York
+Flood,Northeast,1200090,2005,1,0,0.0,Pennsylvania
+Flood,Northeast,1200129,2005,2,0,5950000.0,New Hampshire
+Flood,Northeast,1200244,2005,2,0,10050000.0,New Hampshire
+Flood,Northeast,1200246,2005,2,0,6000000.0,Connecticut
+Flood,Northeast,1042,2006,1,7,0.0,Pennsylvania
+Flood,Northeast,1207007,2006,1,0,0.0,Connecticut
+Flood,Northeast,1211821,2006,2,0,12560000.0,Massachusetts
+Flood,Northeast,1212715,2006,1,0,0.0,New Jersey
+Flood,Northeast,1213687,2006,2,0,16000000.0,Pennsylvania
+Flood,Northeast,1213701,2006,1,0,7500000.0,New Jersey
+Flood,Northeast,1213797,2006,1,0,0.0,Pennsylvania
+Flood,Northeast,1214238,2006,2,0,250000000.0,New York
+Flood,Northeast,1214239,2006,1,0,50000000.0,Pennsylvania
+Flood,Northeast,1214240,2006,1,0,100000000.0,New York
+Flood,Northeast,1214241,2006,1,0,100000000.0,Pennsylvania
+Flood,Northeast,1214243,2006,3,0,100000000.0,Pennsylvania
+Flood,Northeast,1214244,2006,0,0,200000000.0,New York
+Flood,Northeast,1214245,2006,1,0,50000000.0,New York
+Flood,Northeast,1214248,2006,0,0,100000000.0,New York
+Flood,Northeast,1221245,2006,1,0,0.0,Pennsylvania
+Flood,Northeast,3398,2007,1,0,111000000.0,New Jersey
+Flood,Northeast,4677,2007,1,1,10900000.0,New York
+Flood,Northeast,4825,2007,2,0,71186000.0,Maine
+Flood,Northeast,5086,2007,2,0,18500000.0,New Jersey
+Flood,Northeast,7670,2007,4,0,30325000.0,New York
+Flood,Northeast,22854,2008,1,2,700000.0,New Hampshire
+Flood,Northeast,23304,2008,1,0,0.0,Connecticut
+Flood,Northeast,33457,2009,1,1,90625000.0,New York
+Flood,Northeast,33917,2009,0,0,172000000.0,New Jersey
+Flood,Northeast,37099,2010,1,1,95560000.0,Massachusetts
+Flood,Northeast,37100,2010,1,0,1340000.0,Rhode Island
+Flood,Northeast,38337,2010,1,0,200000.0,Connecticut
+Flood,Northeast,39872,2010,1,0,0.0,Pennsylvania
+Flood,Northeast,43979,2010,1,0,5850000.0,Pennsylvania
+Flood,Northeast,45547,2010,1,0,2117000.0,New York
+Flood,Northeast,47683,2011,1,0,0.0,Pennsylvania
+Flood,Northeast,48672,2011,1,0,1500000.0,New Jersey
+Flood,Northeast,49540,2011,1,0,75000.0,Vermont
+Flood,Northeast,51309,2011,1,0,1350000.0,New York
+Flood,Northeast,54807,2011,5,0,760000000.0,New Jersey
+Flood,Northeast,54808,2011,2,0,3425000.0,Pennsylvania
+Flood,Northeast,55001,2011,10,1,192254500.0,Pennsylvania
+Flood,Northeast,55248,2011,1,0,0.0,Pennsylvania
+Flood,Northeast,55520,2011,1,0,13250000.0,New York
+Flood,Northeast,55856,2011,4,1,1185000.0,Pennsylvania
+Flood,Northeast,56115,2011,2,0,52500000.0,New York
+Flood,Northeast,56116,2011,2,0,1342750000.0,Vermont
+Flood,Northeast,56577,2011,0,0,1053596000.0,New York
+Flood,Northeast,56696,2011,1,0,102550000.0,Pennsylvania
+Flood,Northeast,56735,2011,4,0,0.0,New York
+Flood,Northeast,56738,2011,1,0,0.0,Vermont
+Flood,Northeast,57534,2011,1,0,8000000.0,Connecticut
+Flood,Northeast,57650,2011,1,0,25200000.0,New Jersey
+Flood,Northeast,57824,2011,2,1,0.0,New York
+Flood,Northeast,58616,2011,2,0,0.0,New Jersey
+Flood,Northeast,64851,2012,1,0,435000.0,Maine
+Flood,Northeast,68471,2012,5,0,20950000000.0,New Jersey
+Flood,Northeast,70044,2012,39,0,0.0,New York
+Flood,Northeast,70046,2012,2,0,0.0,New Jersey
+Flood,Northeast,74520,2013,1,0,6600000.0,Pennsylvania
+Flood,Northeast,75602,2013,1,0,0.0,New York
+Flood,Northeast,75680,2013,1,1,0.0,Pennsylvania
+Flood,Northeast,84788,2014,1,0,109000.0,Maine
+Flood,Northeast,88524,2014,1,0,270000.0,Pennsylvania
+Flood,Northeast,98172,2015,1,0,0.0,New Jersey
+Flood,Northeast,99413,2015,1,0,3500000.0,New York
+Flood,Northeast,104648,2016,1,0,0.0,Pennsylvania
+Flood,Northeast,118420,2017,1,0,0.0,Pennsylvania
+Flood,Northeast,121544,2017,2,0,310000.0,Pennsylvania
+Flood,Northeast,127570,2018,2,0,0.0,Pennsylvania
+Flood,Northeast,136083,2019,1,0,0.0,Pennsylvania
+Flood,Northeast,137499,2019,2,0,0.0,Pennsylvania
+Flood,Northeast,143175,2019,1,0,4136000.0,New York
+Flood,Northeast,146318,2020,1,0,276000.0,Pennsylvania
+Flood,Northeast,149216,2020,2,0,7000.0,Pennsylvania
+Flood,Northeast,158176,2021,1,0,0.0,Pennsylvania
+Flood,Northeast,162459,2021,1,1,33500000.0,New York
+Flood,Northeast,162538,2021,16,0,233000000.0,New Jersey
+Flood,Northeast,162539,2021,4,0,354110000.0,Pennsylvania
+Flood,Northeast,162973,2021,1,0,0.0,Connecticut
+Flood,Northeast,163518,2021,13,7,0.0,New Jersey
+Flood,Northeast,163555,2021,18,0,470920000.0,New York
+Flood,Northeast,180829,2023,7,0,0.0,Pennsylvania
+Flood,Northeast,182143,2023,2,0,137106000.0,Vermont
+Flood,Northeast,183593,2023,1,0,0.0,New York
+Flood,Northeast,185877,2023,2,6,18860000.0,Pennsylvania
+Flood,Northeast,186550,2023,1,0,10000.0,Pennsylvania
+Flood,Northeast,186568,2023,2,0,28180000.0,Maine
+Flood,Northeast,187431,2023,1,0,765000.0,New York
+Flood,Northeast,194347,2024,3,0,12650000.0,Vermont
+Flood,Northeast,196195,2024,3,0,820000.0,Connecticut
+Flood,South,1090666,2000,3,0,6660000.0,West Virginia
+Flood,South,1091771,2000,1,0,35000.0,Kentucky
+Flood,South,1092889,2000,2,0,0.0,Texas
+Flood,South,1093045,2000,2,1,10000.0,Texas
+Flood,South,1095520,2000,1,0,9250000.0,Oklahoma
+Flood,South,1096865,2000,1,0,3755000.0,Texas
+Flood,South,1100506,2000,1,0,75000.0,Virginia
+Flood,South,1102998,2000,0,0,950000000.0,Florida
+Flood,South,1103342,2000,1,0,25000.0,South Carolina
+Flood,South,1104314,2000,1,1,235000.0,Texas
+Flood,South,1104316,2000,1,0,35000.0,Texas
+Flood,South,1104328,2000,1,1,100000.0,Texas
+Flood,South,1104623,2000,1,0,105000.0,Texas
+Flood,South,1112540,2001,1,0,0.0,Georgia
+Flood,South,1112585,2001,1,0,50000.0,South Carolina
+Flood,South,1112587,2001,1,0,25000.0,South Carolina
+Flood,South,1115005,2001,2,0,830000.0,West Virginia
+Flood,South,1115010,2001,1,0,420000.0,West Virginia
+Flood,South,1116837,2001,1,0,20000000.0,Florida
+Flood,South,1120788,2001,1,0,0.0,Virginia
+Flood,South,1121084,2001,1,0,200375000.0,West Virginia
+Flood,South,1121090,2001,1,0,1285000.0,West Virginia
+Flood,South,1121630,2001,2,0,6000000.0,Kentucky
+Flood,South,1123112,2001,1,0,0.0,Florida
+Flood,South,1123510,2001,0,0,120000000.0,Arkansas
+Flood,South,1124470,2001,1,10,233000.0,Texas
+Flood,South,1124472,2001,1,20,100000.0,Texas
+Flood,South,1124474,2001,1,10,100000.0,Texas
+Flood,South,1124478,2001,2,50,500000.0,Texas
+Flood,South,1124482,2001,2,10,500000.0,Texas
+Flood,South,1124495,2001,1,5,80000.0,Texas
+Flood,South,1125327,2001,1,0,50000.0,Texas
+Flood,South,1125448,2001,1,0,955000.0,Mississippi
+Flood,South,1125449,2001,1,0,1370000.0,Tennessee
+Flood,South,1130702,2002,1,13,3785000.0,Tennessee
+Flood,South,1131499,2002,1,0,0.0,Virginia
+Flood,South,1132152,2002,2,0,0.0,Tennessee
+Flood,South,1132357,2002,1,0,0.0,Texas
+Flood,South,1132474,2002,1,0,300000.0,Texas
+Flood,South,1133224,2002,1,0,3000000.0,Texas
+Flood,South,1134434,2002,2,0,89550000.0,West Virginia
+Flood,South,1134435,2002,2,0,25000000.0,Virginia
+Flood,South,1134823,2002,1,0,0.0,Arkansas
+Flood,South,1135392,2002,1,0,0.0,Arkansas
+Flood,South,1136231,2002,1,0,6270000.0,Kentucky
+Flood,South,1139700,2002,1,0,30000.0,Texas
+Flood,South,1139907,2002,4,0,0.0,Texas
+Flood,South,1139914,2002,1,0,0.0,Texas
+Flood,South,1139917,2002,1,0,0.0,Texas
+Flood,South,1139921,2002,1,0,0.0,Texas
+Flood,South,1141994,2002,1,0,0.0,North Carolina
+Flood,South,1142571,2002,1,0,200000.0,Texas
+Flood,South,1143939,2002,1,0,50000.0,Tennessee
+Flood,South,1144262,2002,3,0,34000.0,Mississippi
+Flood,South,1144304,2002,1,0,5000000.0,Texas
+Flood,South,1144643,2002,1,0,0.0,Texas
+Flood,South,1147056,2003,2,0,8600000.0,West Virginia
+Flood,South,1147448,2003,2,1,3074000.0,Virginia
+Flood,South,1147603,2003,2,0,0.0,Tennessee
+Flood,South,1149644,2003,1,0,263935000.0,Mississippi
+Flood,South,1149921,2003,1,0,0.0,Louisiana
+Flood,South,1150723,2003,1,0,442000.0,Alabama
+Flood,South,1151139,2003,1,0,325000.0,Texas
+Flood,South,1151605,2003,4,0,2064000.0,Tennessee
+Flood,South,1153281,2003,1,0,7000.0,Kentucky
+Flood,South,1153727,2003,0,0,1000000000.0,Alabama
+Flood,South,1154065,2003,1,0,0.0,Virginia
+Flood,South,1154093,2003,2,5,25607000.0,Georgia
+Flood,South,1154333,2003,1,0,0.0,West Virginia
+Flood,South,1155111,2003,1,0,15000.0,Kentucky
+Flood,South,1155150,2003,5,0,0.0,North Carolina
+Flood,South,1159416,2003,1,1,800000.0,North Carolina
+Flood,South,1159421,2003,1,0,0.0,North Carolina
+Flood,South,1160149,2003,1,0,1300000.0,Florida
+Flood,South,1160467,2003,1,1,0.0,Virginia
+Flood,South,1160737,2003,2,0,3000000.0,Kentucky
+Flood,South,1163876,2003,1,1,3373000.0,Texas
+Flood,South,1163883,2003,1,0,13730000.0,West Virginia
+Flood,South,1163884,2003,2,0,525000.0,Virginia
+Flood,South,1163888,2003,2,0,12045000.0,West Virginia
+Flood,South,1164979,2003,4,0,0.0,Maryland
+Flood,South,1165972,2004,2,0,10000.0,Kentucky
+Flood,South,1167378,2004,1,7,70000.0,Texas
+Flood,South,1168110,2004,3,0,0.0,Texas
+Flood,South,1168214,2004,2,0,7450000.0,Arkansas
+Flood,South,1168221,2004,2,0,0.0,Oklahoma
+Flood,South,1170640,2004,1,0,16800000.0,West Virginia
+Flood,South,1171496,2004,4,0,0.0,Kentucky
+Flood,South,1171695,2004,3,0,30000.0,Texas
+Flood,South,1174000,2004,2,0,0.0,Virginia
+Flood,South,1175741,2004,3,0,25185000.0,Texas
+Flood,South,1179570,2004,8,0,29000000.0,Virginia
+Flood,South,1179628,2004,1,0,1000.0,Mississippi
+Flood,South,1179933,2004,1,0,0.0,Virginia
+Flood,South,1180005,2004,1,0,4700000.0,West Virginia
+Flood,South,1180034,2004,1,0,103000.0,Kentucky
+Flood,South,1180350,2004,3,0,15000000.0,North Carolina
+Flood,South,1180351,2004,2,0,40000000.0,North Carolina
+Flood,South,1180520,2004,1,0,9500000.0,West Virginia
+Flood,South,1180850,2004,1,0,0.0,Texas
+Flood,South,1181022,2004,1,2,35392000.0,Georgia
+Flood,South,1181040,2004,1,0,0.0,Florida
+Flood,South,1182078,2004,1,0,400000.0,Alabama
+Flood,South,1182093,2004,1,0,0.0,Texas
+Flood,South,1182099,2004,1,0,0.0,Texas
+Flood,South,1182128,2004,1,0,0.0,Texas
+Flood,South,1183176,2004,1,0,0.0,Tennessee
+Flood,South,1184607,2005,1,0,0.0,Arkansas
+Flood,South,1185728,2005,1,0,0.0,Alabama
+Flood,South,1195497,2005,1,0,523000.0,Georgia
+Flood,South,1197577,2005,1,0,4850000.0,Kentucky
+Flood,South,1198041,2005,3,0,85000.0,Texas
+Flood,South,1205804,2006,1,0,20000.0,Kentucky
+Flood,South,1206529,2006,1,0,680000.0,Texas
+Flood,South,1209656,2006,1,0,10000.0,Kentucky
+Flood,South,1210613,2006,1,0,10000.0,Texas
+Flood,South,1212430,2006,1,0,0.0,North Carolina
+Flood,South,1212980,2006,5,1,5522000.0,Maryland
+Flood,South,1214074,2006,1,1,50000.0,Virginia
+Flood,South,1219536,2006,1,0,125000.0,Texas
+Flood,South,1220286,2006,0,0,200000000.0,Texas
+Flood,South,1220790,2006,4,0,1075000.0,Kentucky
+Flood,South,1221028,2006,1,0,0.0,Arkansas
+Flood,South,1221029,2006,1,0,0.0,Arkansas
+Flood,South,1481,2006,1,0,72000.0,Texas
+Flood,South,157,2006,4,0,2664000.0,Texas
+Flood,South,1910,2006,1,0,0.0,Louisiana
+Flood,South,10109,2007,3,0,750000.0,Texas
+Flood,South,10700,2007,1,1,0.0,Texas
+Flood,South,11477,2007,1,0,35000.0,West Virginia
+Flood,South,1881,2007,1,0,75000.0,Texas
+Flood,South,2554,2007,2,0,8000.0,Texas
+Flood,South,2777,2007,4,1,20295000.0,Texas
+Flood,South,4005,2007,3,0,500000.0,Texas
+Flood,South,4009,2007,1,0,0.0,Texas
+Flood,South,5372,2007,1,1,280000.0,Texas
+Flood,South,5573,2007,6,0,244000.0,Texas
+Flood,South,5604,2007,2,0,140000.0,Texas
+Flood,South,5712,2007,4,0,0.0,Texas
+Flood,South,5722,2007,1,0,0.0,Texas
+Flood,South,6184,2007,6,2,78412000.0,Texas
+Flood,South,6403,2007,1,0,9051000.0,Texas
+Flood,South,7128,2007,6,1,4300000.0,Oklahoma
+Flood,South,7138,2007,1,0,1329000.0,Texas
+Flood,South,7464,2007,2,0,137750000.0,Texas
+Flood,South,7996,2007,1,0,1000000.0,Texas
+Flood,South,8622,2007,1,0,0.0,Texas
+Flood,South,9047,2007,4,0,17450000.0,Texas
+Flood,South,9225,2007,1,0,25530000.0,Texas
+Flood,South,14522,2008,1,0,324000.0,Texas
+Flood,South,14672,2008,1,0,0.0,Oklahoma
+Flood,South,14873,2008,1,0,50000.0,Oklahoma
+Flood,South,15020,2008,1,0,5000000.0,Texas
+Flood,South,15112,2008,1,0,32920000.0,Arkansas
+Flood,South,15337,2008,1,0,420000.0,Kentucky
+Flood,South,15394,2008,1,0,450000.0,Arkansas
+Flood,South,15414,2008,1,0,7000000.0,Texas
+Flood,South,15902,2008,2,0,0.0,Tennessee
+Flood,South,15949,2008,2,0,1930000.0,Arkansas
+Flood,South,16442,2008,1,0,7250000.0,Arkansas
+Flood,South,16918,2008,1,0,60000.0,Tennessee
+Flood,South,17004,2008,1,0,210000.0,Tennessee
+Flood,South,17007,2008,2,0,200000.0,Mississippi
+Flood,South,18153,2008,1,0,35500.0,Alabama
+Flood,South,21694,2008,0,0,335181000.0,Texas
+Flood,South,22189,2008,1,1,245000.0,Arkansas
+Flood,South,22921,2008,0,0,367557000.0,Louisiana
+Flood,South,26505,2008,1,0,10750000.0,Georgia
+Flood,South,26087,2009,2,1,725000.0,Alabama
+Flood,South,26842,2009,1,0,115000.0,Texas
+Flood,South,27385,2009,1,1,7330000.0,Texas
+Flood,South,27404,2009,1,0,0.0,Florida
+Flood,South,27412,2009,1,0,750000.0,Mississippi
+Flood,South,27549,2009,1,0,15000.0,Arkansas
+Flood,South,28132,2009,5,0,7501000.0,Texas
+Flood,South,28136,2009,1,0,15779000.0,Texas
+Flood,South,28209,2009,1,0,2000000.0,North Carolina
+Flood,South,28407,2009,1,0,10000.0,Texas
+Flood,South,29104,2009,1,0,68600000.0,Florida
+Flood,South,29221,2009,1,0,1000.0,North Carolina
+Flood,South,29836,2009,1,0,0.0,Kentucky
+Flood,South,29900,2009,3,0,85000.0,Arkansas
+Flood,South,30077,2009,1,0,7430000.0,Alabama
+Flood,South,30078,2009,1,0,375000.0,Oklahoma
+Flood,South,31874,2009,1,0,70000.0,Tennessee
+Flood,South,32238,2009,1,0,577000.0,Texas
+Flood,South,33570,2009,1,0,500000.0,Texas
+Flood,South,33879,2009,1,1,455000.0,Tennessee
+Flood,South,33908,2009,1,0,15545000.0,Arkansas
+Flood,South,34093,2009,2,0,39000.0,Texas
+Flood,South,34371,2009,1,0,10000.0,Kentucky
+Flood,South,34435,2009,1,0,0.0,Arkansas
+Flood,South,34450,2009,10,1,268184720.0,Georgia
+Flood,South,34643,2009,1,0,45000.0,Louisiana
+Flood,South,34742,2009,1,0,3700000.0,Florida
+Flood,South,35900,2009,1,0,0.0,Louisiana
+Flood,South,35488,2010,1,0,0.0,Texas
+Flood,South,36808,2010,2,0,25000.0,North Carolina
+Flood,South,37055,2010,2,0,6300000.0,West Virginia
+Flood,South,37176,2010,1,0,50000.0,Texas
+Flood,South,37554,2010,4,1,5687000.0,Kentucky
+Flood,South,37590,2010,1,0,40200.0,Arkansas
+Flood,South,37592,2010,1,0,47000.0,Arkansas
+Flood,South,37606,2010,18,0,1569463800.0,Tennessee
+Flood,South,38168,2010,1,1,183000.0,Texas
+Flood,South,38670,2010,20,24,9050000.0,Arkansas
+Flood,South,39399,2010,2,0,10220000.0,Mississippi
+Flood,South,39400,2010,4,0,669989000.0,Tennessee
+Flood,South,40294,2010,1,0,5000.0,Texas
+Flood,South,40961,2010,1,0,20100000.0,Texas
+Flood,South,41446,2010,1,136,6100000.0,Oklahoma
+Flood,South,41646,2010,4,0,63000.0,Kentucky
+Flood,South,42055,2010,1,0,5395000.0,Kentucky
+Flood,South,42192,2010,1,0,100000.0,West Virginia
+Flood,South,42405,2010,1,0,0.0,Texas
+Flood,South,42660,2010,3,0,0.0,Texas
+Flood,South,42954,2010,1,0,60000.0,Virginia
+Flood,South,43162,2010,1,0,1000.0,North Carolina
+Flood,South,43500,2010,1,0,0.0,Oklahoma
+Flood,South,43751,2010,2,0,1245000.0,Texas
+Flood,South,44650,2010,1,0,810000.0,Oklahoma
+Flood,South,44844,2010,2,0,27970000.0,Texas
+Flood,South,44915,2010,5,0,72340000.0,North Carolina
+Flood,South,45080,2010,1,0,6580000.0,Texas
+Flood,South,47808,2011,4,0,50000.0,Kentucky
+Flood,South,49115,2011,1,4,150000.0,Kentucky
+Flood,South,49267,2011,1,0,50000.0,West Virginia
+Flood,South,49419,2011,1,0,23389000.0,Arkansas
+Flood,South,49453,2011,1,0,3675000.0,Arkansas
+Flood,South,49622,2011,2,0,120000.0,Louisiana
+Flood,South,49682,2011,1,0,0.0,Arkansas
+Flood,South,49915,2011,1,0,10000.0,Tennessee
+Flood,South,50307,2011,1,7,1025000.0,Mississippi
+Flood,South,50357,2011,5,0,350000.0,Arkansas
+Flood,South,51021,2011,2,0,30000.0,Virginia
+Flood,South,51793,2011,1,0,0.0,Arkansas
+Flood,South,51888,2011,2,0,250250000.0,Arkansas
+Flood,South,51965,2011,4,0,0.0,Arkansas
+Flood,South,52672,2011,1,0,160000.0,Tennessee
+Flood,South,53001,2011,1,0,5185000.0,Kentucky
+Flood,South,53042,2011,1,0,11375000.0,Mississippi
+Flood,South,53125,2011,4,0,6642000.0,Arkansas
+Flood,South,53127,2011,0,0,2003000000.0,Tennessee
+Flood,South,53128,2011,0,0,1001500000.0,Mississippi
+Flood,South,54805,2011,2,0,0.0,Delaware
+Flood,South,57449,2011,2,0,1550000.0,North Carolina
+Flood,South,57686,2011,1,0,20000.0,Mississippi
+Flood,South,57755,2011,1,0,0.0,Maryland
+Flood,South,57811,2011,3,0,0.0,Virginia
+Flood,South,58197,2011,1,1,0.0,Virginia
+Flood,South,58319,2011,1,0,15000.0,Kentucky
+Flood,South,59797,2012,2,0,266000.0,Texas
+Flood,South,60607,2012,1,0,500000.0,Texas
+Flood,South,60909,2012,2,0,890000.0,Arkansas
+Flood,South,61221,2012,0,0,168450000.0,Louisiana
+Flood,South,62342,2012,1,0,30000.0,Virginia
+Flood,South,62403,2012,1,0,1942000.0,Texas
+Flood,South,63337,2012,1,0,3257000.0,Florida
+Flood,South,66106,2012,2,0,710000.0,Texas
+Flood,South,68175,2012,1,0,20000.0,Oklahoma
+Flood,South,71117,2013,0,0,253711000.0,Louisiana
+Flood,South,71384,2013,1,0,0.0,Maryland
+Flood,South,72243,2013,1,0,20000.0,Kentucky
+Flood,South,73482,2013,6,4,13711000.0,Arkansas
+Flood,South,73848,2013,3,0,0.0,Texas
+Flood,South,75037,2013,13,0,235000.0,Oklahoma
+Flood,South,75646,2013,1,1,400000.0,Oklahoma
+Flood,South,76678,2013,2,0,0.0,Virginia
+Flood,South,77229,2013,1,0,70000.0,Oklahoma
+Flood,South,77511,2013,1,1,0.0,Georgia
+Flood,South,78783,2013,1,0,250000.0,South Carolina
+Flood,South,79593,2013,7,0,102200000.0,Texas
+Flood,South,79596,2013,1,0,2000000.0,Texas
+Flood,South,80363,2013,3,2,15000.0,Kentucky
+Flood,South,80653,2013,1,0,0.0,Texas
+Flood,South,81018,2013,1,0,60000.0,Kentucky
+Flood,South,82207,2014,2,0,500000.0,Florida
+Flood,South,82748,2014,3,0,4000.0,Kentucky
+Flood,South,83171,2014,1,0,0.0,Louisiana
+Flood,South,83926,2014,1,0,430000.0,Mississippi
+Flood,South,84407,2014,1,0,0.0,Texas
+Flood,South,84669,2014,0,0,100015000.0,Texas
+Flood,South,84870,2014,1,0,900000.0,Louisiana
+Flood,South,84932,2014,2,0,620000.0,Tennessee
+Flood,South,84976,2014,1,1,33505000.0,Alabama
+Flood,South,85150,2014,1,0,167460000.0,Florida
+Flood,South,85702,2014,1,0,0.0,Texas
+Flood,South,86257,2014,1,0,0.0,Alabama
+Flood,South,86624,2014,1,1,15000.0,Virginia
+Flood,South,86904,2014,1,0,230000.0,Texas
+Flood,South,87139,2014,2,0,0.0,Texas
+Flood,South,87260,2014,2,0,1900000.0,South Carolina
+Flood,South,90415,2014,1,0,0.0,Texas
+Flood,South,90595,2014,1,0,0.0,Texas
+Flood,South,100124,2015,1,1,201000.0,South Carolina
+Flood,South,100423,2015,0,0,1001800000.0,Texas
+Flood,South,100769,2015,2,0,1000000.0,Texas
+Flood,South,101034,2015,2,0,1715000.0,Texas
+Flood,South,101150,2015,5,0,24100000.0,Texas
+Flood,South,101375,2015,1,0,0.0,Alabama
+Flood,South,101491,2015,3,0,20000.0,Tennessee
+Flood,South,101545,2015,4,0,305000.0,Texas
+Flood,South,102154,2015,2,0,3541000.0,Alabama
+Flood,South,102238,2015,2,0,110000.0,Oklahoma
+Flood,South,102658,2015,1,0,553000.0,Tennessee
+Flood,South,102671,2015,1,0,15000.0,Tennessee
+Flood,South,91482,2015,1,0,8000.0,South Carolina
+Flood,South,92553,2015,1,0,75000.0,Virginia
+Flood,South,92739,2015,1,0,0.0,Kentucky
+Flood,South,93045,2015,1,0,0.0,Alabama
+Flood,South,93086,2015,1,0,1390000.0,West Virginia
+Flood,South,93249,2015,2,0,0.0,Oklahoma
+Flood,South,93251,2015,1,0,0.0,Arkansas
+Flood,South,93644,2015,1,0,20000.0,Kentucky
+Flood,South,93831,2015,1,0,0.0,Louisiana
+Flood,South,93881,2015,1,0,40000.0,Kentucky
+Flood,South,94190,2015,0,1,310830000.0,Texas
+Flood,South,94232,2015,1,0,40000.0,Kentucky
+Flood,South,94337,2015,1,2,166000.0,Louisiana
+Flood,South,94847,2015,1,4,870000.0,Texas
+Flood,South,94923,2015,1,0,50000.0,Virginia
+Flood,South,95089,2015,1,0,0.0,Texas
+Flood,South,95205,2015,1,1,70000.0,Mississippi
+Flood,South,95504,2015,2,0,7361000.0,Texas
+Flood,South,95616,2015,1,0,0.0,Arkansas
+Flood,South,95821,2015,1,0,15000.0,Maryland
+Flood,South,95972,2015,5,0,15203000.0,Texas
+Flood,South,96007,2015,1,0,210000.0,Oklahoma
+Flood,South,96026,2015,1,0,150000.0,Arkansas
+Flood,South,96030,2015,1,0,250000.0,Oklahoma
+Flood,South,96032,2015,4,0,105000.0,Oklahoma
+Flood,South,96068,2015,1,0,2950000.0,Tennessee
+Flood,South,96151,2015,1,0,20000.0,Texas
+Flood,South,96224,2015,1,0,895000.0,Texas
+Flood,South,96313,2015,8,0,26015000.0,Texas
+Flood,South,96368,2015,14,0,220000000.0,Texas
+Flood,South,96369,2015,2,0,19000000.0,Texas
+Flood,South,96456,2015,1,0,520000.0,Oklahoma
+Flood,South,96523,2015,2,0,300000.0,Oklahoma
+Flood,South,97008,2015,1,0,0.0,Oklahoma
+Flood,South,97067,2015,2,0,440000.0,Texas
+Flood,South,97082,2015,2,0,30000.0,Maryland
+Flood,South,97125,2015,4,15,3680000.0,Kentucky
+Flood,South,97248,2015,2,0,5040000.0,Oklahoma
+Flood,South,97615,2015,1,0,80000.0,Kentucky
+Flood,South,97941,2015,1,0,70000.0,Kentucky
+Flood,South,98096,2015,1,0,0.0,Texas
+Flood,South,98097,2015,1,0,0.0,Texas
+Flood,South,98954,2015,1,0,0.0,Texas
+Flood,South,99634,2015,10,32,95150000.0,South Carolina
+Flood,South,103186,2016,3,3,49560000.0,Louisiana
+Flood,South,103256,2016,1,0,0.0,Oklahoma
+Flood,South,103329,2016,1,0,0.0,Arkansas
+Flood,South,103734,2016,1,0,954000.0,Texas
+Flood,South,103788,2016,8,0,51302000.0,Texas
+Flood,South,104052,2016,1,0,50000.0,Kentucky
+Flood,South,104081,2016,8,0,2320000.0,Texas
+Flood,South,104446,2016,0,0,140000000.0,Louisiana
+Flood,South,104613,2016,5,0,11740000.0,Texas
+Flood,South,104911,2016,1,2,100000.0,Oklahoma
+Flood,South,105171,2016,2,0,10000.0,Oklahoma
+Flood,South,105397,2016,1,0,509000.0,Texas
+Flood,South,105483,2016,7,0,121060000.0,West Virginia
+Flood,South,105753,2016,2,0,0.0,Texas
+Flood,South,105756,2016,1,0,0.0,Texas
+Flood,South,105930,2016,1,0,700000.0,West Virginia
+Flood,South,106586,2016,1,0,0.0,Texas
+Flood,South,106588,2016,1,0,0.0,Texas
+Flood,South,106642,2016,1,0,0.0,Texas
+Flood,South,106920,2016,1,0,10000.0,Oklahoma
+Flood,South,107241,2016,1,0,51000.0,Texas
+Flood,South,107243,2016,16,0,41000000.0,West Virginia
+Flood,South,107452,2016,9,3,241000.0,Texas
+Flood,South,108184,2016,1,0,15000.0,Texas
+Flood,South,108492,2016,1,0,0.0,Virginia
+Flood,South,108547,2016,2,0,22435000.0,Maryland
+Flood,South,109514,2016,12,0,6982976000.0,Louisiana
+Flood,South,109645,2016,15,0,855830000.0,North Carolina
+Flood,South,109693,2016,1,1,602500000.0,Louisiana
+Flood,South,110040,2016,0,0,1400000000.0,Louisiana
+Flood,South,110427,2016,6,0,0.0,North Carolina
+Flood,South,110904,2016,2,0,18755000.0,North Carolina
+Flood,South,111078,2016,2,0,17775000.0,South Carolina
+Flood,South,111278,2016,1,0,100000.0,Virginia
+Flood,South,111300,2016,1,0,0.0,North Carolina
+Flood,South,111482,2017,1,0,0.0,Florida
+Flood,South,111748,2017,1,0,10000.0,Texas
+Flood,South,113684,2017,1,0,6710000.0,Mississippi
+Flood,South,113947,2017,1,0,0.0,Texas
+Flood,South,114845,2017,1,0,0.0,North Carolina
+Flood,South,115098,2017,1,0,675000.0,Oklahoma
+Flood,South,115099,2017,5,0,40000.0,Arkansas
+Flood,South,115202,2017,1,0,27000.0,Oklahoma
+Flood,South,117502,2017,1,0,1000000.0,Kentucky
+Flood,South,118236,2017,2,0,1865000.0,Florida
+Flood,South,118582,2017,1,0,0.0,Texas
+Flood,South,119520,2017,0,0,514100000.0,Florida
+Flood,South,119746,2017,18,1,5290000000.0,Texas
+Flood,South,119753,2017,55,0,38250641000.0,Texas
+Flood,South,121489,2018,2,0,12000.0,West Virginia
+Flood,South,122785,2018,1,0,0.0,Kentucky
+Flood,South,122910,2018,1,0,2305000.0,Kentucky
+Flood,South,123509,2018,1,0,840000.0,Kentucky
+Flood,South,123784,2018,1,0,0.0,Oklahoma
+Flood,South,123877,2018,1,0,0.0,Oklahoma
+Flood,South,126459,2018,1,0,22110000.0,Maryland
+Flood,South,126462,2018,3,0,5216000.0,Virginia
+Flood,South,127056,2018,1,0,0.0,Tennessee
+Flood,South,128323,2018,0,0,115750000.0,Texas
+Flood,South,128981,2018,1,0,1531000.0,Kentucky
+Flood,South,130244,2018,1,0,3510850.0,Virginia
+Flood,South,130416,2018,2,0,0.0,Maryland
+Flood,South,130716,2018,5,0,16596500.0,Virginia
+Flood,South,130719,2018,3,0,8620000.0,North Carolina
+Flood,South,130979,2018,3,0,0.0,North Carolina
+Flood,South,130991,2018,1,0,111000.0,Kentucky
+Flood,South,130999,2018,1,0,155000.0,Kentucky
+Flood,South,131166,2018,4,0,640513310.0,North Carolina
+Flood,South,131188,2018,4,0,280000.0,South Carolina
+Flood,South,131255,2018,3,0,75000.0,Texas
+Flood,South,131296,2018,1,0,270000.0,Texas
+Flood,South,131617,2018,1,0,1590000.0,Tennessee
+Flood,South,131692,2018,2,0,89000.0,North Carolina
+Flood,South,131740,2018,4,3,9000000.0,Texas
+Flood,South,131817,2018,1,0,0.0,Texas
+Flood,South,131818,2018,1,0,111000000.0,Texas
+Flood,South,132042,2018,2,0,110000.0,Oklahoma
+Flood,South,132669,2018,1,0,10000.0,Kentucky
+Flood,South,133063,2018,2,0,0.0,Texas
+Flood,South,133536,2018,1,0,0.0,Tennessee
+Flood,South,133347,2019,2,1,675200.0,Kentucky
+Flood,South,134720,2019,1,0,0.0,Kentucky
+Flood,South,135086,2019,1,0,2764430.0,Tennessee
+Flood,South,135114,2019,2,0,0.0,Louisiana
+Flood,South,135130,2019,1,0,0.0,Arkansas
+Flood,South,135179,2019,1,0,62608000.0,Tennessee
+Flood,South,135513,2019,1,1,0.0,Alabama
+Flood,South,135585,2019,1,0,5000.0,Kentucky
+Flood,South,135810,2019,3,1,70000.0,Texas
+Flood,South,135859,2019,1,0,0.0,Louisiana
+Flood,South,136142,2019,1,0,0.0,Oklahoma
+Flood,South,136819,2019,1,0,750000.0,Louisiana
+Flood,South,137018,2019,1,0,0.0,Oklahoma
+Flood,South,137027,2019,2,0,25000.0,Oklahoma
+Flood,South,137253,2019,2,0,100000.0,Texas
+Flood,South,137292,2019,1,0,0.0,Texas
+Flood,South,138259,2019,2,0,0.0,Oklahoma
+Flood,South,138260,2019,1,0,0.0,Arkansas
+Flood,South,138793,2019,1,0,5000.0,Texas
+Flood,South,139257,2019,1,0,0.0,Oklahoma
+Flood,South,139264,2019,1,0,10000.0,Arkansas
+Flood,South,139648,2019,1,0,2533000.0,North Carolina
+Flood,South,139903,2019,1,0,100000.0,Kentucky
+Flood,South,141605,2019,1,0,640000.0,Arkansas
+Flood,South,141836,2019,2,3,565155000.0,Texas
+Flood,South,142104,2019,3,0,360000000.0,Texas
+Flood,South,143721,2019,1,0,43000.0,Kentucky
+Flood,South,143865,2019,1,2,0.0,Alabama
+Flood,South,144521,2019,2,0,0.0,Mississippi
+Flood,South,145019,2019,1,2,5000.0,Kentucky
+Flood,South,145136,2019,1,0,28000.0,Tennessee
+Flood,South,143960,2020,1,0,20000.0,Oklahoma
+Flood,South,144530,2020,1,0,0.0,Alabama
+Flood,South,144560,2020,1,0,16412400.0,Kentucky
+Flood,South,145362,2020,1,0,559000.0,Tennessee
+Flood,South,145386,2020,1,0,0.0,Kentucky
+Flood,South,145424,2020,1,0,10000.0,Texas
+Flood,South,145835,2020,1,0,10000.0,Tennessee
+Flood,South,146361,2020,5,0,3000.0,Kentucky
+Flood,South,146454,2020,1,0,0.0,Louisiana
+Flood,South,147577,2020,1,0,260000.0,North Carolina
+Flood,South,147970,2020,1,1,305000.0,Kentucky
+Flood,South,150353,2020,0,0,141460000.0,Texas
+Flood,South,151976,2020,1,0,0.0,Oklahoma
+Flood,South,152103,2020,2,0,190000.0,North Carolina
+Flood,South,152607,2020,2,0,0.0,Texas
+Flood,South,153160,2020,1,0,60000.0,North Carolina
+Flood,South,154105,2020,1,0,380000.0,North Carolina
+Flood,South,154480,2020,7,0,2502000.0,North Carolina
+Flood,South,155317,2021,1,0,0.0,Kentucky
+Flood,South,156063,2021,1,0,3489000.0,Tennessee
+Flood,South,157248,2021,7,0,24180080.0,Tennessee
+Flood,South,157799,2021,1,0,2000.0,Arkansas
+Flood,South,157999,2021,1,0,0.0,Alabama
+Flood,South,158892,2021,2,0,112000.0,Louisiana
+Flood,South,158930,2021,2,0,500330000.0,Louisiana
+Flood,South,159264,2021,1,1,0.0,Texas
+Flood,South,160072,2021,1,0,1016500.0,Texas
+Flood,South,160354,2021,1,0,500000.0,Texas
+Flood,South,160373,2021,1,0,3350000.0,Alabama
+Flood,South,160374,2021,1,0,12000.0,Texas
+Flood,South,160909,2021,1,0,2510000.0,Virginia
+Flood,South,161167,2021,3,7,1800000.0,Mississippi
+Flood,South,161401,2021,1,0,0.0,Alabama
+Flood,South,161577,2021,1,0,2005000.0,Kentucky
+Flood,South,162046,2021,2,0,0.0,Alabama
+Flood,South,162118,2021,20,0,101034600.0,Tennessee
+Flood,South,162128,2021,1,0,0.0,Louisiana
+Flood,South,162340,2021,2,0,50000.0,Texas
+Flood,South,162681,2021,5,0,206518500.0,North Carolina
+Flood,South,162854,2021,2,0,0.0,Texas
+Flood,South,163105,2021,1,0,0.0,Alabama
+Flood,South,163204,2021,1,4,1200000.0,Maryland
+Flood,South,163576,2021,2,0,0.0,Alabama
+Flood,South,163999,2021,1,1,45000.0,Tennessee
+Flood,South,164737,2021,1,0,0.0,Kentucky
+Flood,South,165074,2022,1,0,31000.0,West Virginia
+Flood,South,167619,2022,1,0,1132750.0,West Virginia
+Flood,South,168142,2022,1,0,50000.0,Arkansas
+Flood,South,168227,2022,1,1,0.0,Alabama
+Flood,South,168231,2022,3,0,0.0,Alabama
+Flood,South,168704,2022,1,0,5000.0,West Virginia
+Flood,South,169580,2022,1,0,50000.0,Arkansas
+Flood,South,169894,2022,1,0,0.0,Oklahoma
+Flood,South,170379,2022,2,2,160000.0,Texas
+Flood,South,171291,2022,1,0,0.0,Kentucky
+Flood,South,172563,2022,40,0,35000.0,Kentucky
+Flood,South,172715,2022,2,0,0.0,Arkansas
+Flood,South,173247,2022,1,0,1352720000.0,Texas
+Flood,South,174333,2022,2,2,0.0,Oklahoma
+Flood,South,174569,2022,6,0,1044000000.0,Florida
+Flood,South,176066,2022,1,0,0.0,Kentucky
+Flood,South,176329,2023,1,0,0.0,Kentucky
+Flood,South,176590,2023,1,0,128650.0,West Virginia
+Flood,South,177961,2023,1,0,100000.0,Texas
+Flood,South,178658,2023,1,0,0.0,Arkansas
+Flood,South,179847,2023,1,0,0.0,Louisiana
+Flood,South,183971,2023,1,1,12000.0,North Carolina
+Flood,South,184211,2023,1,0,10000.0,Kentucky
+Flood,South,184420,2023,1,0,0.0,Kentucky
+Flood,South,187668,2023,1,0,40000.0,South Carolina
+Flood,South,187243,2024,1,0,0.0,Texas
+Flood,South,188078,2024,1,0,0.0,West Virginia
+Flood,South,188414,2024,1,0,5000.0,Virginia
+Flood,South,189130,2024,1,0,0.0,Oklahoma
+Flood,South,189707,2024,1,0,12000.0,West Virginia
+Flood,South,189709,2024,1,0,54000.0,West Virginia
+Flood,South,189932,2024,1,0,16500000.0,Tennessee
+Flood,South,190046,2024,1,0,20000.0,Kentucky
+Flood,South,190689,2024,1,0,225000.0,Texas
+Flood,South,190986,2024,1,0,673000.0,Texas
+Flood,South,192256,2024,1,0,170000.0,Mississippi
+Flood,South,192344,2024,2,0,0.0,Arkansas
+Flood,South,192359,2024,1,0,0.0,Kentucky
+Flood,South,195468,2024,3,4,374000000.0,North Carolina
+Flood,South,195584,2024,1,0,103970000.0,Virginia
+Flood,South,195886,2024,0,0,120000000.0,Virginia
+Flood,South,195887,2024,17,0,151544300.0,Tennessee
+Flood,South,195949,2024,1,0,11000.0,North Carolina
+Flood,South,195961,2024,1,0,257000.0,North Carolina
+Flood,South,196573,2024,1,0,0.0,Texas
+Flood,South,196694,2024,64,0,1585326500.0,North Carolina
+Flood,South,196874,2024,0,1,128600000.0,Louisiana
+Flood,South,196927,2024,2,0,1881000.0,South Carolina
+Flood,South,196957,2024,2,0,0.0,South Carolina
+Flood,South,197081,2024,2,0,15000.0,Oklahoma
+Flood,South,197213,2024,0,0,295400000.0,Florida
+Flood,South,197467,2024,1,0,0.0,Texas
+Flood,South,198345,2024,2,0,65000.0,Texas
+Flood,West,1092629,2000,1,2,385000.0,California
+Flood,West,1092635,2000,2,4,60000.0,California
+Flood,West,1101813,2000,1,0,0.0,Colorado
+Flood,West,1103788,2000,1,0,10200000.0,Arizona
+Flood,West,1119688,2001,1,0,1500000.0,Washington
+Flood,West,1119804,2001,1,0,15000.0,Arizona
+Flood,West,1122556,2001,3,0,0.0,Arizona
+Flood,West,1122558,2001,2,0,0.0,Arizona
+Flood,West,1125818,2001,1,0,0.0,Utah
+Flood,West,1134636,2002,3,0,1000000.0,Alaska
+Flood,West,1145074,2002,1,1,0.0,Nevada
+Flood,West,1145290,2002,3,2,860000.0,California
+Flood,West,1147164,2003,1,0,0.0,California
+Flood,West,1158999,2003,1,1,80000.0,Arizona
+Flood,West,1160111,2003,3,0,50000.0,California
+Flood,West,1161241,2003,1,0,0.0,Arizona
+Flood,West,1161248,2003,1,0,50000.0,Arizona
+Flood,West,1165244,2003,2,5,2250000.0,California
+Flood,West,2152103,2003,2,0,0.0,Hawaii
+Flood,West,1176807,2004,1,2,0.0,Arizona
+Flood,West,1177619,2004,2,0,20000000.0,California
+Flood,West,1179202,2004,1,0,0.0,Arizona
+Flood,West,1180931,2004,1,0,0.0,California
+Flood,West,1181462,2004,1,0,2721000.0,California
+Flood,West,1184695,2005,1,0,0.0,California
+Flood,West,1184792,2005,1,0,10000.0,California
+Flood,West,1185407,2005,1,6,300000000.0,Utah
+Flood,West,1185456,2005,1,0,75000.0,California
+Flood,West,1186695,2005,2,0,0.0,California
+Flood,West,1188889,2005,1,0,30000.0,New Mexico
+Flood,West,1191952,2005,2,0,100000.0,Colorado
+Flood,West,1197011,2005,1,0,5000.0,Arizona
+Flood,West,1197033,2005,1,0,10000.0,Arizona
+Flood,West,1197728,2005,2,0,300000.0,Arizona
+Flood,West,1202217,2005,1,0,7000000.0,California
+Flood,West,1202570,2005,0,0,107000000.0,California
+Flood,West,1202572,2005,0,0,108000000.0,California
+Flood,West,1203164,2006,3,3,32300000.0,California
+Flood,West,1203477,2006,0,0,107000000.0,California
+Flood,West,1203478,2006,0,0,147500000.0,California
+Flood,West,1203479,2006,0,0,108000000.0,California
+Flood,West,1205124,2006,7,0,0.0,Hawaii
+Flood,West,1218554,2006,1,0,0.0,New Mexico
+Flood,West,1218556,2006,2,0,0.0,New Mexico
+Flood,West,1218598,2006,2,0,10000.0,Arizona
+Flood,West,1218759,2006,2,1,0.0,Utah
+Flood,West,1221257,2006,2,0,0.0,Arizona
+Flood,West,1221379,2006,1,0,80000.0,Arizona
+Flood,West,1525,2006,1,0,750000.0,Washington
+Flood,West,707,2006,2,0,28510000.0,Washington
+Flood,West,10649,2007,1,0,0.0,Arizona
+Flood,West,12182,2007,2,0,50012000.0,Washington
+Flood,West,13043,2007,2,0,75524000.0,Oregon
+Flood,West,6392,2007,1,0,5000.0,Arizona
+Flood,West,6650,2007,2,0,20000.0,Arizona
+Flood,West,7327,2007,1,0,100000.0,Arizona
+Flood,West,8978,2007,2,0,2000.0,Arizona
+Flood,West,13460,2008,1,1,50000.0,California
+Flood,West,17558,2008,3,0,40000.0,New Mexico
+Flood,West,17596,2008,2,3,625000.0,Arizona
+Flood,West,17888,2008,1,0,25000.0,New Mexico
+Flood,West,17972,2008,1,0,0.0,Arizona
+Flood,West,18353,2008,1,0,25000000.0,New Mexico
+Flood,West,19267,2008,3,0,0.0,Arizona
+Flood,West,20092,2008,2,0,0.0,Alaska
+Flood,West,20605,2008,1,3,0.0,Wyoming
+Flood,West,20610,2008,1,0,50000.0,Arizona
+Flood,West,21556,2008,1,0,10000.0,California
+Flood,West,23218,2008,2,2,0.0,Utah
+Flood,West,25122,2009,1,0,250000.0,Oregon
+Flood,West,26285,2009,1,0,23000.0,California
+Flood,West,30626,2009,1,0,0.0,Idaho
+Flood,West,31994,2009,1,0,1100.0,New Mexico
+Flood,West,36103,2010,1,0,3200000.0,California
+Flood,West,36168,2010,1,0,500000.0,Arizona
+Flood,West,36727,2010,1,0,75000.0,California
+Flood,West,40132,2010,1,0,0.0,Alaska
+Flood,West,40887,2010,1,0,620000.0,Arizona
+Flood,West,43383,2010,1,0,12000.0,New Mexico
+Flood,West,43460,2010,1,0,2000000.0,Arizona
+Flood,West,46877,2010,2,0,147311500.0,California
+Flood,West,48986,2011,1,0,0.0,California
+Flood,West,51774,2011,2,0,13570000.0,Montana
+Flood,West,51885,2011,1,0,0.0,Montana
+Flood,West,53088,2011,4,2,0.0,Wyoming
+Flood,West,54482,2011,1,1,0.0,Hawaii
+Flood,West,55815,2011,1,2,200000.0,Utah
+Flood,West,57980,2011,1,0,1500000.0,Arizona
+Flood,West,58443,2011,1,0,24000000.0,Alaska
+Flood,West,59811,2012,2,0,0.0,Oregon
+Flood,West,64873,2012,1,0,0.0,Arizona
+Flood,West,65242,2012,1,0,0.0,Arizona
+Flood,West,65743,2012,1,0,5243000.0,Arizona
+Flood,West,66297,2012,1,0,5275000.0,Nevada
+Flood,West,67045,2012,1,0,20107000.0,Nevada
+Flood,West,67543,2012,1,0,18460000.0,Alaska
+Flood,West,68142,2012,1,0,50000.0,Utah
+Flood,West,68976,2012,1,1,116000.0,Arizona
+Flood,West,69893,2012,1,0,2000.0,California
+Flood,West,72476,2012,1,0,0.0,Hawaii
+Flood,West,71591,2013,1,0,0.0,Hawaii
+Flood,West,72644,2013,1,0,0.0,Arizona
+Flood,West,74724,2013,1,0,70000.0,New Mexico
+Flood,West,76901,2013,1,3,2000000.0,Colorado
+Flood,West,77539,2013,1,0,11490000.0,New Mexico
+Flood,West,78174,2013,1,0,41566000.0,California
+Flood,West,78705,2013,1,0,0.0,Colorado
+Flood,West,78749,2013,1,0,0.0,Colorado
+Flood,West,78923,2013,6,5,653696000.0,Colorado
+Flood,West,79108,2013,1,0,0.0,Arizona
+Flood,West,79525,2013,1,0,500000.0,New Mexico
+Flood,West,89129,2014,1,0,25000.0,New Mexico
+Flood,West,89366,2014,1,0,20000.0,Utah
+Flood,West,89550,2014,1,0,3000.0,California
+Flood,West,89660,2014,1,0,40800.0,New Mexico
+Flood,West,89670,2014,1,1,0.0,Oregon
+Flood,West,89896,2014,2,0,47000.0,Arizona
+Flood,West,90081,2014,2,0,0.0,California
+Flood,West,90363,2014,1,0,850000.0,California
+Flood,West,90483,2014,1,2,1500000.0,Utah
+Flood,West,100391,2015,1,0,500000.0,Arizona
+Flood,West,100419,2015,1,0,5000.0,Arizona
+Flood,West,100563,2015,20,3,750000.0,Utah
+Flood,West,100747,2015,1,0,2000.0,California
+Flood,West,102398,2015,1,1,2588000.0,Oregon
+Flood,West,102513,2015,1,0,0.0,Hawaii
+Flood,West,95621,2015,1,3,225000.0,New Mexico
+Flood,West,95853,2015,1,0,550000.0,New Mexico
+Flood,West,97376,2015,1,0,15000.0,New Mexico
+Flood,West,99142,2015,3,0,1700000.0,Alaska
+Flood,West,99277,2015,1,0,60000.0,New Mexico
+Flood,West,107042,2016,1,0,1050000.0,New Mexico
+Flood,West,107188,2016,2,1,24000.0,Nevada
+Flood,West,108117,2016,2,0,0.0,New Mexico
+Flood,West,111503,2016,1,0,0.0,Hawaii
+Flood,West,112417,2017,1,0,0.0,Hawaii
+Flood,West,113055,2017,2,11,415000.0,California
+Flood,West,113407,2017,1,0,10000.0,Wyoming
+Flood,West,113734,2017,1,2,3615000.0,California
+Flood,West,113902,2017,2,0,8250000.0,California
+Flood,West,113977,2017,0,0,549000000.0,California
+Flood,West,114314,2017,1,0,0.0,Arizona
+Flood,West,117069,2017,1,0,13803000.0,Idaho
+Flood,West,119017,2017,1,0,61000.0,Nevada
+Flood,West,119185,2017,10,0,0.0,Arizona
+Flood,West,120549,2017,2,0,0.0,New Mexico
+Flood,West,122579,2018,1,0,0.0,Hawaii
+Flood,West,122998,2018,1,0,900000.0,Oregon
+Flood,West,123057,2018,2,0,2000000.0,California
+Flood,West,126708,2018,1,0,500000.0,Colorado
+Flood,West,129126,2018,1,0,1500000.0,Hawaii
+Flood,West,130175,2018,1,0,50000.0,California
+Flood,West,130295,2018,1,0,50000.0,Arizona
+Flood,West,130627,2018,1,0,15000.0,Arizona
+Flood,West,130631,2018,1,0,12000.0,Arizona
+Flood,West,133020,2019,1,0,0.0,California
+Flood,West,134401,2019,1,0,102000.0,California
+Flood,West,134538,2019,0,4,107480000.0,California
+Flood,West,134689,2019,1,0,0.0,California
+Flood,West,138447,2019,2,0,0.0,Colorado
+Flood,West,138449,2019,1,0,0.0,Colorado
+Flood,West,138450,2019,1,0,0.0,Colorado
+Flood,West,138453,2019,1,0,0.0,Colorado
+Flood,West,138756,2019,1,0,35000.0,Colorado
+Flood,West,139274,2019,1,1,20000.0,Arizona
+Flood,West,143398,2019,3,0,50000.0,Arizona
+Flood,West,144413,2019,1,0,0.0,Arizona
+Flood,West,144901,2020,1,0,0.0,Arizona
+Flood,West,145223,2020,1,0,40579000.0,Oregon
+Flood,West,146714,2020,1,0,0.0,California
+Flood,West,148198,2020,1,0,0.0,Colorado
+Flood,West,148239,2020,2,0,0.0,Utah
+Flood,West,150855,2020,2,3,10000.0,Arizona
+Flood,West,151543,2020,1,0,52000.0,Arizona
+Flood,West,153301,2020,0,0,250000000.0,Washington
+Flood,West,155647,2021,1,8,1000000.0,California
+Flood,West,157472,2021,1,0,1810000.0,New Mexico
+Flood,West,158989,2021,3,0,8000.0,New Mexico
+Flood,West,159213,2021,1,0,25000.0,New Mexico
+Flood,West,160227,2021,1,0,37000.0,New Mexico
+Flood,West,160878,2021,4,0,500000.0,Colorado
+Flood,West,161016,2021,2,0,8124000.0,Arizona
+Flood,West,161611,2021,1,0,2655000.0,Arizona
+Flood,West,161614,2021,1,1,0.0,Arizona
+Flood,West,161919,2021,1,4,100000.0,Arizona
+Flood,West,162202,2021,1,0,0.0,Arizona
+Flood,West,162203,2021,2,0,0.0,Arizona
+Flood,West,162385,2021,1,0,0.0,Arizona
+Flood,West,162570,2021,2,0,25134500.0,Arizona
+Flood,West,162616,2021,1,1,12107200.0,Utah
+Flood,West,162940,2021,2,0,1005000.0,California
+Flood,West,164514,2021,1,0,54921000.0,Washington
+Flood,West,164539,2021,1,0,12100000.0,Washington
+Flood,West,164692,2022,2,0,3390000.0,Washington
+Flood,West,169843,2022,2,0,350000.0,Colorado
+Flood,West,169936,2022,1,0,0.0,New Mexico
+Flood,West,170069,2022,3,0,2500000.0,New Mexico
+Flood,West,170933,2022,1,1,20000.0,New Mexico
+Flood,West,172913,2022,1,0,84000.0,Arizona
+Flood,West,173733,2022,1,1,30000.0,Utah
+Flood,West,175023,2022,3,0,0.0,California
+Flood,West,175410,2022,1,0,20000.0,Arizona
+Flood,West,177436,2022,1,0,0.0,California
+Flood,West,175359,2023,2,0,18131100.0,California
+Flood,West,176633,2023,1,0,0.0,Hawaii
+Flood,West,176789,2023,1,1,40.0,California
+Flood,West,177003,2023,3,0,134000000.0,California
+Flood,West,177029,2023,2,0,0.0,California
+Flood,West,177378,2023,1,0,0.0,California
+Flood,West,177417,2023,2,1,0.0,California
+Flood,West,177450,2023,0,0,272190000.0,California
+Flood,West,178417,2023,2,0,0.0,California
+Flood,West,178569,2023,1,0,0.0,Colorado
+Flood,West,178737,2023,2,1,70000.0,Utah
+Flood,West,178824,2023,1,0,65000.0,Arizona
+Flood,West,178953,2023,1,0,0.0,Colorado
+Flood,West,179034,2023,3,0,0.0,Arizona
+Flood,West,179342,2023,1,0,0.0,Colorado
+Flood,West,179833,2023,1,0,0.0,Colorado
+Flood,West,179889,2023,2,0,30000.0,Arizona
+Flood,West,179895,2023,1,0,0.0,Colorado
+Flood,West,180676,2023,2,0,500.0,Utah
+Flood,West,180973,2023,2,0,60000.0,Montana
+Flood,West,181814,2023,1,0,355000.0,Colorado
+Flood,West,182050,2023,1,5,75000.0,Colorado
+Flood,West,184940,2023,0,0,512081000.0,California
+Flood,West,184942,2023,1,0,100000.0,Nevada
+Flood,West,185066,2023,1,0,0.0,Utah
+Flood,West,186051,2023,2,0,673000.0,Nevada
+Flood,West,187266,2023,1,0,0.0,Utah
+Flood,West,187416,2023,2,1,0.0,Utah
+Flood,West,187822,2023,1,0,0.0,Oregon
+Flood,West,187518,2024,1,0,0.0,California
+Flood,West,187884,2024,2,0,30530000.0,California
+Flood,West,189032,2024,1,0,395000.0,California
+Flood,West,189035,2024,1,0,0.0,California
+Flood,West,190522,2024,1,0,3400000.0,Colorado
+Flood,West,190671,2024,1,0,0.0,New Mexico
+Flood,West,191192,2024,2,0,10000.0,Arizona
+Flood,West,192923,2024,1,1,105000.0,New Mexico
+Flood,West,193465,2024,1,0,0.0,Colorado
+Flood,West,193838,2024,2,0,0.0,Utah
+Flood,West,195881,2024,2,0,510500000.0,New Mexico
+Flood,West,196119,2024,1,0,1000000.0,Arizona
+Flood,West,196910,2024,1,0,130.0,California
+Flood,West,197027,2024,2,0,0.0,California
+Flood,West,197351,2024,1,0,1000.0,Arizona
+Hurricane,Northeast,1163161,2003,1,1,0.0,New York
+Hurricane,Northeast,54808,2011,1,0,3585000.0,Pennsylvania
+Hurricane,Northeast,56886,2011,1,2,0.0,New Hampshire
+Hurricane,Northeast,57942,2011,1,2,0.0,Connecticut
+Hurricane,Northeast,58163,2011,3,0,0.0,New York
+Hurricane,Northeast,152371,2020,1,0,43600000.0,Connecticut
+Hurricane,Northeast,152384,2020,7,1,18880000.0,New York
+Hurricane,Northeast,152460,2020,1,0,55000.0,New Hampshire
+Hurricane,Northeast,186211,2023,1,0,0.0,Maine
+Hurricane,South,1118293,2001,22,0,5149758000.0,Texas
+Hurricane,South,1121424,2001,1,0,0.0,Florida
+Hurricane,South,1143963,2002,0,0,108630000.0,Louisiana
+Hurricane,South,1143965,2002,1,0,25000000.0,Mississippi
+Hurricane,South,1144282,2002,0,3,536000000.0,Louisiana
+Hurricane,South,1144604,2002,0,0,149580000.0,Louisiana
+Hurricane,South,1158433,2003,1,0,800000.0,Texas
+Hurricane,South,1162664,2003,1,0,7293000.0,North Carolina
+Hurricane,South,1163016,2003,0,0,449850000.0,North Carolina
+Hurricane,South,1163188,2003,2,0,516921000.0,Virginia
+Hurricane,South,1163189,2003,2,0,9700000.0,Virginia
+Hurricane,South,1163190,2003,3,0,52211000.0,Virginia
+Hurricane,South,1163191,2003,1,0,16899000.0,North Carolina
+Hurricane,South,1163734,2003,1,200,530660000.0,Maryland
+Hurricane,South,1178038,2004,7,780,5707600000.0,Florida
+Hurricane,South,1179485,2004,4,0,0.0,Florida
+Hurricane,South,1179487,2004,1,0,0.0,Florida
+Hurricane,South,1179490,2004,1,0,2000800.0,Mississippi
+Hurricane,South,1179616,2004,2,0,52000000.0,Florida
+Hurricane,South,1179617,2004,1,0,900000.0,Florida
+Hurricane,South,1179850,2004,0,0,2525000000.0,Alabama
+Hurricane,South,1179851,2004,7,0,4025000000.0,Florida
+Hurricane,South,1179869,2004,0,0,711000000.0,Florida
+Hurricane,South,1179870,2004,0,0,353000000.0,Florida
+Hurricane,South,1180469,2004,1,0,179400000.0,Florida
+Hurricane,South,1180471,2004,0,0,134800000.0,Florida
+Hurricane,South,1180476,2004,6,16,90425000.0,Florida
+Hurricane,South,1181034,2004,0,0,4923200000.0,Florida
+Hurricane,South,1181037,2004,0,0,388600000.0,Florida
+Hurricane,South,1190954,2005,1,0,0.0,Florida
+Hurricane,South,1194650,2005,0,0,1500300000.0,Florida
+Hurricane,South,1194651,2005,0,0,120100000.0,Alabama
+Hurricane,South,1196431,2005,6,0,523000000.0,Florida
+Hurricane,South,1197145,2005,0,0,1000000000.0,Alabama
+Hurricane,South,1197146,2005,0,0,250000000.0,Mississippi
+Hurricane,South,1197147,2005,0,0,100000000.0,Florida
+Hurricane,South,1198432,2005,15,104,7390300000.0,Mississippi
+Hurricane,South,1198565,2005,816,0,16929400000.0,Louisiana
+Hurricane,South,1198566,2005,166,0,7347400000.0,Mississippi
+Hurricane,South,1198862,2005,1,0,7150000.0,Florida
+Hurricane,South,1198928,2005,1,0,3995000000.0,Louisiana
+Hurricane,South,1198929,2005,1,0,2090000000.0,Texas
+Hurricane,South,1199629,2005,3,3,159500000.0,Texas
+Hurricane,South,1199954,2005,5,0,10000000000.0,Florida
+Hurricane,South,1200006,2005,0,0,101000000.0,Florida
+Hurricane,South,1200972,2005,1,0,0.0,Texas
+Hurricane,South,10942,2007,1,12,35060000.0,Texas
+Hurricane,South,20292,2008,6,0,0.0,Florida
+Hurricane,South,21694,2008,0,4,1050000000.0,Texas
+Hurricane,South,22486,2008,1,4,2264000.0,Florida
+Hurricane,South,22510,2008,1,7,7450000.0,Louisiana
+Hurricane,South,22617,2008,1,0,13150000.0,Georgia
+Hurricane,South,22709,2008,3,0,49500000.0,Florida
+Hurricane,South,22817,2008,1,0,580000.0,Florida
+Hurricane,South,22829,2008,1,0,0.0,Florida
+Hurricane,South,23116,2008,1,3,882000.0,Arkansas
+Hurricane,South,23130,2008,3,0,123607500.0,Louisiana
+Hurricane,South,23202,2008,24,2409,5123000000.0,Texas
+Hurricane,South,23381,2008,4,0,935000000.0,Louisiana
+Hurricane,South,23383,2008,0,0,283100000.0,Louisiana
+Hurricane,South,23384,2008,0,0,348000000.0,Texas
+Hurricane,South,33256,2009,1,0,200000.0,Florida
+Hurricane,South,35280,2009,1,0,0.0,Louisiana
+Hurricane,South,54806,2011,1,0,1595000.0,Maryland
+Hurricane,South,57414,2011,1,0,28900000.0,Virginia
+Hurricane,South,57500,2011,4,1,379200000.0,North Carolina
+Hurricane,South,57528,2011,2,0,29483000.0,Virginia
+Hurricane,South,67740,2012,0,0,117340500.0,Louisiana
+Hurricane,South,67741,2012,1,1,1700000.0,Mississippi
+Hurricane,South,68196,2012,3,0,0.0,Florida
+Hurricane,South,77044,2013,1,0,0.0,South Carolina
+Hurricane,South,110290,2016,1,0,2083000000.0,Florida
+Hurricane,South,110427,2016,1,1,0.0,North Carolina
+Hurricane,South,110737,2016,9,2,605375000.0,Florida
+Hurricane,South,110795,2016,3,4,0.0,Georgia
+Hurricane,South,110904,2016,4,0,91000000.0,North Carolina
+Hurricane,South,111078,2016,3,0,223000000.0,South Carolina
+Hurricane,South,118772,2017,10,0,1339500000.0,Florida
+Hurricane,South,119520,2017,15,0,1828070000.0,Florida
+Hurricane,South,119753,2017,0,0,2866000000.0,Texas
+Hurricane,South,119859,2017,3,64,4206031000.0,Texas
+Hurricane,South,119912,2017,3,0,27640000.0,Florida
+Hurricane,South,119913,2017,1,0,54015000.0,Georgia
+Hurricane,South,120347,2017,2,8,28515000.0,Georgia
+Hurricane,South,120690,2017,38,0,777745000.0,Florida
+Hurricane,South,120809,2017,8,40,0.0,Florida
+Hurricane,South,130185,2018,46,0,10350849000.0,Florida
+Hurricane,South,130186,2018,1,0,4409207000.0,Georgia
+Hurricane,South,130719,2018,0,1,1300260000.0,North Carolina
+Hurricane,South,130979,2018,5,0,388924000.0,North Carolina
+Hurricane,South,131166,2018,5,0,16525000.0,North Carolina
+Hurricane,South,131188,2018,2,0,3083000.0,South Carolina
+Hurricane,South,131204,2018,1,0,0.0,Florida
+Hurricane,South,131561,2018,1,0,0.0,North Carolina
+Hurricane,South,140840,2019,1,0,0.0,Florida
+Hurricane,South,149494,2020,1,1,1610000.0,Maryland
+Hurricane,South,150353,2020,5,0,764340000.0,Texas
+Hurricane,South,150748,2020,1,0,0.0,Texas
+Hurricane,South,150749,2020,1,1,0.0,Louisiana
+Hurricane,South,152321,2020,23,0,10679000000.0,Louisiana
+Hurricane,South,152434,2020,5,18,1710000000.0,Texas
+Hurricane,South,152629,2020,3,0,0.0,Georgia
+Hurricane,South,152845,2020,2,0,312495000.0,Alabama
+Hurricane,South,152941,2020,0,0,223120000.0,Florida
+Hurricane,South,153528,2020,4,0,3270000000.0,Louisiana
+Hurricane,South,153663,2020,1,1,275800000.0,Louisiana
+Hurricane,South,153664,2020,1,0,105150000.0,Mississippi
+Hurricane,South,153671,2020,1,0,50625000.0,Florida
+Hurricane,South,153733,2020,0,0,100000000.0,Texas
+Hurricane,South,162128,2021,28,0,8575000000.0,Louisiana
+Hurricane,South,173080,2022,3,0,0.0,Florida
+Hurricane,South,174305,2022,4,0,2200419000.0,Florida
+Hurricane,South,174569,2022,9,0,1400000.0,Florida
+Hurricane,South,174597,2022,4,0,21500000.0,North Carolina
+Hurricane,South,174632,2022,90,0,13161425000.0,Florida
+Hurricane,South,175864,2022,2,0,0.0,Florida
+Hurricane,South,183176,2023,1,0,0.0,Florida
+Hurricane,South,184040,2023,1,1,0.0,Florida
+Hurricane,South,184689,2023,0,0,385000000.0,Florida
+Hurricane,South,184690,2023,1,7,37025000.0,Georgia
+Hurricane,South,185246,2023,1,0,0.0,Florida
+Hurricane,South,193050,2024,3,0,148710000.0,Florida
+Hurricane,South,193052,2024,1,0,1910000.0,Georgia
+Hurricane,South,195141,2024,4,5,341000.0,Georgia
+Hurricane,South,195337,2024,14,3,774300000.0,Georgia
+Hurricane,South,195338,2024,21,0,305950000.0,South Carolina
+Hurricane,South,195637,2024,3,1,4540100000.0,Florida
+Hurricane,South,195638,2024,3,77,2015000000.0,Georgia
+Hurricane,South,196050,2024,1,1,0.0,Florida
+Hurricane,South,196051,2024,5,1,0.0,Georgia
+Hurricane,South,196303,2024,4,0,0.0,Florida
+Hurricane,South,196694,2024,6,0,127000000.0,North Carolina
+Hurricane,South,196745,2024,0,0,560000000.0,Florida
+Hurricane,South,196785,2024,4,1,0.0,Georgia
+Hurricane,South,196927,2024,14,0,124520000.0,South Carolina
+Hurricane,South,197213,2024,12,0,35400000.0,Florida
+Hurricane,South,197468,2024,0,0,201000000.0,Florida
+Tornado,Midwest,1094325,2000,1,25,2417100.0,Iowa
+Tornado,Midwest,1100104,2000,1,15,20000000.0,Minnesota
+Tornado,Midwest,1103177,2000,1,102,17100000.0,Ohio
+Tornado,Midwest,1111956,2001,1,28,43060000.0,Kansas
+Tornado,Midwest,1112329,2001,2,3,2786000.0,Iowa
+Tornado,Midwest,1114118,2001,1,2,75000.0,Missouri
+Tornado,Midwest,1120940,2001,2,16,10000000.0,Wisconsin
+Tornado,Midwest,1124429,2001,1,0,1000000.0,Indiana
+Tornado,Midwest,1124430,2001,1,2,3000000.0,Indiana
+Tornado,Midwest,1133480,2002,1,42,4002000.0,Illinois
+Tornado,Midwest,1133552,2002,1,16,4000000.0,Missouri
+Tornado,Midwest,1133562,2002,1,10,8000000.0,Illinois
+Tornado,Midwest,1134369,2002,2,0,0.0,Illinois
+Tornado,Midwest,1143459,2002,0,127,103150000.0,Indiana
+Tornado,Midwest,1144955,2002,4,17,30000000.0,Ohio
+Tornado,Midwest,1145091,2002,1,2,14100000.0,Ohio
+Tornado,Midwest,1145984,2002,1,7,138000.0,Missouri
+Tornado,Midwest,1145988,2002,2,17,500000.0,Missouri
+Tornado,Midwest,1150516,2003,2,33,16080000.0,Illinois
+Tornado,Midwest,1152839,2003,3,19,3700000.0,Kansas
+Tornado,Midwest,1152840,2003,3,20,8200000.0,Kansas
+Tornado,Midwest,1152841,2003,1,10,20000000.0,Missouri
+Tornado,Midwest,1152843,2003,4,27,6000000.0,Missouri
+Tornado,Midwest,1152846,2003,3,37,43000000.0,Missouri
+Tornado,Midwest,1152848,2003,1,3,5100000.0,Missouri
+Tornado,Midwest,1152851,2003,2,10,3800000.0,Missouri
+Tornado,Midwest,1152854,2003,1,12,14700000.0,Missouri
+Tornado,Midwest,1152857,2003,2,15,21200000.0,Missouri
+Tornado,Midwest,1152860,2003,5,33,27500000.0,Missouri
+Tornado,Midwest,1153044,2003,2,32,19500000.0,Kansas
+Tornado,Midwest,1153045,2003,0,13,125231000.0,Missouri
+Tornado,Midwest,1155404,2003,1,7,13455000.0,Nebraska
+Tornado,Midwest,1156219,2003,1,0,3700000.0,Nebraska
+Tornado,Midwest,1167729,2004,8,7,5076000.0,Illinois
+Tornado,Midwest,1169254,2004,1,38,160220000.0,Nebraska
+Tornado,Midwest,1169800,2004,1,0,100000.0,Missouri
+Tornado,Midwest,1169903,2004,1,11,5620000.0,Indiana
+Tornado,Midwest,1170959,2004,3,6,360000.0,Missouri
+Tornado,Midwest,1171513,2004,1,2,4000000.0,Illinois
+Tornado,Midwest,1173468,2004,1,1,23503000.0,Wisconsin
+Tornado,Midwest,1181216,2004,3,7,300000.0,Missouri
+Tornado,Midwest,1198478,2005,1,23,36463000.0,Wisconsin
+Tornado,Midwest,1201065,2005,1,6,17057000.0,Iowa
+Tornado,Midwest,1201536,2005,24,230,80160000.0,Indiana
+Tornado,Midwest,1201552,2005,1,0,250000.0,Missouri
+Tornado,Midwest,1205752,2006,2,10,1000000.0,Missouri
+Tornado,Midwest,1205925,2006,1,5,800000.0,Missouri
+Tornado,Midwest,1205934,2006,1,1,5000000.0,Missouri
+Tornado,Midwest,1206344,2006,1,13,500000.0,Missouri
+Tornado,Midwest,1206352,2006,1,6,2500000.0,Missouri
+Tornado,Midwest,1206353,2006,1,0,450000.0,Missouri
+Tornado,Midwest,1206355,2006,4,26,5000000.0,Missouri
+Tornado,Midwest,1207791,2006,1,11,0.0,Illinois
+Tornado,Midwest,1209188,2006,1,1,120000.0,Iowa
+Tornado,Midwest,1209396,2006,2,130,61500000.0,Missouri
+Tornado,Midwest,1220023,2006,1,39,27700000.0,Minnesota
+Tornado,Midwest,1221063,2006,1,0,30450000.0,Minnesota
+Tornado,Midwest,10634,2007,2,0,15000000.0,Michigan
+Tornado,Midwest,11626,2007,2,0,100000.0,Missouri
+Tornado,Midwest,11641,2007,1,1,3020000.0,Michigan
+Tornado,Midwest,4115,2007,1,0,760000.0,Missouri
+Tornado,Midwest,5843,2007,1,5,0.0,Kansas
+Tornado,Midwest,5918,2007,13,66,251500000.0,Kansas
+Tornado,Midwest,8518,2007,1,18,52000000.0,North Dakota
+Tornado,Midwest,12739,2008,2,0,250000.0,Indiana
+Tornado,Midwest,13053,2008,1,0,230000.0,Indiana
+Tornado,Midwest,13066,2008,3,23,34285000.0,Missouri
+Tornado,Midwest,15727,2008,9,70,100534000.0,Iowa
+Tornado,Midwest,16886,2008,4,48,0.0,Iowa
+Tornado,Midwest,17141,2008,16,210,46000000.0,Missouri
+Tornado,Midwest,17243,2008,2,20,26300000.0,Minnesota
+Tornado,Midwest,17644,2008,3,3,86200000.0,Kansas
+Tornado,Midwest,18676,2008,2,4,210000.0,Kansas
+Tornado,Midwest,19086,2008,1,0,0.0,Michigan
+Tornado,Midwest,19387,2008,1,13,24485000.0,Indiana
+Tornado,Midwest,28828,2009,3,6,5125000.0,Missouri
+Tornado,Midwest,28914,2009,1,4,25630000.0,Missouri
+Tornado,Midwest,38801,2010,1,31,12052000.0,Illinois
+Tornado,Midwest,38893,2010,1,15,0.0,Minnesota
+Tornado,Midwest,39203,2010,1,4,1275000.0,Michigan
+Tornado,Midwest,39815,2010,7,28,103210000.0,Ohio
+Tornado,Midwest,42071,2010,2,28,0.0,Minnesota
+Tornado,Midwest,43855,2010,1,1,1450000.0,North Dakota
+Tornado,Midwest,45932,2010,1,6,1040000.0,Missouri
+Tornado,Midwest,45948,2010,4,12,94620000.0,Missouri
+Tornado,Midwest,49897,2011,1,48,166720000.0,Minnesota
+Tornado,Midwest,49972,2011,161,1152,2803162000.0,Missouri
+Tornado,Midwest,50210,2011,1,5,2280000.0,Kansas
+Tornado,Midwest,52847,2011,0,5,250000000.0,Missouri
+Tornado,Midwest,54134,2011,1,0,120000.0,Wisconsin
+Tornado,Midwest,54397,2011,2,1,110000.0,Kansas
+Tornado,Midwest,55934,2011,1,2,1490700.0,Wisconsin
+Tornado,Midwest,60120,2012,2,68,23475000.0,Missouri
+Tornado,Midwest,60154,2012,1,12,0.0,Kansas
+Tornado,Midwest,60205,2012,11,0,58550000.0,Indiana
+Tornado,Midwest,60247,2012,8,108,3350000.0,Illinois
+Tornado,Midwest,60249,2012,1,1,820000.0,Missouri
+Tornado,Midwest,61250,2012,0,38,500000000.0,Kansas
+Tornado,Midwest,61697,2012,3,5,275000.0,Indiana
+Tornado,Midwest,61699,2012,4,15,8655000.0,Ohio
+Tornado,Midwest,62539,2012,1,2,225000.0,Illinois
+Tornado,Midwest,64208,2012,3,0,100000.0,Missouri
+Tornado,Midwest,76618,2013,1,0,500000.0,Iowa
+Tornado,Midwest,80292,2013,3,34,6763000.0,Illinois
+Tornado,Midwest,80439,2013,2,2,0.0,Illinois
+Tornado,Midwest,80819,2013,3,142,1056895000.0,Illinois
+Tornado,Midwest,83515,2014,2,2,0.0,Iowa
+Tornado,Midwest,84971,2014,2,20,20875000.0,Nebraska
+Tornado,Midwest,95584,2015,2,11,19250000.0,Illinois
+Tornado,Midwest,112919,2017,2,14,0.0,Illinois
+Tornado,Midwest,113231,2017,1,1,8806000.0,Illinois
+Tornado,Midwest,113236,2017,1,12,8000000.0,Missouri
+Tornado,Midwest,114827,2017,1,25,10520000.0,Wisconsin
+Tornado,Midwest,117945,2017,1,2,857000.0,Iowa
+Tornado,Midwest,127704,2018,0,36,320399000.0,Iowa
+Tornado,Midwest,127866,2018,1,28,3500000.0,North Dakota
+Tornado,Midwest,132864,2018,0,22,124377000.0,Illinois
+Tornado,Midwest,132889,2018,1,0,945000.0,Missouri
+Tornado,Midwest,135739,2019,1,1,515000.0,Iowa
+Tornado,Midwest,136052,2019,2,176,582118000.0,Ohio
+Tornado,Midwest,137355,2019,3,2,15546000.0,Missouri
+Tornado,Midwest,137933,2019,0,32,170010000.0,Missouri
+Tornado,Midwest,148227,2020,1,2,1855000.0,Minnesota
+Tornado,Midwest,152073,2020,1,0,0.0,South Dakota
+Tornado,Midwest,164745,2021,1,2,3425000.0,Missouri
+Tornado,Midwest,164746,2021,6,1,5010000.0,Illinois
+Tornado,Midwest,165020,2021,3,11,2750000.0,Missouri
+Tornado,Midwest,166486,2022,7,6,223115500.0,Iowa
+Tornado,Midwest,170141,2022,2,44,50175000.0,Michigan
+Tornado,Midwest,177653,2023,5,11,37987000.0,Indiana
+Tornado,Midwest,178024,2023,3,8,0.0,Illinois
+Tornado,Midwest,178474,2023,1,40,0.0,Illinois
+Tornado,Midwest,178534,2023,5,4,2212000.0,Missouri
+Tornado,Midwest,179926,2023,1,1,3200000.0,Indiana
+Tornado,Midwest,183927,2023,2,4,85000000.0,Michigan
+Tornado,Midwest,188228,2024,1,37,29000000.0,Indiana
+Tornado,Midwest,188481,2024,3,29,10300000.0,Ohio
+Tornado,Midwest,189914,2024,1,3,0.0,Iowa
+Tornado,Midwest,190364,2024,5,39,42121000.0,Iowa
+Tornado,Midwest,191491,2024,1,0,2893000.0,Missouri
+Tornado,Midwest,192318,2024,1,2,0.0,Michigan
+Tornado,Northeast,1145005,2002,1,19,1000000.0,Pennsylvania
+Tornado,Northeast,1163343,2003,1,0,0.0,New Jersey
+Tornado,Northeast,1366,2006,1,0,2000000.0,Pennsylvania
+Tornado,Northeast,20772,2008,1,2,2027000.0,New Hampshire
+Tornado,Northeast,45251,2010,2,1,25700000.0,New York
+Tornado,Northeast,52130,2011,3,200,227600000.0,Massachusetts
+Tornado,Northeast,86234,2014,4,0,740000.0,New York
+Tornado,Northeast,124185,2018,1,0,400000.0,New York
+Tornado,Northeast,160990,2021,1,2,5500000.0,Pennsylvania
+Tornado,Northeast,192956,2024,1,0,4000000.0,New York
+Tornado,South,1091370,2000,19,202,33575000.0,Georgia
+Tornado,South,1092888,2000,2,80,0.0,Texas
+Tornado,South,1093153,2000,1,0,30000.0,Tennessee
+Tornado,South,1093617,2000,1,6,300000.0,Alabama
+Tornado,South,1094940,2000,2,0,3000000.0,Texas
+Tornado,South,1103342,2000,1,6,300000.0,South Carolina
+Tornado,South,1104971,2000,11,144,12500000.0,Alabama
+Tornado,South,1105463,2000,1,9,2500000.0,Alabama
+Tornado,South,1111076,2001,6,73,31110000.0,Mississippi
+Tornado,South,1111152,2001,1,3,0.0,Arkansas
+Tornado,South,1111307,2001,1,1,51000.0,Mississippi
+Tornado,South,1111986,2001,1,5,3164000.0,Oklahoma
+Tornado,South,1112100,2001,2,1,1000000.0,Alabama
+Tornado,South,1112367,2001,1,21,1500000.0,Florida
+Tornado,South,1115886,2001,1,2,100000.0,Tennessee
+Tornado,South,1118142,2001,1,0,50000.0,Louisiana
+Tornado,South,1118202,2001,1,0,35000.0,Florida
+Tornado,South,1123608,2001,2,55,101000000.0,Maryland
+Tornado,South,1124248,2001,0,10,101068300.0,Oklahoma
+Tornado,South,1124713,2001,3,11,2500000.0,Arkansas
+Tornado,South,1124714,2001,2,74,26010000.0,Mississippi
+Tornado,South,1124923,2001,2,1,1427000.0,Alabama
+Tornado,South,1124924,2001,2,4,300000.0,Alabama
+Tornado,South,1125162,2001,1,4,0.0,Arkansas
+Tornado,South,1125444,2001,3,42,9450000.0,Mississippi
+Tornado,South,1125447,2001,2,12,1500000.0,Tennessee
+Tornado,South,1133939,2002,3,122,125005000.0,Maryland
+Tornado,South,1134132,2002,1,7,1500000.0,Kentucky
+Tornado,South,1134736,2002,2,4,4015000.0,Texas
+Tornado,South,1144300,2002,2,3,100000.0,Louisiana
+Tornado,South,1144423,2002,1,26,85000000.0,Texas
+Tornado,South,1144755,2002,1,55,60580000.0,Mississippi
+Tornado,South,1144833,2002,2,7,10250000.0,Tennessee
+Tornado,South,1144892,2002,7,28,968000.0,Tennessee
+Tornado,South,1145107,2002,4,38,3200000.0,Alabama
+Tornado,South,1145109,2002,7,53,4300000.0,Alabama
+Tornado,South,1145118,2002,1,4,1200000.0,Alabama
+Tornado,South,1145355,2002,1,23,3150000.0,Alabama
+Tornado,South,1145411,2002,8,51,1575000.0,Tennessee
+Tornado,South,1146217,2002,1,13,0.0,Arkansas
+Tornado,South,1147896,2003,1,14,8000000.0,Florida
+Tornado,South,1148064,2003,2,7,300000.0,Kentucky
+Tornado,South,1148801,2003,1,1,100000.0,Tennessee
+Tornado,South,1148975,2003,4,200,6000000.0,Georgia
+Tornado,South,1148976,2003,2,0,750000.0,Georgia
+Tornado,South,1151581,2003,1,13,16200000.0,Kentucky
+Tornado,South,1152039,2003,11,99,96490000.0,Tennessee
+Tornado,South,1154042,2003,0,134,370502500.0,Oklahoma
+Tornado,South,1174880,2004,1,0,15000.0,Texas
+Tornado,South,1176941,2004,1,17,0.0,South Carolina
+Tornado,South,1178556,2004,3,29,1300000.0,North Carolina
+Tornado,South,1180302,2004,1,1,75000.0,Georgia
+Tornado,South,1180492,2004,1,1,2500000.0,Florida
+Tornado,South,1180494,2004,1,7,5000000.0,Florida
+Tornado,South,1180495,2004,4,5,2500000.0,Florida
+Tornado,South,1181702,2004,1,6,12357000.0,Mississippi
+Tornado,South,1181828,2004,1,0,500000.0,Texas
+Tornado,South,1182055,2004,1,0,210000.0,Alabama
+Tornado,South,1187065,2004,1,20,5000000.0,Louisiana
+Tornado,South,1184002,2005,2,5,255000.0,Georgia
+Tornado,South,1185915,2005,1,18,7000000.0,Georgia
+Tornado,South,1198457,2005,1,9,13260000.0,Georgia
+Tornado,South,1199743,2005,1,2,100000.0,Mississippi
+Tornado,South,1200587,2005,2,13,3000000.0,Arkansas
+Tornado,South,1201547,2005,1,20,8552000.0,Kentucky
+Tornado,South,1202101,2005,1,8,0.0,Arkansas
+Tornado,South,1162,2006,1,2,680000.0,Louisiana
+Tornado,South,1203738,2006,1,0,500000.0,Alabama
+Tornado,South,1207020,2006,3,0,600000.0,Tennessee
+Tornado,South,1207022,2006,7,121,69000000.0,Tennessee
+Tornado,South,1209397,2006,24,122,62140000.0,Tennessee
+Tornado,South,1212122,2006,3,10,1530000.0,Texas
+Tornado,South,1324,2006,1,1,160000.0,North Carolina
+Tornado,South,1481,2006,1,32,6496000.0,Texas
+Tornado,South,762,2006,8,20,570000.0,North Carolina
+Tornado,South,12569,2007,1,0,2030000.0,Georgia
+Tornado,South,2664,2007,2,15,1500000.0,Louisiana
+Tornado,South,3049,2007,1,34,5000000.0,Louisiana
+Tornado,South,3067,2007,1,5,7000.0,South Carolina
+Tornado,South,3464,2007,21,61,156000000.0,Florida
+Tornado,South,3542,2007,3,28,142187000.0,Georgia
+Tornado,South,3689,2007,1,2,2020000.0,Alabama
+Tornado,South,3904,2007,2,0,160000.0,Oklahoma
+Tornado,South,3905,2007,1,5,3661000.0,Texas
+Tornado,South,3979,2007,6,5,6861000.0,Georgia
+Tornado,South,4014,2007,9,56,263500000.0,Alabama
+Tornado,South,4322,2007,1,0,2238000.0,Texas
+Tornado,South,4837,2007,7,0,80000000.0,Texas
+Tornado,South,11835,2008,1,2,5350000.0,Arkansas
+Tornado,South,12469,2008,14,175,136965000.0,Arkansas
+Tornado,South,13415,2008,2,6,4000000.0,Florida
+Tornado,South,13684,2008,3,26,25803000.0,Kentucky
+Tornado,South,13933,2008,4,15,14391000.0,Kentucky
+Tornado,South,14075,2008,24,64,37001000.0,Tennessee
+Tornado,South,14399,2008,1,0,1300000.0,Alabama
+Tornado,South,14418,2008,9,84,229697000.0,Tennessee
+Tornado,South,14728,2008,5,35,0.0,Alabama
+Tornado,South,14804,2008,1,0,25000.0,Louisiana
+Tornado,South,15156,2008,1,30,25050000.0,Georgia
+Tornado,South,15257,2008,1,5,6500000.0,North Carolina
+Tornado,South,15271,2008,2,2,8150000.0,Georgia
+Tornado,South,16007,2008,6,27,60607000.0,Arkansas
+Tornado,South,16828,2008,0,221,33428000.0,Virginia
+Tornado,South,17100,2008,2,15,57556000.0,Georgia
+Tornado,South,17867,2008,6,154,17300000.0,Oklahoma
+Tornado,South,18050,2008,1,5,46077500.0,Georgia
+Tornado,South,23128,2008,2,6,2030000.0,North Carolina
+Tornado,South,23381,2008,2,2,420000.0,Louisiana
+Tornado,South,25020,2009,8,50,4000000.0,Oklahoma
+Tornado,South,25940,2009,1,4,3626000.0,Georgia
+Tornado,South,26346,2009,3,30,130325000.0,Arkansas
+Tornado,South,26366,2009,1,14,5000000.0,South Carolina
+Tornado,South,26489,2009,1,14,110000.0,Alabama
+Tornado,South,28033,2009,2,58,101085000.0,Tennessee
+Tornado,South,29436,2009,2,15,50000.0,Kentucky
+Tornado,South,32595,2009,1,0,329000.0,Tennessee
+Tornado,South,33953,2009,1,2,270000.0,Mississippi
+Tornado,South,34145,2009,1,11,7045000.0,Louisiana
+Tornado,South,36428,2010,1,5,3325000.0,Arkansas
+Tornado,South,37590,2010,1,23,16980000.0,Arkansas
+Tornado,South,38376,2010,10,130,373555000.0,Mississippi
+Tornado,South,38821,2010,1,2,1195000.0,Alabama
+Tornado,South,39399,2010,3,7,1945000.0,Mississippi
+Tornado,South,39400,2010,1,14,8300000.0,Tennessee
+Tornado,South,39859,2010,3,117,2630000.0,Oklahoma
+Tornado,South,44002,2010,1,10,1075000.0,West Virginia
+Tornado,South,46130,2010,4,10,1875000.0,Arkansas
+Tornado,South,47356,2011,1,4,40000.0,Tennessee
+Tornado,South,48742,2011,2,3,62510000.0,Arkansas
+Tornado,South,48744,2011,2,40,128000.0,Oklahoma
+Tornado,South,49419,2011,5,59,215120000.0,Arkansas
+Tornado,South,49687,2011,0,192,45685000.0,North Carolina
+Tornado,South,49743,2011,1,14,15070000.0,Louisiana
+Tornado,South,49792,2011,1,0,5000000.0,Georgia
+Tornado,South,49906,2011,1,2,1950000.0,Georgia
+Tornado,South,49915,2011,31,423,83398000.0,Tennessee
+Tornado,South,50288,2011,8,304,328610000.0,North Carolina
+Tornado,South,50307,2011,20,76,9290000.0,Mississippi
+Tornado,South,50389,2011,1,25,11112000.0,Mississippi
+Tornado,South,50394,2011,3,4,17172000.0,Alabama
+Tornado,South,50453,2011,4,10,38363200.0,Alabama
+Tornado,South,50455,2011,147,1998,3183570500.0,Alabama
+Tornado,South,50516,2011,100,124,1111080000.0,Alabama
+Tornado,South,50581,2011,4,50,3628000.0,Virginia
+Tornado,South,50654,2011,4,0,8635000.0,North Carolina
+Tornado,South,50924,2011,14,139,158505000.0,Georgia
+Tornado,South,50941,2011,2,29,16052000.0,Virginia
+Tornado,South,50952,2011,12,66,6390000.0,North Carolina
+Tornado,South,51236,2011,1,7,2255000.0,Virginia
+Tornado,South,51541,2011,11,52,24543000.0,Mississippi
+Tornado,South,51793,2011,2,15,18615000.0,Arkansas
+Tornado,South,51969,2011,3,16,3575000.0,Arkansas
+Tornado,South,52830,2011,11,342,0.0,Oklahoma
+Tornado,South,55881,2011,1,2,0.0,Oklahoma
+Tornado,South,58527,2011,2,15,20500000.0,North Carolina
+Tornado,South,59312,2011,3,5,2020000.0,South Carolina
+Tornado,South,59890,2012,2,76,0.0,Alabama
+Tornado,South,60682,2012,3,7,1710000.0,Tennessee
+Tornado,South,61093,2012,1,0,1600000.0,Georgia
+Tornado,South,61163,2012,17,187,119800000.0,Kentucky
+Tornado,South,61198,2012,2,8,2350000.0,Kentucky
+Tornado,South,61317,2012,0,29,716776000.0,Texas
+Tornado,South,61698,2012,4,11,25167000.0,Kentucky
+Tornado,South,62013,2012,6,29,0.0,Oklahoma
+Tornado,South,62462,2012,1,4,0.0,Alabama
+Tornado,South,63337,2012,1,0,1644000.0,Florida
+Tornado,South,71237,2013,1,2,250000.0,Texas
+Tornado,South,71266,2013,1,18,75185000.0,Georgia
+Tornado,South,72870,2013,1,9,1200000.0,Mississippi
+Tornado,South,73336,2013,6,63,268628000.0,Texas
+Tornado,South,73482,2013,1,13,1740000.0,Arkansas
+Tornado,South,73821,2013,2,14,0.0,Oklahoma
+Tornado,South,74673,2013,24,212,2000050000.0,Oklahoma
+Tornado,South,75037,2013,8,35,671000.0,Oklahoma
+Tornado,South,80802,2013,1,3,500000.0,Arkansas
+Tornado,South,80928,2013,1,3,1475000.0,Mississippi
+Tornado,South,83582,2014,2,30,0.0,Alabama
+Tornado,South,83583,2014,2,0,0.0,Tennessee
+Tornado,South,83594,2014,16,194,225080000.0,Arkansas
+Tornado,South,83684,2014,1,12,3000000.0,Oklahoma
+Tornado,South,83752,2014,1,16,15905000.0,North Carolina
+Tornado,South,84120,2014,11,113,148189000.0,Mississippi
+Tornado,South,84800,2014,1,3,4240000.0,North Carolina
+Tornado,South,85170,2014,1,32,18010000.0,Mississippi
+Tornado,South,90507,2014,1,4,210000.0,Arkansas
+Tornado,South,91483,2014,5,50,27232500.0,Mississippi
+Tornado,South,101364,2015,13,635,40115000.0,Texas
+Tornado,South,101491,2015,2,7,7710000.0,Tennessee
+Tornado,South,102065,2015,11,64,11899000.0,Mississippi
+Tornado,South,93249,2015,1,30,2300000.0,Oklahoma
+Tornado,South,94244,2015,2,8,1500000.0,Arkansas
+Tornado,South,94848,2015,3,45,44250000.0,Texas
+Tornado,South,94850,2015,1,6,1760000.0,Texas
+Tornado,South,96565,2015,1,1,0.0,Oklahoma
+Tornado,South,101881,2016,2,6,12150000.0,Florida
+Tornado,South,102626,2016,2,92,0.0,Louisiana
+Tornado,South,103007,2016,1,0,238000.0,Mississippi
+Tornado,South,103628,2016,1,7,11555000.0,Virginia
+Tornado,South,103902,2016,3,33,14507000.0,Virginia
+Tornado,South,103952,2016,1,0,200000.0,Texas
+Tornado,South,104767,2016,2,0,5550000.0,Oklahoma
+Tornado,South,110879,2016,4,12,0.0,Alabama
+Tornado,South,110978,2016,2,22,0.0,Tennessee
+Tornado,South,112358,2017,16,137,313670000.0,Georgia
+Tornado,South,112996,2017,1,39,0.0,Louisiana
+Tornado,South,113058,2017,4,57,10424500.0,Mississippi
+Tornado,South,114098,2017,4,59,3047000.0,Texas
+Tornado,South,115032,2017,1,0,18570000.0,Mississippi
+Tornado,South,115103,2017,1,0,120000.0,South Carolina
+Tornado,South,115191,2017,2,0,1025000.0,Louisiana
+Tornado,South,115199,2017,1,10,25061000.0,Oklahoma
+Tornado,South,120816,2017,1,0,2300000.0,North Carolina
+Tornado,South,122610,2018,1,1,1360000.0,Kentucky
+Tornado,South,123183,2018,1,1,2000000.0,Arkansas
+Tornado,South,123905,2018,1,0,8876000.0,Louisiana
+Tornado,South,125637,2018,1,2,65150000.0,North Carolina
+Tornado,South,131156,2018,1,2,1840000.0,Mississippi
+Tornado,South,131365,2018,1,1,1098000.0,Virginia
+Tornado,South,132240,2018,2,1,915000.0,Maryland
+Tornado,South,132640,2018,1,3,5170000.0,Tennessee
+Tornado,South,133570,2019,2,11,2035000.0,Mississippi
+Tornado,South,134675,2019,1,4,1550000.0,Texas
+Tornado,South,135316,2019,1,20,11105000.0,Texas
+Tornado,South,135611,2019,23,91,0.0,Alabama
+Tornado,South,135738,2019,2,3,55730000.0,Louisiana
+Tornado,South,135883,2019,1,19,3500000.0,Mississippi
+Tornado,South,136286,2019,2,16,329000.0,Oklahoma
+Tornado,South,137035,2019,2,29,462000.0,Oklahoma
+Tornado,South,142648,2019,0,0,1981610000.0,Texas
+Tornado,South,142954,2019,1,1,120000.0,Louisiana
+Tornado,South,143471,2019,2,0,0.0,Alabama
+Tornado,South,144158,2019,1,0,25200000.0,Louisiana
+Tornado,South,144368,2020,1,2,865000.0,Texas
+Tornado,South,144388,2020,3,0,1385000.0,Louisiana
+Tornado,South,145154,2020,3,7,0.0,Alabama
+Tornado,South,145835,2020,2,24,0.0,Tennessee
+Tornado,South,146038,2020,0,1,252250000.0,Louisiana
+Tornado,South,146149,2020,1,1,0.0,Alabama
+Tornado,South,146220,2020,3,36,5000000.0,Texas
+Tornado,South,146303,2020,1,1,700000.0,Mississippi
+Tornado,South,146307,2020,10,106,105430000.0,Mississippi
+Tornado,South,146329,2020,2,7,0.0,South Carolina
+Tornado,South,146520,2020,1,2,1750000.0,Tennessee
+Tornado,South,146848,2020,0,22,300300000.0,Arkansas
+Tornado,South,146901,2020,24,307,1605020000.0,Tennessee
+Tornado,South,147030,2020,2,1,942000.0,Oklahoma
+Tornado,South,147349,2020,1,13,100320000.0,South Carolina
+Tornado,South,147387,2020,1,0,555000.0,Alabama
+Tornado,South,147470,2020,1,0,2955000.0,Louisiana
+Tornado,South,147485,2020,5,66,0.0,South Carolina
+Tornado,South,147540,2020,9,27,13970000.0,Georgia
+Tornado,South,147593,2020,2,0,0.0,Mississippi
+Tornado,South,148656,2020,1,9,510000.0,Louisiana
+Tornado,South,151558,2020,2,14,1040000.0,North Carolina
+Tornado,South,155525,2021,1,30,0.0,Alabama
+Tornado,South,155842,2021,1,4,1835000.0,Texas
+Tornado,South,155997,2021,1,0,21050000.0,Georgia
+Tornado,South,156532,2021,3,10,0.0,North Carolina
+Tornado,South,156666,2021,6,28,0.0,Alabama
+Tornado,South,157931,2021,1,7,1020000.0,Louisiana
+Tornado,South,163972,2021,1,0,200000.0,Mississippi
+Tornado,South,164438,2021,58,519,220000.0,Kentucky
+Tornado,South,164737,2021,18,96,0.0,Kentucky
+Tornado,South,165019,2021,2,5,10360000.0,Arkansas
+Tornado,South,165022,2021,4,31,27055000.0,Tennessee
+Tornado,South,166030,2022,1,14,6301000.0,Texas
+Tornado,South,166495,2022,1,8,0.0,Alabama
+Tornado,South,166881,2022,1,12,0.0,Georgia
+Tornado,South,167095,2022,2,1,600000.0,Florida
+Tornado,South,167427,2022,1,23,348000.0,Texas
+Tornado,South,167531,2022,2,2,32505000.0,Louisiana
+Tornado,South,174356,2022,1,15,16000000.0,Texas
+Tornado,South,174357,2022,1,7,35300000.0,Oklahoma
+Tornado,South,175075,2022,2,16,1700000.0,Louisiana
+Tornado,South,175655,2022,2,2,0.0,Alabama
+Tornado,South,175951,2022,1,18,150355000.0,Louisiana
+Tornado,South,176817,2023,7,19,0.0,Alabama
+Tornado,South,177004,2023,1,15,51440000.0,Oklahoma
+Tornado,South,177309,2023,1,0,9400000.0,Alabama
+Tornado,South,177365,2023,8,66,0.0,Georgia
+Tornado,South,177534,2023,1,5,0.0,Alabama
+Tornado,South,178154,2023,1,2,9805000.0,Oklahoma
+Tornado,South,178596,2023,2,56,80695000.0,Mississippi
+Tornado,South,178696,2023,1,11,500000.0,Texas
+Tornado,South,178732,2023,4,26,150290000.0,Arkansas
+Tornado,South,178734,2023,10,49,105150000.0,Tennessee
+Tornado,South,178877,2023,1,54,90000000.0,Arkansas
+Tornado,South,179007,2023,1,5,105050000.0,Mississippi
+Tornado,South,179174,2023,1,0,0.0,Delaware
+Tornado,South,180124,2023,4,15,0.0,Texas
+Tornado,South,180848,2023,20,170,111754200.0,Mississippi
+Tornado,South,182520,2023,3,100,1115000.0,Texas
+Tornado,South,183038,2023,0,16,300250000.0,North Carolina
+Tornado,South,186479,2023,7,92,55250000.0,Tennessee
+Tornado,South,187516,2023,1,25,6010000.0,Mississippi
+Tornado,South,186964,2024,1,16,6100000.0,Alabama
+Tornado,South,188566,2024,1,4,250000.0,North Carolina
+Tornado,South,189495,2024,1,1,180000.0,Texas
+Tornado,South,189849,2024,4,59,183940000.0,Oklahoma
+Tornado,South,189932,2024,1,13,14600000.0,Tennessee
+Tornado,South,190993,2024,7,80,21540000.0,Texas
+Tornado,South,191056,2024,2,0,184525000.0,Florida
+Tornado,South,191490,2024,2,21,4507000.0,Kentucky
+Tornado,South,191549,2024,5,18,0.0,Arkansas
+Tornado,South,191812,2024,2,33,25065000.0,Oklahoma
+Tornado,South,192039,2024,2,23,49900000.0,Oklahoma
+Tornado,South,194646,2024,2,3,3421000.0,Louisiana
+Tornado,South,195141,2024,2,0,0.0,Georgia
+Tornado,South,195323,2024,1,0,2675000.0,North Carolina
+Tornado,South,196745,2024,0,10,101390000.0,Florida
+Tornado,South,197213,2024,6,3,579025000.0,Florida
+Tornado,South,197559,2024,1,16,0.0,Texas
+Tornado,West,1197088,2005,2,13,5000000.0,Wyoming
+Tornado,West,3735,2007,2,45,22770000.0,New Mexico
+Tornado,West,3984,2007,2,9,4012000.0,Colorado
+Tornado,West,16122,2008,1,79,147000000.0,Colorado
+Tornado,West,40895,2010,2,1,300000.0,Montana
+Wildfire,Midwest,1092877,2000,1,1,5000.0,South Dakota
+Wildfire,Midwest,37535,2010,1,2,0.0,Wisconsin
+Wildfire,Midwest,68697,2012,1,2,70000.0,Wisconsin
+Wildfire,Midwest,147400,2020,1,0,0.0,Wisconsin
+Wildfire,Midwest,148161,2020,1,0,3000.0,Wisconsin
+Wildfire,Midwest,164203,2021,1,0,1800000.0,Kansas
+Wildfire,Midwest,164367,2021,1,0,0.0,Kansas
+Wildfire,Midwest,164594,2021,1,1,600000.0,Kansas
+Wildfire,Midwest,166624,2022,1,2,0.0,Nebraska
+Wildfire,Midwest,168532,2022,1,5,0.0,Nebraska
+Wildfire,Midwest,174975,2022,1,0,3000000.0,Nebraska
+Wildfire,Midwest,197113,2024,2,8,32000000.0,North Dakota
+Wildfire,Midwest,198381,2024,1,0,80000.0,Nebraska
+Wildfire,Northeast,93215,2015,1,3,3500.0,Pennsylvania
+Wildfire,South,1201359,2005,1,11,1500000.0,Oklahoma
+Wildfire,South,1201633,2005,1,0,0.0,Oklahoma
+Wildfire,South,1202748,2005,2,16,11000000.0,Texas
+Wildfire,South,1202844,2005,1,10,5800000.0,Texas
+Wildfire,South,1203181,2005,1,0,800000.0,Oklahoma
+Wildfire,South,1204403,2006,1,0,0.0,Oklahoma
+Wildfire,South,1205643,2006,1,7,15250000.0,Oklahoma
+Wildfire,South,1206661,2006,12,8,95300000.0,Texas
+Wildfire,South,15507,2008,1,0,10500.0,Texas
+Wildfire,South,17708,2008,1,29,0.0,Florida
+Wildfire,South,28087,2009,2,2,8575000.0,Texas
+Wildfire,South,52338,2010,1,0,0.0,Florida
+Wildfire,South,48058,2011,1,1,0.0,Texas
+Wildfire,South,50046,2011,0,0,120170000.0,Texas
+Wildfire,South,50077,2011,1,6,1245000.0,Texas
+Wildfire,South,51413,2011,1,3,155000.0,Texas
+Wildfire,South,53793,2011,1,0,150000.0,Texas
+Wildfire,South,54761,2011,1,0,32000.0,Texas
+Wildfire,South,56508,2011,2,2,2250000.0,Texas
+Wildfire,South,57523,2011,1,0,0.0,Texas
+Wildfire,South,58044,2011,1,3,1597000.0,Texas
+Wildfire,South,58328,2011,2,0,250000000.0,Texas
+Wildfire,South,59722,2012,11,18,0.0,Florida
+Wildfire,South,64407,2012,1,0,55000.0,Texas
+Wildfire,South,64862,2012,1,0,0.0,Oklahoma
+Wildfire,South,82175,2014,1,0,25000.0,West Virginia
+Wildfire,South,84338,2014,1,0,10000000.0,Texas
+Wildfire,South,86584,2014,1,2,0.0,Oklahoma
+Wildfire,South,110433,2016,1,20,0.0,Kentucky
+Wildfire,South,110913,2016,1,0,0.0,Kentucky
+Wildfire,South,114142,2017,1,0,1200000.0,Oklahoma
+Wildfire,South,114335,2017,1,0,0.0,Oklahoma
+Wildfire,South,114599,2017,1,2,25100000.0,Texas
+Wildfire,South,114600,2017,3,0,0.0,Texas
+Wildfire,South,124228,2018,1,0,0.0,Texas
+Wildfire,South,124970,2018,2,10,0.0,Oklahoma
+Wildfire,South,146457,2020,0,0,100000000.0,Florida
+Wildfire,South,146996,2020,1,2,0.0,Arkansas
+Wildfire,South,167490,2022,1,4,0.0,Texas
+Wildfire,South,167944,2022,1,0,0.0,Oklahoma
+Wildfire,South,174585,2022,1,8,0.0,Oklahoma
+Wildfire,South,186918,2023,3,2,200000.0,Oklahoma
+Wildfire,South,189001,2024,2,0,310300000.0,Texas
+Wildfire,South,191520,2024,1,1,0.0,Florida
+Wildfire,West,1095102,2000,0,0,1502000000.0,New Mexico
+Wildfire,West,1098662,2000,1,0,0.0,California
+Wildfire,West,1101538,2000,1,1,0.0,Wyoming
+Wildfire,West,1104076,2000,0,0,547000000.0,California
+Wildfire,West,1116242,2001,1,0,0.0,California
+Wildfire,West,1119689,2001,4,4,0.0,Washington
+Wildfire,West,1141006,2002,1,0,20000.0,California
+Wildfire,West,1157215,2003,2,0,0.0,Idaho
+Wildfire,West,1163275,2003,4,5,696400000.0,California
+Wildfire,West,1163276,2003,14,90,1046500000.0,California
+Wildfire,West,1163280,2003,2,18,77220000.0,California
+Wildfire,West,1163928,2003,2,7,278600000.0,California
+Wildfire,West,1217093,2006,1,18,11700000.0,California
+Wildfire,West,624,2006,5,0,10300000.0,California
+Wildfire,West,11399,2007,2,40,421000000.0,California
+Wildfire,West,11437,2007,8,61,75000000.0,California
+Wildfire,West,11667,2007,0,5,165700000.0,California
+Wildfire,West,5371,2007,3,0,0.0,Utah
+Wildfire,West,6560,2007,0,3,500000000.0,California
+Wildfire,West,7146,2007,3,0,500000.0,Utah
+Wildfire,West,9860,2007,3,0,200000.0,Utah
+Wildfire,West,16678,2008,2,0,5000000.0,Colorado
+Wildfire,West,16682,2008,1,0,0.0,Colorado
+Wildfire,West,18749,2008,1,0,0.0,California
+Wildfire,West,18867,2008,1,68,0.0,California
+Wildfire,West,21469,2008,1,0,5000000.0,Idaho
+Wildfire,West,24275,2008,0,14,150000000.0,California
+Wildfire,West,33286,2009,2,0,0.0,California
+Wildfire,West,44596,2010,0,0,217000000.0,Colorado
+Wildfire,West,58812,2011,1,17,8000000.0,Nevada
+Wildfire,West,60784,2012,1,0,4530000.0,Nevada
+Wildfire,West,62197,2012,3,0,11000000.0,Colorado
+Wildfire,West,63338,2012,2,0,400000000.0,Colorado
+Wildfire,West,64471,2012,0,0,400000000.0,Colorado
+Wildfire,West,65715,2012,1,6,490000.0,Utah
+Wildfire,West,65972,2012,0,0,472000000.0,Idaho
+Wildfire,West,68586,2012,1,0,601500.0,Washington
+Wildfire,West,68898,2012,1,3,3670000.0,California
+Wildfire,West,74470,2013,0,0,293000000.0,Colorado
+Wildfire,West,75958,2013,1,2,0.0,Oregon
+Wildfire,West,76198,2013,19,0,0.0,Arizona
+Wildfire,West,79497,2013,1,6,0.0,California
+Wildfire,West,88361,2014,1,21,0.0,California
+Wildfire,West,88417,2014,0,0,121810000.0,Washington
+Wildfire,West,88858,2014,0,0,122070000.0,Washington
+Wildfire,West,90079,2014,1,0,0.0,California
+Wildfire,West,93368,2015,1,0,0.0,Montana
+Wildfire,West,97317,2015,1,0,0.0,California
+Wildfire,West,99187,2015,1,1,8500000.0,Idaho
+Wildfire,West,99362,2015,6,5,0.0,California
+Wildfire,West,106161,2016,2,0,0.0,California
+Wildfire,West,107567,2016,2,0,4000000.0,California
+Wildfire,West,115871,2017,1,4,50000.0,New Mexico
+Wildfire,West,116899,2017,1,0,0.0,California
+Wildfire,West,120985,2017,8,1,38400000.0,California
+Wildfire,West,121203,2017,4,1,0.0,California
+Wildfire,West,121926,2017,5,0,0.0,California
+Wildfire,West,126140,2018,1,0,0.0,California
+Wildfire,West,127030,2018,1,0,0.0,Oregon
+Wildfire,West,127473,2018,1,0,0.0,Oregon
+Wildfire,West,128013,2018,4,18,0.0,California
+Wildfire,West,129303,2018,5,16,1556000000.0,California
+Wildfire,West,131864,2018,86,12,17000000000.0,California
+Wildfire,West,133032,2018,15,0,0.0,California
+Wildfire,West,142509,2019,1,0,10000.0,Washington
+Wildfire,West,143563,2019,3,24,0.0,California
+Wildfire,West,143571,2019,2,0,8100000.0,California
+Wildfire,West,148859,2020,1,0,0.0,Arizona
+Wildfire,West,149326,2020,1,0,0.0,California
+Wildfire,West,150658,2020,4,18,0.0,California
+Wildfire,West,150909,2020,3,0,10000000.0,Oregon
+Wildfire,West,152357,2020,1,0,0.0,California
+Wildfire,West,152359,2020,1,0,0.0,California
+Wildfire,West,152444,2020,2,0,0.0,California
+Wildfire,West,152510,2020,1,2,14916000.0,Washington
+Wildfire,West,152854,2020,1,13,0.0,California
+Wildfire,West,153230,2020,16,0,0.0,California
+Wildfire,West,153249,2020,4,1,0.0,California
+Wildfire,West,153366,2020,2,0,166600000.0,Colorado
+Wildfire,West,154273,2020,7,38,0.0,Oregon
+Wildfire,West,154764,2020,1,0,0.0,California
+Wildfire,West,159941,2021,1,1,0.0,Montana
+Wildfire,West,161022,2021,1,0,0.0,Oregon
+Wildfire,West,161880,2021,1,3,0.0,California
+Wildfire,West,163501,2021,1,1,0.0,Colorado
+Wildfire,West,164114,2021,2,6,2000000000.0,Colorado
+Wildfire,West,164296,2021,1,0,2000000.0,Wyoming
+Wildfire,West,166670,2022,2,1,17000000.0,New Mexico
+Wildfire,West,167243,2022,0,3,100000000.0,New Mexico
+Wildfire,West,171062,2022,4,0,0.0,California
+Wildfire,West,171069,2022,1,0,0.0,Oregon
+Wildfire,West,171351,2022,1,0,0.0,Oregon
+Wildfire,West,171958,2022,2,0,0.0,California
+Wildfire,West,173076,2022,2,3,0.0,California
+Wildfire,West,174470,2022,0,0,115000000.0,Washington
+Wildfire,West,174915,2022,0,0,115000000.0,Washington
+Wildfire,West,183072,2023,102,32,5554600000.0,Hawaii
+Wildfire,West,184916,2023,2,0,75000000.0,Washington
+Wildfire,West,191109,2024,2,0,23000000.0,New Mexico
+Wildfire,West,193848,2024,1,0,0.0,Colorado
+Wildfire,West,193855,2024,1,0,0.0,Colorado
+Wildfire,West,194697,2024,0,0,100000000.0,Washington
+Wildfire,West,196167,2024,0,0,100000000.0,Washington
+Wildfire,West,196772,2024,0,0,100000000.0,Washington
+Wildfire,West,197240,2024,0,0,100000000.0,Washington
+Winter storm,Midwest,1092329,2000,1,9,0.0,Illinois
+Winter storm,Midwest,1104745,2000,1,0,0.0,Kansas
+Winter storm,Midwest,1104746,2000,1,0,0.0,Kansas
+Winter storm,Midwest,1104808,2000,1,0,0.0,Iowa
+Winter storm,Midwest,1105021,2000,1,0,0.0,North Dakota
+Winter storm,Midwest,1105231,2000,1,0,0.0,Missouri
+Winter storm,Midwest,1105255,2000,1,0,0.0,Illinois
+Winter storm,Midwest,1105261,2000,1,0,0.0,Illinois
+Winter storm,Midwest,1105428,2000,1,0,10000.0,Kansas
+Winter storm,Midwest,1105798,2000,1,1,0.0,Illinois
+Winter storm,Midwest,2414779,2000,2,2,0.0,Kansas
+Winter storm,Midwest,1110089,2001,1,0,0.0,Iowa
+Winter storm,Midwest,1110873,2001,3,2,0.0,Kansas
+Winter storm,Midwest,1111483,2001,1,0,0.0,Michigan
+Winter storm,Midwest,1111792,2001,2,0,0.0,Kansas
+Winter storm,Midwest,1125402,2001,1,0,0.0,Missouri
+Winter storm,Midwest,1130400,2002,1,0,0.0,Kansas
+Winter storm,Midwest,1131282,2002,1,0,0.0,Michigan
+Winter storm,Midwest,1131594,2002,1,6,55000.0,Minnesota
+Winter storm,Midwest,1131976,2002,2,1,250000.0,South Dakota
+Winter storm,Midwest,1145593,2002,2,0,0.0,Michigan
+Winter storm,Midwest,1146120,2003,1,0,0.0,Michigan
+Winter storm,Midwest,1146121,2003,1,0,0.0,Michigan
+Winter storm,Midwest,1146122,2003,1,0,0.0,Michigan
+Winter storm,Midwest,1146403,2003,1,2,0.0,Kansas
+Winter storm,Midwest,1146404,2003,1,0,0.0,Kansas
+Winter storm,Midwest,1146588,2003,1,15,0.0,Kansas
+Winter storm,Midwest,1146602,2003,1,0,0.0,Nebraska
+Winter storm,Midwest,1147839,2003,2,8,0.0,Kansas
+Winter storm,Midwest,1149674,2003,1,2,161105000.0,Michigan
+Winter storm,Midwest,1149681,2003,3,6,0.0,North Dakota
+Winter storm,Midwest,1164220,2003,1,0,0.0,Kansas
+Winter storm,Midwest,1165788,2004,1,0,275000.0,Nebraska
+Winter storm,Midwest,1166078,2004,2,1,0.0,Kansas
+Winter storm,Midwest,1166582,2004,1,4,230000.0,Nebraska
+Winter storm,Midwest,1182245,2004,1,1,100000.0,Illinois
+Winter storm,Midwest,1182793,2004,1,0,0.0,Indiana
+Winter storm,Midwest,1182703,2005,1,0,0.0,Kansas
+Winter storm,Midwest,1182714,2005,3,2,30000000.0,Kansas
+Winter storm,Midwest,1183201,2005,2,0,0.0,Nebraska
+Winter storm,Midwest,1184006,2005,1,5,8000.0,Kansas
+Winter storm,Midwest,1184062,2005,0,0,124900000.0,Ohio
+Winter storm,Midwest,1184956,2005,1,4,0.0,Indiana
+Winter storm,Midwest,1201765,2005,1,0,1900000.0,South Dakota
+Winter storm,Midwest,1202222,2005,2,0,0.0,Missouri
+Winter storm,Midwest,1170,2006,1,7,10000000.0,Illinois
+Winter storm,Midwest,1183,2006,1,14,0.0,Kansas
+Winter storm,Midwest,1314,2006,2,129,112000000.0,Missouri
+Winter storm,Midwest,1368,2006,5,24,165000.0,Nebraska
+Winter storm,Midwest,1380,2006,2,7,0.0,Minnesota
+Winter storm,Midwest,1458,2006,0,0,202032700.0,Missouri
+Winter storm,Midwest,1694,2006,7,5,0.0,Illinois
+Winter storm,Midwest,1712,2006,2,6,0.0,Minnesota
+Winter storm,Midwest,1766,2006,1,0,355000.0,Ohio
+Winter storm,Midwest,1835,2006,1,0,0.0,Wisconsin
+Winter storm,Midwest,1858,2006,4,0,0.0,Kansas
+Winter storm,Midwest,692,2006,1,3,15000.0,North Dakota
+Winter storm,Midwest,743,2006,1,0,18950000.0,Nebraska
+Winter storm,Midwest,11204,2007,1,8,0.0,Michigan
+Winter storm,Midwest,11494,2007,2,0,0.0,Wisconsin
+Winter storm,Midwest,12167,2007,7,0,0.0,Michigan
+Winter storm,Midwest,12238,2007,1,0,200000.0,Iowa
+Winter storm,Midwest,12509,2007,1,5,0.0,Kansas
+Winter storm,Midwest,12511,2007,0,0,147400000.0,Kansas
+Winter storm,Midwest,12609,2007,2,2,590000.0,Illinois
+Winter storm,Midwest,12620,2007,1,0,0.0,Illinois
+Winter storm,Midwest,12760,2007,4,0,0.0,Wisconsin
+Winter storm,Midwest,12764,2007,1,0,15000.0,Wisconsin
+Winter storm,Midwest,12853,2007,1,0,0.0,Minnesota
+Winter storm,Midwest,12891,2007,1,0,0.0,Minnesota
+Winter storm,Midwest,12894,2007,1,0,0.0,Kansas
+Winter storm,Midwest,13196,2007,1,0,0.0,Michigan
+Winter storm,Midwest,1955,2007,1,0,0.0,Illinois
+Winter storm,Midwest,2052,2007,1,0,0.0,Kansas
+Winter storm,Midwest,2109,2007,3,0,8000.0,Missouri
+Winter storm,Midwest,2177,2007,5,12,32000.0,Kansas
+Winter storm,Midwest,2205,2007,1,0,0.0,Kansas
+Winter storm,Midwest,2335,2007,2,3,0.0,Iowa
+Winter storm,Midwest,2481,2007,0,0,352922000.0,Missouri
+Winter storm,Midwest,2491,2007,2,0,0.0,Illinois
+Winter storm,Midwest,2809,2007,1,0,0.0,Illinois
+Winter storm,Midwest,2822,2007,2,0,0.0,North Dakota
+Winter storm,Midwest,2887,2007,2,0,0.0,Illinois
+Winter storm,Midwest,3019,2007,1,1,965000.0,Illinois
+Winter storm,Midwest,3063,2007,1,0,0.0,Michigan
+Winter storm,Midwest,3095,2007,1,0,0.0,Michigan
+Winter storm,Midwest,3164,2007,1,1,600000.0,Indiana
+Winter storm,Midwest,3199,2007,2,1,0.0,Indiana
+Winter storm,Midwest,3223,2007,1,0,20000.0,Wisconsin
+Winter storm,Midwest,3233,2007,3,0,0.0,Wisconsin
+Winter storm,Midwest,3256,2007,1,0,0.0,South Dakota
+Winter storm,Midwest,3269,2007,1,1,0.0,Nebraska
+Winter storm,Midwest,3272,2007,2,3,15000.0,North Dakota
+Winter storm,Midwest,3310,2007,1,1,0.0,Ohio
+Winter storm,Midwest,3327,2007,1,0,0.0,Illinois
+Winter storm,Midwest,3381,2007,12,0,0.0,Illinois
+Winter storm,Midwest,3449,2007,1,0,0.0,Kansas
+Winter storm,Midwest,3677,2007,1,0,0.0,Iowa
+Winter storm,Midwest,3945,2007,2,0,15000.0,Kansas
+Winter storm,Midwest,4063,2007,1,0,0.0,Illinois
+Winter storm,Midwest,5079,2007,1,0,190000.0,Wisconsin
+Winter storm,Midwest,5143,2007,1,2,0.0,Michigan
+Winter storm,Midwest,12140,2008,1,0,0.0,Minnesota
+Winter storm,Midwest,12723,2008,2,0,0.0,Illinois
+Winter storm,Midwest,13217,2008,2,2,0.0,Indiana
+Winter storm,Midwest,13225,2008,2,0,0.0,Indiana
+Winter storm,Midwest,13332,2008,1,0,0.0,Wisconsin
+Winter storm,Midwest,13363,2008,1,6,20000.0,Minnesota
+Winter storm,Midwest,13436,2008,1,0,0.0,Minnesota
+Winter storm,Midwest,13439,2008,1,0,0.0,Wisconsin
+Winter storm,Midwest,13490,2008,1,0,0.0,Iowa
+Winter storm,Midwest,13579,2008,1,0,0.0,North Dakota
+Winter storm,Midwest,13734,2008,5,0,0.0,Illinois
+Winter storm,Midwest,13735,2008,2,0,0.0,Illinois
+Winter storm,Midwest,13755,2008,1,4,10000000.0,Illinois
+Winter storm,Midwest,14547,2008,2,4,0.0,Iowa
+Winter storm,Midwest,14562,2008,1,0,0.0,Kansas
+Winter storm,Midwest,14565,2008,1,6,0.0,Kansas
+Winter storm,Midwest,14858,2008,1,0,0.0,Michigan
+Winter storm,Midwest,14969,2008,1,0,0.0,Ohio
+Winter storm,Midwest,14985,2008,1,0,0.0,Indiana
+Winter storm,Midwest,15013,2008,2,2,0.0,Indiana
+Winter storm,Midwest,15205,2008,1,0,0.0,Indiana
+Winter storm,Midwest,15288,2008,0,0,784700000.0,Ohio
+Winter storm,Midwest,15609,2008,2,0,0.0,Illinois
+Winter storm,Midwest,15860,2008,1,2,30000.0,Minnesota
+Winter storm,Midwest,17178,2008,1,0,0.0,Minnesota
+Winter storm,Midwest,23809,2008,1,0,0.0,Indiana
+Winter storm,Midwest,23814,2008,1,0,0.0,Michigan
+Winter storm,Midwest,23815,2008,4,0,0.0,Indiana
+Winter storm,Midwest,23867,2008,1,0,0.0,Ohio
+Winter storm,Midwest,23894,2008,1,0,0.0,Indiana
+Winter storm,Midwest,24001,2008,1,7,48000.0,Kansas
+Winter storm,Midwest,24022,2008,1,0,0.0,Wisconsin
+Winter storm,Midwest,24042,2008,2,0,0.0,Missouri
+Winter storm,Midwest,24128,2008,2,2,0.0,Indiana
+Winter storm,Midwest,24162,2008,1,15,0.0,Kansas
+Winter storm,Midwest,24257,2008,2,0,45000.0,Indiana
+Winter storm,Midwest,24331,2008,1,0,5250000.0,South Dakota
+Winter storm,Midwest,24376,2008,4,0,0.0,Illinois
+Winter storm,Midwest,24622,2008,3,10,0.0,Wisconsin
+Winter storm,Midwest,24671,2008,1,0,0.0,Illinois
+Winter storm,Midwest,24673,2008,1,0,0.0,Illinois
+Winter storm,Midwest,24680,2008,2,4,0.0,Illinois
+Winter storm,Midwest,24694,2008,2,0,0.0,Iowa
+Winter storm,Midwest,24829,2008,1,0,0.0,Ohio
+Winter storm,Midwest,24902,2008,1,20,0.0,Illinois
+Winter storm,Midwest,24959,2008,1,41,2000000.0,Kansas
+Winter storm,Midwest,24965,2008,1,2,25000.0,Kansas
+Winter storm,Midwest,25182,2008,2,20,200000.0,Kansas
+Winter storm,Midwest,25254,2008,1,0,0.0,Indiana
+Winter storm,Midwest,25384,2008,1,2,0.0,Wisconsin
+Winter storm,Midwest,25395,2008,1,0,0.0,Wisconsin
+Winter storm,Midwest,25401,2008,1,0,0.0,Wisconsin
+Winter storm,Midwest,25407,2008,4,8,50000.0,Wisconsin
+Winter storm,Midwest,24280,2009,1,0,0.0,Iowa
+Winter storm,Midwest,24830,2009,1,0,0.0,Ohio
+Winter storm,Midwest,24831,2009,1,0,0.0,Ohio
+Winter storm,Midwest,25501,2009,1,0,0.0,Minnesota
+Winter storm,Midwest,25503,2009,3,0,120450000.0,Missouri
+Winter storm,Midwest,25618,2009,1,2,0.0,Illinois
+Winter storm,Midwest,25622,2009,1,0,0.0,Illinois
+Winter storm,Midwest,25623,2009,1,0,0.0,Illinois
+Winter storm,Midwest,25630,2009,1,1,0.0,Illinois
+Winter storm,Midwest,25754,2009,2,0,0.0,Illinois
+Winter storm,Midwest,25755,2009,1,0,0.0,Illinois
+Winter storm,Midwest,25756,2009,2,0,0.0,Illinois
+Winter storm,Midwest,25807,2009,1,6,2105000.0,Kansas
+Winter storm,Midwest,25845,2009,1,0,0.0,Minnesota
+Winter storm,Midwest,25846,2009,1,0,0.0,Minnesota
+Winter storm,Midwest,26001,2009,1,3,0.0,Minnesota
+Winter storm,Midwest,26031,2009,1,250,0.0,Wisconsin
+Winter storm,Midwest,26058,2009,1,0,0.0,Wisconsin
+Winter storm,Midwest,26206,2009,1,5,0.0,Illinois
+Winter storm,Midwest,26219,2009,1,0,0.0,Missouri
+Winter storm,Midwest,26347,2009,1,0,0.0,Illinois
+Winter storm,Midwest,26400,2009,1,0,0.0,Wisconsin
+Winter storm,Midwest,26601,2009,1,9,0.0,Iowa
+Winter storm,Midwest,26628,2009,1,0,0.0,Wisconsin
+Winter storm,Midwest,26641,2009,2,8,0.0,Indiana
+Winter storm,Midwest,26662,2009,1,0,0.0,Wisconsin
+Winter storm,Midwest,26921,2009,6,4,0.0,Wisconsin
+Winter storm,Midwest,27155,2009,3,14,17260000.0,Kansas
+Winter storm,Midwest,27254,2009,3,2,0.0,Wisconsin
+Winter storm,Midwest,27302,2009,1,0,0.0,Wisconsin
+Winter storm,Midwest,27752,2009,1,0,0.0,Illinois
+Winter storm,Midwest,33735,2009,1,0,0.0,Nebraska
+Winter storm,Midwest,34484,2009,2,1,0.0,Minnesota
+Winter storm,Midwest,34587,2009,3,0,0.0,Nebraska
+Winter storm,Midwest,34833,2009,1,0,0.0,Nebraska
+Winter storm,Midwest,35383,2009,1,1,0.0,Iowa
+Winter storm,Midwest,35469,2009,1,8,80000.0,Kansas
+Winter storm,Midwest,35523,2009,1,0,0.0,Illinois
+Winter storm,Midwest,35535,2009,3,3,175000.0,Kansas
+Winter storm,Midwest,35891,2009,2,6,74000.0,Kansas
+Winter storm,Midwest,35952,2009,1,0,15000.0,Minnesota
+Winter storm,Midwest,36015,2009,1,9,580000.0,Kansas
+Winter storm,Midwest,34989,2010,1,3,0.0,Missouri
+Winter storm,Midwest,35091,2010,1,0,0.0,Nebraska
+Winter storm,Midwest,35157,2010,1,0,3375000.0,Iowa
+Winter storm,Midwest,35708,2010,4,15,0.0,Nebraska
+Winter storm,Midwest,36499,2010,1,18,230000.0,Illinois
+Winter storm,Midwest,36519,2010,2,12,60000.0,Indiana
+Winter storm,Midwest,36584,2010,1,0,0.0,South Dakota
+Winter storm,Midwest,36629,2010,1,1,0.0,Illinois
+Winter storm,Midwest,36630,2010,1,0,0.0,Indiana
+Winter storm,Midwest,36693,2010,1,0,0.0,Wisconsin
+Winter storm,Midwest,37016,2010,1,1,0.0,Kansas
+Winter storm,Midwest,37131,2010,4,5,0.0,Illinois
+Winter storm,Midwest,38252,2010,2,8,0.0,Wisconsin
+Winter storm,Midwest,40191,2010,1,2,0.0,Minnesota
+Winter storm,Midwest,45542,2010,3,0,18300000.0,Minnesota
+Winter storm,Midwest,45543,2010,2,0,1200000.0,Wisconsin
+Winter storm,Midwest,45802,2010,2,0,0.0,Wisconsin
+Winter storm,Midwest,46005,2010,1,5,0.0,Illinois
+Winter storm,Midwest,46023,2010,1,0,0.0,Wisconsin
+Winter storm,Midwest,46085,2010,3,6,0.0,Illinois
+Winter storm,Midwest,46102,2010,4,0,100000.0,Nebraska
+Winter storm,Midwest,46106,2010,2,0,0.0,Nebraska
+Winter storm,Midwest,46109,2010,1,0,0.0,Wisconsin
+Winter storm,Midwest,46127,2010,1,0,0.0,Illinois
+Winter storm,Midwest,46128,2010,1,0,0.0,Illinois
+Winter storm,Midwest,46177,2010,1,0,2500.0,Michigan
+Winter storm,Midwest,46298,2010,1,8,0.0,Illinois
+Winter storm,Midwest,46319,2010,1,2,0.0,South Dakota
+Winter storm,Midwest,46320,2010,1,1,0.0,South Dakota
+Winter storm,Midwest,46394,2010,1,4,0.0,Illinois
+Winter storm,Midwest,46486,2010,1,0,0.0,Minnesota
+Winter storm,Midwest,46506,2010,1,3,20000.0,Indiana
+Winter storm,Midwest,46641,2010,1,0,0.0,Kansas
+Winter storm,Midwest,46644,2010,1,0,0.0,Kansas
+Winter storm,Midwest,46985,2010,1,2,0.0,Indiana
+Winter storm,Midwest,47172,2010,1,13,147000.0,Kansas
+Winter storm,Midwest,47323,2010,1,7,0.0,Wisconsin
+Winter storm,Midwest,47325,2010,1,8,0.0,Wisconsin
+Winter storm,Midwest,46078,2011,1,4,0.0,Nebraska
+Winter storm,Midwest,46639,2011,4,1,140000.0,Missouri
+Winter storm,Midwest,47143,2011,1,4,10600.0,Wisconsin
+Winter storm,Midwest,47230,2011,1,0,0.0,North Dakota
+Winter storm,Midwest,47240,2011,1,14,767000.0,Kansas
+Winter storm,Midwest,47459,2011,1,0,2000.0,Minnesota
+Winter storm,Midwest,47461,2011,1,2,8000.0,Minnesota
+Winter storm,Midwest,47467,2011,1,1,4000.0,Minnesota
+Winter storm,Midwest,47492,2011,1,0,0.0,Illinois
+Winter storm,Midwest,47522,2011,2,8,0.0,Wisconsin
+Winter storm,Midwest,47795,2011,1,0,0.0,Kansas
+Winter storm,Midwest,48053,2011,1,0,0.0,South Dakota
+Winter storm,Midwest,48073,2011,1,1,0.0,Illinois
+Winter storm,Midwest,48087,2011,3,0,11376000.0,Illinois
+Winter storm,Midwest,48091,2011,1,0,0.0,South Dakota
+Winter storm,Midwest,48163,2011,1,4,54000.0,Kansas
+Winter storm,Midwest,48290,2011,2,1,65000.0,Kansas
+Winter storm,Midwest,48292,2011,14,2,525000.0,Illinois
+Winter storm,Midwest,48293,2011,3,0,100000.0,Indiana
+Winter storm,Midwest,48847,2011,3,1,90000.0,Kansas
+Winter storm,Midwest,48968,2011,1,0,0.0,Iowa
+Winter storm,Midwest,49011,2011,1,0,20000.0,Wisconsin
+Winter storm,Midwest,49012,2011,3,3,34000.0,Wisconsin
+Winter storm,Midwest,49028,2011,1,0,0.0,Indiana
+Winter storm,Midwest,49071,2011,2,4,0.0,Ohio
+Winter storm,Midwest,49541,2011,1,0,2000.0,Wisconsin
+Winter storm,Midwest,50480,2011,1,1,3435000.0,North Dakota
+Winter storm,Midwest,51037,2011,2,1,0.0,South Dakota
+Winter storm,Midwest,58437,2011,1,0,5000.0,Iowa
+Winter storm,Midwest,58601,2011,1,0,75000.0,Nebraska
+Winter storm,Midwest,58857,2011,2,1,54000.0,Michigan
+Winter storm,Midwest,58981,2011,1,0,5000.0,Iowa
+Winter storm,Midwest,59058,2011,3,0,0.0,Nebraska
+Winter storm,Midwest,59326,2011,1,0,0.0,Iowa
+Winter storm,Midwest,59872,2011,1,1,0.0,Wisconsin
+Winter storm,Midwest,60023,2011,1,1,15000.0,Michigan
+Winter storm,Midwest,60039,2011,1,1,15000.0,Michigan
+Winter storm,Midwest,58954,2012,1,0,0.0,Indiana
+Winter storm,Midwest,59222,2012,3,0,0.0,Indiana
+Winter storm,Midwest,59232,2012,1,0,0.0,Iowa
+Winter storm,Midwest,59557,2012,1,0,0.0,Nebraska
+Winter storm,Midwest,59581,2012,1,6,0.0,Illinois
+Winter storm,Midwest,59584,2012,3,4,0.0,Illinois
+Winter storm,Midwest,59600,2012,1,0,0.0,Illinois
+Winter storm,Midwest,60332,2012,1,6,25000.0,Kansas
+Winter storm,Midwest,60464,2012,1,0,4000.0,Iowa
+Winter storm,Midwest,60792,2012,1,0,0.0,Iowa
+Winter storm,Midwest,61417,2012,1,0,0.0,Wisconsin
+Winter storm,Midwest,61444,2012,1,0,0.0,Illinois
+Winter storm,Midwest,69316,2012,1,0,0.0,Minnesota
+Winter storm,Midwest,69474,2012,1,1,0.0,Kansas
+Winter storm,Midwest,69518,2012,2,7,7250000.0,Iowa
+Winter storm,Midwest,69973,2012,1,0,0.0,Nebraska
+Winter storm,Midwest,70183,2012,1,0,0.0,Nebraska
+Winter storm,Midwest,70428,2012,1,0,0.0,Illinois
+Winter storm,Midwest,70782,2012,1,0,75000.0,Indiana
+Winter storm,Midwest,70346,2013,1,0,0.0,Illinois
+Winter storm,Midwest,70418,2013,1,0,0.0,Indiana
+Winter storm,Midwest,70466,2013,1,1,0.0,Wisconsin
+Winter storm,Midwest,71110,2013,1,0,5000.0,Iowa
+Winter storm,Midwest,71230,2013,1,1,8000.0,Michigan
+Winter storm,Midwest,71235,2013,4,0,1000000.0,Nebraska
+Winter storm,Midwest,71353,2013,1,0,0.0,Minnesota
+Winter storm,Midwest,71508,2013,1,41,4200000.0,Ohio
+Winter storm,Midwest,71558,2013,6,0,0.0,Nebraska
+Winter storm,Midwest,71856,2013,1,0,20000.0,Wisconsin
+Winter storm,Midwest,72172,2013,1,0,0.0,South Dakota
+Winter storm,Midwest,72733,2013,1,2,20000.0,Wisconsin
+Winter storm,Midwest,72748,2013,1,0,0.0,Nebraska
+Winter storm,Midwest,73832,2013,1,0,0.0,South Dakota
+Winter storm,Midwest,80079,2013,1,0,0.0,Nebraska
+Winter storm,Midwest,80159,2013,3,0,0.0,South Dakota
+Winter storm,Midwest,80330,2013,1,4,0.0,South Dakota
+Winter storm,Midwest,80527,2013,2,2,0.0,Wisconsin
+Winter storm,Midwest,80575,2013,1,0,0.0,Missouri
+Winter storm,Midwest,80603,2013,1,0,0.0,Missouri
+Winter storm,Midwest,80821,2013,2,0,0.0,Wisconsin
+Winter storm,Midwest,81074,2013,1,0,0.0,Indiana
+Winter storm,Midwest,81611,2013,3,0,0.0,Wisconsin
+Winter storm,Midwest,80487,2014,1,0,0.0,Minnesota
+Winter storm,Midwest,80488,2014,1,0,0.0,Wisconsin
+Winter storm,Midwest,80529,2014,1,0,605000.0,Ohio
+Winter storm,Midwest,80607,2014,1,2,0.0,Missouri
+Winter storm,Midwest,81029,2014,1,0,0.0,Minnesota
+Winter storm,Midwest,81087,2014,1,0,0.0,Indiana
+Winter storm,Midwest,81287,2014,1,0,0.0,North Dakota
+Winter storm,Midwest,81723,2014,1,0,0.0,Illinois
+Winter storm,Midwest,81733,2014,1,0,0.0,Illinois
+Winter storm,Midwest,81739,2014,1,0,0.0,Illinois
+Winter storm,Midwest,81955,2014,1,0,0.0,Wisconsin
+Winter storm,Midwest,82060,2014,1,0,0.0,Minnesota
+Winter storm,Midwest,82178,2014,1,2,0.0,South Dakota
+Winter storm,Midwest,82312,2014,2,1,0.0,South Dakota
+Winter storm,Midwest,82324,2014,1,5,50000.0,Minnesota
+Winter storm,Midwest,82354,2014,4,0,0.0,Illinois
+Winter storm,Midwest,82391,2014,1,7,0.0,Illinois
+Winter storm,Midwest,82415,2014,1,0,0.0,Illinois
+Winter storm,Midwest,82479,2014,1,1,0.0,Nebraska
+Winter storm,Midwest,82539,2014,1,0,0.0,North Dakota
+Winter storm,Midwest,82610,2014,1,0,0.0,Kansas
+Winter storm,Midwest,82739,2014,1,0,0.0,Ohio
+Winter storm,Midwest,82867,2014,1,0,0.0,Illinois
+Winter storm,Midwest,82993,2014,1,13,2580000.0,Kansas
+Winter storm,Midwest,83114,2014,1,2,0.0,Minnesota
+Winter storm,Midwest,85066,2014,1,2,0.0,South Dakota
+Winter storm,Midwest,91057,2014,1,0,1500.0,Wisconsin
+Winter storm,Midwest,91704,2014,3,1,25000.0,Michigan
+Winter storm,Midwest,91794,2014,1,0,0.0,Michigan
+Winter storm,Midwest,91804,2014,3,0,0.0,Ohio
+Winter storm,Midwest,100971,2015,1,1,14000.0,Minnesota
+Winter storm,Midwest,101405,2015,1,0,0.0,Indiana
+Winter storm,Midwest,101746,2015,1,2,0.0,Missouri
+Winter storm,Midwest,102000,2015,2,0,5030000.0,Illinois
+Winter storm,Midwest,102041,2015,2,0,5000.0,Wisconsin
+Winter storm,Midwest,91500,2015,1,1,0.0,Iowa
+Winter storm,Midwest,91681,2015,1,0,0.0,Wisconsin
+Winter storm,Midwest,91925,2015,1,0,2550000.0,Iowa
+Winter storm,Midwest,92001,2015,3,0,0.0,Wisconsin
+Winter storm,Midwest,92204,2015,1,0,175000.0,Iowa
+Winter storm,Midwest,92339,2015,1,0,0.0,Indiana
+Winter storm,Midwest,92524,2015,1,0,0.0,Indiana
+Winter storm,Midwest,92969,2015,1,0,4000.0,Minnesota
+Winter storm,Midwest,93629,2015,1,0,0.0,Ohio
+Winter storm,Midwest,93662,2015,1,3,20000.0,Wisconsin
+Winter storm,Midwest,93928,2015,1,0,10000.0,Indiana
+Winter storm,Midwest,102196,2016,1,0,0.0,Indiana
+Winter storm,Midwest,102254,2016,1,1,0.0,Illinois
+Winter storm,Midwest,103081,2016,2,3,8000.0,Minnesota
+Winter storm,Midwest,103085,2016,1,0,5000.0,Minnesota
+Winter storm,Midwest,103493,2016,1,0,0.0,Illinois
+Winter storm,Midwest,103581,2016,1,0,0.0,Wisconsin
+Winter storm,Midwest,104321,2016,3,0,0.0,Wisconsin
+Winter storm,Midwest,111062,2016,3,10,500000.0,Missouri
+Winter storm,Midwest,111075,2016,1,1,0.0,Minnesota
+Winter storm,Midwest,111082,2016,1,0,0.0,Indiana
+Winter storm,Midwest,111108,2016,1,0,0.0,Wisconsin
+Winter storm,Midwest,111111,2016,1,0,0.0,Indiana
+Winter storm,Midwest,111151,2016,2,0,0.0,Wisconsin
+Winter storm,Midwest,111356,2016,1,3,0.0,Minnesota
+Winter storm,Midwest,111384,2016,1,0,0.0,Indiana
+Winter storm,Midwest,111474,2016,3,0,0.0,Wisconsin
+Winter storm,Midwest,111553,2016,1,0,1553000.0,South Dakota
+Winter storm,Midwest,111713,2016,1,1,0.0,Minnesota
+Winter storm,Midwest,111815,2016,1,0,0.0,Illinois
+Winter storm,Midwest,111817,2016,1,0,0.0,Illinois
+Winter storm,Midwest,112048,2016,1,0,0.0,Minnesota
+Winter storm,Midwest,112123,2016,1,1,10000.0,Wisconsin
+Winter storm,Midwest,112265,2016,2,0,0.0,Kansas
+Winter storm,Midwest,112280,2016,3,0,0.0,Indiana
+Winter storm,Midwest,112394,2016,1,0,7570000.0,South Dakota
+Winter storm,Midwest,112629,2016,1,1,0.0,Kansas
+Winter storm,Midwest,111473,2017,1,0,0.0,Wisconsin
+Winter storm,Midwest,111785,2017,2,3,0.0,Missouri
+Winter storm,Midwest,112673,2017,1,0,0.0,Wisconsin
+Winter storm,Midwest,112702,2017,3,0,0.0,Wisconsin
+Winter storm,Midwest,113034,2017,3,0,0.0,Indiana
+Winter storm,Midwest,113049,2017,2,0,0.0,South Dakota
+Winter storm,Midwest,113832,2017,5,10,0.0,Wisconsin
+Winter storm,Midwest,113851,2017,1,2,0.0,Michigan
+Winter storm,Midwest,113862,2017,1,0,0.0,Michigan
+Winter storm,Midwest,113972,2017,1,4,0.0,Michigan
+Winter storm,Midwest,114426,2017,1,3,100000.0,Michigan
+Winter storm,Midwest,120705,2017,1,0,0.0,Minnesota
+Winter storm,Midwest,121022,2017,1,0,0.0,Indiana
+Winter storm,Midwest,121194,2017,4,0,0.0,Kansas
+Winter storm,Midwest,121693,2017,1,0,500.0,Minnesota
+Winter storm,Midwest,122116,2017,3,4,55000.0,Michigan
+Winter storm,Midwest,122164,2017,2,0,0.0,Illinois
+Winter storm,Midwest,122271,2017,1,0,0.0,South Dakota
+Winter storm,Midwest,122340,2017,1,1,10000.0,Indiana
+Winter storm,Midwest,121337,2018,1,1,0.0,Minnesota
+Winter storm,Midwest,121338,2018,1,1,0.0,Wisconsin
+Winter storm,Midwest,121413,2018,1,0,0.0,Ohio
+Winter storm,Midwest,121480,2018,1,0,0.0,Indiana
+Winter storm,Midwest,121574,2018,1,0,0.0,Wisconsin
+Winter storm,Midwest,121805,2018,1,0,0.0,Indiana
+Winter storm,Midwest,121907,2018,5,0,0.0,Wisconsin
+Winter storm,Midwest,121966,2018,2,23,0.0,Missouri
+Winter storm,Midwest,121984,2018,1,0,0.0,Indiana
+Winter storm,Midwest,122080,2018,1,12,0.0,Missouri
+Winter storm,Midwest,122145,2018,1,2,0.0,Minnesota
+Winter storm,Midwest,122148,2018,2,1,0.0,Minnesota
+Winter storm,Midwest,122682,2018,3,4,1500000.0,Illinois
+Winter storm,Midwest,122955,2018,1,2,25000.0,Michigan
+Winter storm,Midwest,123004,2018,1,0,0.0,South Dakota
+Winter storm,Midwest,123060,2018,1,0,0.0,Missouri
+Winter storm,Midwest,123540,2018,1,1,20000.0,Wisconsin
+Winter storm,Midwest,123541,2018,2,4,4000.0,Iowa
+Winter storm,Midwest,123544,2018,1,6,0.0,Minnesota
+Winter storm,Midwest,123545,2018,1,2,0.0,Wisconsin
+Winter storm,Midwest,123574,2018,1,0,50000.0,Nebraska
+Winter storm,Midwest,123909,2018,3,0,0.0,Ohio
+Winter storm,Midwest,123916,2018,1,5,0.0,Wisconsin
+Winter storm,Midwest,124718,2018,1,1,0.0,Nebraska
+Winter storm,Midwest,124833,2018,3,0,0.0,South Dakota
+Winter storm,Midwest,125657,2018,1,0,0.0,Minnesota
+Winter storm,Midwest,131177,2018,2,8,250000.0,Missouri
+Winter storm,Midwest,131444,2018,1,0,0.0,Nebraska
+Winter storm,Midwest,131856,2018,1,4,0.0,South Dakota
+Winter storm,Midwest,131883,2018,1,0,20000.0,Michigan
+Winter storm,Midwest,131947,2018,1,0,0.0,Kansas
+Winter storm,Midwest,131962,2018,1,4,0.0,South Dakota
+Winter storm,Midwest,132514,2018,1,2,24000.0,Michigan
+Winter storm,Midwest,132530,2018,1,1,15000.0,Michigan
+Winter storm,Midwest,133260,2018,1,3,0.0,Illinois
+Winter storm,Midwest,133276,2018,1,0,15000.0,Minnesota
+Winter storm,Midwest,133284,2018,1,0,0.0,Kansas
+Winter storm,Midwest,132588,2019,1,0,10000.0,Ohio
+Winter storm,Midwest,132683,2019,1,0,0.0,Michigan
+Winter storm,Midwest,132801,2019,1,0,0.0,Minnesota
+Winter storm,Midwest,132860,2019,1,0,0.0,Indiana
+Winter storm,Midwest,132869,2019,2,0,0.0,Indiana
+Winter storm,Midwest,133000,2019,1,0,10000.0,Kansas
+Winter storm,Midwest,133006,2019,2,2,100000.0,Missouri
+Winter storm,Midwest,133013,2019,1,0,50000.0,Kansas
+Winter storm,Midwest,133015,2019,1,0,10000.0,Missouri
+Winter storm,Midwest,133268,2019,1,0,0.0,Illinois
+Winter storm,Midwest,133292,2019,3,0,0.0,Indiana
+Winter storm,Midwest,133296,2019,2,1,0.0,Indiana
+Winter storm,Midwest,133301,2019,1,0,0.0,Illinois
+Winter storm,Midwest,133314,2019,1,0,0.0,Illinois
+Winter storm,Midwest,133315,2019,1,0,0.0,Illinois
+Winter storm,Midwest,133325,2019,1,5,1500000.0,Missouri
+Winter storm,Midwest,133549,2019,1,0,0.0,Kansas
+Winter storm,Midwest,133840,2019,1,0,55000.0,Minnesota
+Winter storm,Midwest,133968,2019,3,0,0.0,Missouri
+Winter storm,Midwest,133970,2019,1,0,0.0,Missouri
+Winter storm,Midwest,134059,2019,4,0,100000.0,Ohio
+Winter storm,Midwest,134083,2019,1,0,0.0,Illinois
+Winter storm,Midwest,134090,2019,1,0,0.0,South Dakota
+Winter storm,Midwest,134247,2019,2,2,10000.0,Michigan
+Winter storm,Midwest,134312,2019,1,0,0.0,South Dakota
+Winter storm,Midwest,134339,2019,2,0,0.0,Iowa
+Winter storm,Midwest,134375,2019,1,17,0.0,Missouri
+Winter storm,Midwest,134630,2019,1,3,0.0,Nebraska
+Winter storm,Midwest,134964,2019,1,0,0.0,South Dakota
+Winter storm,Midwest,134977,2019,1,71,0.0,Wisconsin
+Winter storm,Midwest,135393,2019,4,2,0.0,Wisconsin
+Winter storm,Midwest,135394,2019,1,0,0.0,Wisconsin
+Winter storm,Midwest,135494,2019,2,0,0.0,Wisconsin
+Winter storm,Midwest,135543,2019,1,2,0.0,Wisconsin
+Winter storm,Midwest,136255,2019,1,7,0.0,Wisconsin
+Winter storm,Midwest,136675,2019,2,0,0.0,Wisconsin
+Winter storm,Midwest,142724,2019,1,0,0.0,Ohio
+Winter storm,Midwest,143148,2019,1,0,0.0,Kansas
+Winter storm,Midwest,143419,2019,1,1,0.0,Kansas
+Winter storm,Midwest,143444,2019,2,45,590000.0,Indiana
+Winter storm,Midwest,143591,2019,1,0,0.0,Wisconsin
+Winter storm,Midwest,143859,2019,1,7,3000.0,South Dakota
+Winter storm,Midwest,144230,2019,1,0,0.0,Missouri
+Winter storm,Midwest,144379,2019,1,8,1745000.0,Ohio
+Winter storm,Midwest,144533,2019,1,1,0.0,Missouri
+Winter storm,Midwest,144589,2019,1,4,0.0,South Dakota
+Winter storm,Midwest,144625,2019,1,1,10000.0,Wisconsin
+Winter storm,Midwest,144652,2019,1,0,3000.0,Iowa
+Winter storm,Midwest,144662,2019,1,1,0.0,Missouri
+Winter storm,Midwest,144966,2019,1,0,0.0,Iowa
+Winter storm,Midwest,144118,2020,1,1,25000.0,Indiana
+Winter storm,Midwest,144231,2020,1,0,0.0,Missouri
+Winter storm,Midwest,144593,2020,1,1,30000.0,Wisconsin
+Winter storm,Midwest,144595,2020,2,1,0.0,Wisconsin
+Winter storm,Midwest,144601,2020,1,9,0.0,Wisconsin
+Winter storm,Midwest,145169,2020,1,0,0.0,Iowa
+Winter storm,Midwest,145208,2020,1,2,0.0,Kansas
+Winter storm,Midwest,145236,2020,1,1,0.0,South Dakota
+Winter storm,Midwest,145302,2020,1,1,0.0,South Dakota
+Winter storm,Midwest,145373,2020,2,2,40000.0,Michigan
+Winter storm,Midwest,145525,2020,1,4,20000.0,Indiana
+Winter storm,Midwest,145532,2020,2,2,11000.0,Iowa
+Winter storm,Midwest,145650,2020,1,0,0.0,South Dakota
+Winter storm,Midwest,145718,2020,1,0,0.0,South Dakota
+Winter storm,Midwest,145810,2020,2,2,13000.0,Minnesota
+Winter storm,Midwest,145850,2020,1,0,0.0,South Dakota
+Winter storm,Midwest,145861,2020,1,1,9000.0,Minnesota
+Winter storm,Midwest,146323,2020,1,3,0.0,Illinois
+Winter storm,Midwest,146328,2020,1,0,0.0,Illinois
+Winter storm,Midwest,146531,2020,1,0,10000.0,Wisconsin
+Winter storm,Midwest,146867,2020,1,0,0.0,South Dakota
+Winter storm,Midwest,147078,2020,1,0,10000.0,Minnesota
+Winter storm,Midwest,153333,2020,1,0,0.0,Wisconsin
+Winter storm,Midwest,153516,2020,1,0,0.0,South Dakota
+Winter storm,Midwest,153571,2020,1,0,10000.0,Michigan
+Winter storm,Midwest,153662,2020,1,0,0.0,Wisconsin
+Winter storm,Midwest,154107,2020,2,3,40000.0,Iowa
+Winter storm,Midwest,154143,2020,2,0,100000.0,Nebraska
+Winter storm,Midwest,154144,2020,2,1,0.0,South Dakota
+Winter storm,Midwest,154691,2020,1,1,10000.0,Missouri
+Winter storm,Midwest,155017,2020,1,0,0.0,South Dakota
+Winter storm,Midwest,154790,2021,1,1,0.0,Indiana
+Winter storm,Midwest,155323,2021,1,0,0.0,Illinois
+Winter storm,Midwest,155479,2021,1,2,0.0,South Dakota
+Winter storm,Midwest,155512,2021,1,0,30000.0,Iowa
+Winter storm,Midwest,155659,2021,1,1,0.0,Iowa
+Winter storm,Midwest,155946,2021,2,0,0.0,Missouri
+Winter storm,Midwest,156211,2021,1,1,0.0,Illinois
+Winter storm,Midwest,156387,2021,1,1,8000.0,Wisconsin
+Winter storm,Midwest,156400,2021,3,0,0.0,Kansas
+Winter storm,Midwest,156473,2021,1,0,0.0,Minnesota
+Winter storm,Midwest,157108,2021,1,38,0.0,Wisconsin
+Winter storm,Midwest,157308,2021,1,1,0.0,South Dakota
+Winter storm,Midwest,157522,2021,1,0,200000.0,Missouri
+Winter storm,Midwest,164482,2021,2,2,0.0,Minnesota
+Winter storm,Midwest,164486,2021,1,2,0.0,Minnesota
+Winter storm,Midwest,164712,2021,1,3,0.0,Minnesota
+Winter storm,Midwest,165258,2021,2,0,15000.0,Michigan
+Winter storm,Midwest,165303,2021,1,4,25000.0,Michigan
+Winter storm,Midwest,165317,2021,1,0,25000.0,Wisconsin
+Winter storm,Midwest,164838,2022,1,8,0.0,Missouri
+Winter storm,Midwest,164984,2022,4,1,75000.0,Indiana
+Winter storm,Midwest,165973,2022,1,0,0.0,Indiana
+Winter storm,Midwest,166144,2022,1,0,0.0,Wisconsin
+Winter storm,Midwest,166204,2022,2,2,0.0,South Dakota
+Winter storm,Midwest,166798,2022,1,0,0.0,South Dakota
+Winter storm,Midwest,166920,2022,1,0,10000.0,Minnesota
+Winter storm,Midwest,166960,2022,4,0,0.0,Kansas
+Winter storm,Midwest,168022,2022,1,0,0.0,Kansas
+Winter storm,Midwest,168281,2022,2,0,0.0,North Dakota
+Winter storm,Midwest,174904,2022,6,0,0.0,South Dakota
+Winter storm,Midwest,175176,2022,1,1,0.0,Indiana
+Winter storm,Midwest,175205,2022,2,1,0.0,Indiana
+Winter storm,Midwest,175427,2022,1,0,0.0,Indiana
+Winter storm,Midwest,175466,2022,2,0,0.0,Minnesota
+Winter storm,Midwest,175499,2022,1,0,18000.0,Minnesota
+Winter storm,Midwest,175502,2022,1,0,0.0,Illinois
+Winter storm,Midwest,175503,2022,1,1,0.0,Indiana
+Winter storm,Midwest,175835,2022,1,2,60000.0,Missouri
+Winter storm,Midwest,176115,2022,1,1,35000.0,Michigan
+Winter storm,Midwest,176472,2022,2,0,0.0,Kansas
+Winter storm,Midwest,176586,2022,1,3,0.0,Missouri
+Winter storm,Midwest,179346,2022,8,73,0.0,Ohio
+Winter storm,Midwest,176146,2023,1,0,0.0,Wisconsin
+Winter storm,Midwest,177067,2023,1,2,24000.0,Wisconsin
+Winter storm,Midwest,177147,2023,1,24,0.0,Missouri
+Winter storm,Midwest,177151,2023,2,1,50000.0,Michigan
+Winter storm,Midwest,177377,2023,1,0,20000.0,Iowa
+Winter storm,Midwest,177446,2023,1,1,0.0,South Dakota
+Winter storm,Midwest,177587,2023,1,0,3150000.0,Michigan
+Winter storm,Midwest,178023,2023,1,0,70000.0,Wisconsin
+Winter storm,Midwest,178291,2023,1,0,0.0,Minnesota
+Winter storm,Midwest,178453,2023,1,1,200000.0,North Dakota
+Winter storm,Midwest,179128,2023,1,1,0.0,South Dakota
+Winter storm,Midwest,179158,2023,1,5,0.0,South Dakota
+Winter storm,Midwest,186406,2023,1,0,40000.0,Nebraska
+Winter storm,Midwest,186522,2023,1,0,15000.0,North Dakota
+Winter storm,Midwest,187328,2024,1,0,0.0,Illinois
+Winter storm,Midwest,187329,2024,2,0,0.0,Illinois
+Winter storm,Midwest,187401,2024,1,0,0.0,South Dakota
+Winter storm,Midwest,187470,2024,1,0,0.0,Nebraska
+Winter storm,Midwest,187714,2024,1,13,0.0,Indiana
+Winter storm,Midwest,187718,2024,1,0,0.0,South Dakota
+Winter storm,Midwest,188060,2024,1,0,0.0,Illinois
+Winter storm,Midwest,197057,2024,1,0,30000.0,Minnesota
+Winter storm,Midwest,197423,2024,1,0,0.0,Minnesota
+Winter storm,Midwest,197852,2024,1,1,30000.0,Missouri
+Winter storm,Midwest,198042,2024,1,1,0.0,Wisconsin
+Winter storm,Northeast,1090039,2000,3,0,0.0,New York
+Winter storm,Northeast,1090091,2000,1,0,0.0,New York
+Winter storm,Northeast,1090620,2000,2,0,0.0,Pennsylvania
+Winter storm,Northeast,1090867,2000,1,2,50000.0,Vermont
+Winter storm,Northeast,1111558,2001,1,0,75000.0,Vermont
+Winter storm,Northeast,1113828,2001,1,0,0.0,Maine
+Winter storm,Northeast,1130200,2002,1,0,0.0,Maine
+Winter storm,Northeast,1147710,2003,1,0,15000.0,Vermont
+Winter storm,Northeast,1148891,2003,2,1,13000000.0,Pennsylvania
+Winter storm,Northeast,1148893,2003,1,10,19500000.0,New Jersey
+Winter storm,Northeast,1150414,2003,1,0,37150000.0,New York
+Winter storm,Northeast,1165748,2004,6,12,1500000.0,Pennsylvania
+Winter storm,Northeast,1167289,2004,1,0,20000.0,Vermont
+Winter storm,Northeast,1182552,2004,0,100,650000.0,Pennsylvania
+Winter storm,Northeast,1183865,2005,1,0,0.0,Pennsylvania
+Winter storm,Northeast,1184262,2005,1,0,0.0,Connecticut
+Winter storm,Northeast,1204449,2006,2,0,0.0,Pennsylvania
+Winter storm,Northeast,324,2006,1,0,155850000.0,New York
+Winter storm,Northeast,738,2006,2,0,85000.0,Vermont
+Winter storm,Northeast,11230,2007,1,6,0.0,Pennsylvania
+Winter storm,Northeast,11379,2007,1,1,0.0,Pennsylvania
+Winter storm,Northeast,11426,2007,1,3,0.0,Pennsylvania
+Winter storm,Northeast,12493,2007,1,3,30000.0,New Hampshire
+Winter storm,Northeast,12864,2007,1,0,0.0,New Hampshire
+Winter storm,Northeast,12955,2007,1,0,0.0,New York
+Winter storm,Northeast,1507,2007,2,0,0.0,Pennsylvania
+Winter storm,Northeast,1508,2007,2,0,0.0,New Jersey
+Winter storm,Northeast,1748,2007,1,0,0.0,Pennsylvania
+Winter storm,Northeast,1876,2007,3,0,0.0,New York
+Winter storm,Northeast,1943,2007,1,0,0.0,New York
+Winter storm,Northeast,2167,2007,2,1,0.0,New Jersey
+Winter storm,Northeast,2417,2007,1,11,0.0,Pennsylvania
+Winter storm,Northeast,2419,2007,6,66,0.0,New Jersey
+Winter storm,Northeast,2455,2007,1,0,0.0,New Jersey
+Winter storm,Northeast,2676,2007,1,0,0.0,Massachusetts
+Winter storm,Northeast,2751,2007,11,0,0.0,New York
+Winter storm,Northeast,3041,2007,2,0,0.0,New York
+Winter storm,Northeast,3487,2007,1,0,0.0,New York
+Winter storm,Northeast,5186,2007,2,6,145000.0,New York
+Winter storm,Northeast,12128,2008,1,1,0.0,New Jersey
+Winter storm,Northeast,12673,2008,4,10,200000.0,Pennsylvania
+Winter storm,Northeast,13484,2008,4,1,0.0,New York
+Winter storm,Northeast,13501,2008,2,0,0.0,New York
+Winter storm,Northeast,13547,2008,2,1,105000.0,Vermont
+Winter storm,Northeast,14183,2008,1,0,85000.0,Vermont
+Winter storm,Northeast,14220,2008,1,0,0.0,Rhode Island
+Winter storm,Northeast,14505,2008,3,0,90000.0,Vermont
+Winter storm,Northeast,14654,2008,1,22,500000.0,New York
+Winter storm,Northeast,14900,2008,1,35,100000.0,Pennsylvania
+Winter storm,Northeast,15277,2008,1,0,85000.0,Vermont
+Winter storm,Northeast,15597,2008,1,5,0.0,New York
+Winter storm,Northeast,23487,2008,1,0,0.0,Pennsylvania
+Winter storm,Northeast,23702,2008,1,5,0.0,Pennsylvania
+Winter storm,Northeast,23794,2008,2,10,0.0,Pennsylvania
+Winter storm,Northeast,24383,2008,2,0,0.0,New York
+Winter storm,Northeast,25170,2008,1,0,44000000.0,Massachusetts
+Winter storm,Northeast,24317,2009,1,8,0.0,New Jersey
+Winter storm,Northeast,25672,2009,2,4,0.0,Connecticut
+Winter storm,Northeast,25742,2009,1,12,0.0,Pennsylvania
+Winter storm,Northeast,27104,2009,1,4,0.0,New York
+Winter storm,Northeast,27666,2009,1,0,0.0,New York
+Winter storm,Northeast,34623,2009,2,0,0.0,Pennsylvania
+Winter storm,Northeast,34771,2009,2,6,0.0,New Jersey
+Winter storm,Northeast,35689,2009,2,0,0.0,Pennsylvania
+Winter storm,Northeast,35872,2009,1,0,7000.0,New York
+Winter storm,Northeast,35459,2010,0,2,100000000.0,New Jersey
+Winter storm,Northeast,35572,2010,2,1,5000000.0,New Jersey
+Winter storm,Northeast,35573,2010,2,0,20000000.0,Pennsylvania
+Winter storm,Northeast,35987,2010,2,0,0.0,Pennsylvania
+Winter storm,Northeast,37422,2010,1,0,0.0,New York
+Winter storm,Northeast,37752,2010,1,1,0.0,New York
+Winter storm,Northeast,47091,2010,1,1,0.0,New York
+Winter storm,Northeast,46098,2011,1,1,0.0,New Jersey
+Winter storm,Northeast,46351,2011,1,0,115000.0,Vermont
+Winter storm,Northeast,47539,2011,1,0,415000.0,Vermont
+Winter storm,Northeast,47892,2011,2,0,10000.0,Vermont
+Winter storm,Northeast,48153,2011,1,0,0.0,New York
+Winter storm,Northeast,49098,2011,1,0,0.0,Connecticut
+Winter storm,Northeast,57548,2011,8,2,0.0,Pennsylvania
+Winter storm,Northeast,57554,2011,1,0,0.0,Pennsylvania
+Winter storm,Northeast,57674,2011,1,0,11000000.0,Connecticut
+Winter storm,Northeast,59251,2012,2,2,0.0,Pennsylvania
+Winter storm,Northeast,60466,2012,3,26,0.0,Pennsylvania
+Winter storm,Northeast,68870,2012,1,0,0.0,Pennsylvania
+Winter storm,Northeast,70972,2012,1,1,0.0,New York
+Winter storm,Northeast,70194,2013,2,0,0.0,Pennsylvania
+Winter storm,Northeast,70463,2013,2,0,0.0,Pennsylvania
+Winter storm,Northeast,70481,2013,1,1,0.0,New Jersey
+Winter storm,Northeast,71941,2013,3,0,754000.0,Massachusetts
+Winter storm,Northeast,71942,2013,1,0,0.0,Rhode Island
+Winter storm,Northeast,72075,2013,1,1,0.0,Maine
+Winter storm,Northeast,72446,2013,7,0,32000000.0,New York
+Winter storm,Northeast,80041,2013,2,0,0.0,New Jersey
+Winter storm,Northeast,80042,2013,1,1,0.0,Pennsylvania
+Winter storm,Northeast,80198,2013,2,1,0.0,Pennsylvania
+Winter storm,Northeast,80376,2013,1,55,0.0,Pennsylvania
+Winter storm,Northeast,80480,2014,3,0,0.0,Pennsylvania
+Winter storm,Northeast,80592,2014,2,555,0.0,New Jersey
+Winter storm,Northeast,80884,2014,1,0,0.0,Pennsylvania
+Winter storm,Northeast,81189,2014,2,26,0.0,Pennsylvania
+Winter storm,Northeast,81285,2014,1,0,0.0,Pennsylvania
+Winter storm,Northeast,82574,2014,0,363,0.0,New York
+Winter storm,Northeast,82719,2014,1,2,0.0,Pennsylvania
+Winter storm,Northeast,90752,2014,2,0,0.0,Pennsylvania
+Winter storm,Northeast,90758,2014,1,0,0.0,New Jersey
+Winter storm,Northeast,91797,2014,9,9,5495000.0,New York
+Winter storm,Northeast,91799,2014,4,4,5890000.0,New York
+Winter storm,Northeast,101314,2015,3,0,185000.0,Vermont
+Winter storm,Northeast,91357,2015,1,5,0.0,New Jersey
+Winter storm,Northeast,91358,2015,1,0,0.0,Pennsylvania
+Winter storm,Northeast,91600,2015,3,100,0.0,Pennsylvania
+Winter storm,Northeast,91601,2015,2,32,0.0,New Jersey
+Winter storm,Northeast,91652,2015,2,0,215000.0,Vermont
+Winter storm,Northeast,92015,2015,1,61,0.0,New Jersey
+Winter storm,Northeast,92311,2015,1,2,0.0,New Jersey
+Winter storm,Northeast,92519,2015,1,1,0.0,Pennsylvania
+Winter storm,Northeast,92522,2015,1,2,0.0,New Jersey
+Winter storm,Northeast,92562,2015,1,0,0.0,Connecticut
+Winter storm,Northeast,92726,2015,2,2,0.0,New Jersey
+Winter storm,Northeast,92820,2015,2,10,0.0,Pennsylvania
+Winter storm,Northeast,92907,2015,2,0,0.0,Massachusetts
+Winter storm,Northeast,93325,2015,1,0,170000.0,New York
+Winter storm,Northeast,93347,2015,1,1,0.0,Massachusetts
+Winter storm,Northeast,101754,2016,8,0,0.0,Pennsylvania
+Winter storm,Northeast,101759,2016,4,0,0.0,Pennsylvania
+Winter storm,Northeast,102347,2016,3,70,0.0,Pennsylvania
+Winter storm,Northeast,103295,2016,5,0,0.0,Pennsylvania
+Winter storm,Northeast,103672,2016,2,0,540000.0,Massachusetts
+Winter storm,Northeast,103820,2016,6,2,0.0,New York
+Winter storm,Northeast,103861,2016,11,0,0.0,New Jersey
+Winter storm,Northeast,103862,2016,1,0,0.0,New York
+Winter storm,Northeast,111002,2016,1,8,0.0,Pennsylvania
+Winter storm,Northeast,111255,2016,1,0,130000.0,Vermont
+Winter storm,Northeast,112918,2017,3,0,0.0,Pennsylvania
+Winter storm,Northeast,113462,2017,1,8,750000.0,Massachusetts
+Winter storm,Northeast,122544,2018,1,0,0.0,New York
+Winter storm,Northeast,123009,2018,1,7,210000.0,New York
+Winter storm,Northeast,124006,2018,1,0,0.0,New York
+Winter storm,Northeast,124011,2018,1,0,0.0,New York
+Winter storm,Northeast,132942,2019,1,1,0.0,Connecticut
+Winter storm,Northeast,134309,2019,1,0,0.0,New York
+Winter storm,Northeast,135276,2019,1,0,0.0,New York
+Winter storm,Northeast,146077,2020,1,1,0.0,New York
+Winter storm,Northeast,154083,2020,1,1,250000.0,Pennsylvania
+Winter storm,Northeast,154712,2020,1,0,0.0,New York
+Winter storm,Northeast,154647,2021,1,0,0.0,Pennsylvania
+Winter storm,Northeast,164017,2021,1,0,0.0,Vermont
+Winter storm,Northeast,164278,2022,1,8,0.0,New Jersey
+Winter storm,Northeast,165058,2022,4,1,0.0,New York
+Winter storm,Northeast,165542,2022,1,0,0.0,Vermont
+Winter storm,Northeast,166116,2022,6,24,0.0,Pennsylvania
+Winter storm,Northeast,171372,2022,1,0,0.0,New Hampshire
+Winter storm,Northeast,174304,2022,2,4,20000.0,Pennsylvania
+Winter storm,Northeast,174653,2022,1,0,0.0,New Hampshire
+Winter storm,Northeast,175668,2022,3,0,30500000.0,New York
+Winter storm,Northeast,176371,2022,44,0,15000000.0,New York
+Winter storm,Northeast,186879,2024,1,0,0.0,New Hampshire
+Winter storm,Northeast,186959,2024,1,0,40000.0,Pennsylvania
+Winter storm,Northeast,197054,2024,1,0,0.0,New York
+Winter storm,South,1090451,2000,4,0,0.0,Texas
+Winter storm,South,1090516,2000,1,0,0.0,Virginia
+Winter storm,South,1090525,2000,1,0,0.0,Maryland
+Winter storm,South,1090584,2000,1,0,0.0,Oklahoma
+Winter storm,South,1090819,2000,1,0,20000.0,Virginia
+Winter storm,South,1090942,2000,1,0,0.0,Arkansas
+Winter storm,South,1092153,2000,1,0,0.0,Oklahoma
+Winter storm,South,1104970,2000,1,0,0.0,Alabama
+Winter storm,South,1105267,2000,1,0,0.0,Tennessee
+Winter storm,South,1105433,2000,1,1,0.0,Louisiana
+Winter storm,South,1105434,2000,0,0,360000000.0,Arkansas
+Winter storm,South,1105435,2000,0,0,165000000.0,Arkansas
+Winter storm,South,1105438,2000,1,1,27000000.0,Louisiana
+Winter storm,South,1105439,2000,0,0,123000000.0,Texas
+Winter storm,South,1105441,2000,0,0,106000000.0,Louisiana
+Winter storm,South,1105490,2000,2,0,40000.0,Texas
+Winter storm,South,1105808,2000,1,0,0.0,Mississippi
+Winter storm,South,1124976,2001,1,0,0.0,Florida
+Winter storm,South,1130175,2002,0,0,300000000.0,Oklahoma
+Winter storm,South,1130299,2002,1,0,0.0,South Carolina
+Winter storm,South,1130854,2002,1,0,0.0,North Carolina
+Winter storm,South,1132355,2002,2,0,0.0,Texas
+Winter storm,South,1145739,2002,1,0,10045000.0,Arkansas
+Winter storm,South,1146002,2002,0,0,100000000.0,North Carolina
+Winter storm,South,1146004,2002,0,0,100000000.0,South Carolina
+Winter storm,South,1145632,2003,1,0,0.0,Florida
+Winter storm,South,1146557,2003,1,0,0.0,Alabama
+Winter storm,South,1147372,2003,1,2,30000.0,South Carolina
+Winter storm,South,1147425,2003,1,0,26300000.0,Kentucky
+Winter storm,South,1147457,2003,1,0,8865000.0,Virginia
+Winter storm,South,1147463,2003,1,10,5243000.0,Maryland
+Winter storm,South,1164987,2003,1,0,0.0,Virginia
+Winter storm,South,1164989,2003,1,0,0.0,Maryland
+Winter storm,South,1164990,2003,1,0,0.0,Maryland
+Winter storm,South,1164991,2003,1,0,0.0,Maryland
+Winter storm,South,1165376,2004,1,0,0.0,Virginia
+Winter storm,South,1165378,2004,2,0,0.0,Virginia
+Winter storm,South,1165386,2004,1,0,0.0,Maryland
+Winter storm,South,1165389,2004,1,0,0.0,Maryland
+Winter storm,South,1166200,2004,2,1,0.0,Virginia
+Winter storm,South,1166534,2004,1,0,0.0,South Carolina
+Winter storm,South,1185787,2005,1,0,0.0,Texas
+Winter storm,South,1186339,2005,1,0,0.0,Tennessee
+Winter storm,South,1202682,2005,1,3,0.0,North Carolina
+Winter storm,South,1202792,2005,5,15,139000.0,Texas
+Winter storm,South,1202872,2005,1,0,300000.0,North Carolina
+Winter storm,South,125,2006,1,7,30000.0,Texas
+Winter storm,South,1278,2006,6,5,100000.0,Texas
+Winter storm,South,1950,2006,2,0,0.0,Texas
+Winter storm,South,608,2006,1,5,60000.0,West Virginia
+Winter storm,South,877,2006,0,109,40000.0,Texas
+Winter storm,South,11304,2007,2,0,415000.0,North Carolina
+Winter storm,South,11500,2007,3,0,676000000.0,Oklahoma
+Winter storm,South,11867,2007,1,0,0.0,Texas
+Winter storm,South,11868,2007,1,0,0.0,Texas
+Winter storm,South,12062,2007,11,13,150000000.0,Oklahoma
+Winter storm,South,12459,2007,2,150,1600000.0,Texas
+Winter storm,South,12478,2007,1,3,0.0,Texas
+Winter storm,South,13190,2007,2,2,10000.0,Oklahoma
+Winter storm,South,1509,2007,4,4,0.0,Delaware
+Winter storm,South,1745,2007,1,0,0.0,Delaware
+Winter storm,South,2023,2007,2,24,0.0,Delaware
+Winter storm,South,2326,2007,14,0,1932000.0,Oklahoma
+Winter storm,South,2349,2007,1,0,0.0,Oklahoma
+Winter storm,South,2427,2007,2,68,730000.0,Texas
+Winter storm,South,2435,2007,2,8,0.0,North Carolina
+Winter storm,South,2479,2007,1,1,0.0,Texas
+Winter storm,South,2833,2007,1,0,0.0,Maryland
+Winter storm,South,2997,2007,1,0,0.0,Arkansas
+Winter storm,South,12343,2008,1,1,86000.0,Oklahoma
+Winter storm,South,13003,2008,1,3,0.0,Delaware
+Winter storm,South,13083,2008,1,3,0.0,Mississippi
+Winter storm,South,13085,2008,2,5,0.0,Tennessee
+Winter storm,South,13347,2008,2,2,1550000.0,Texas
+Winter storm,South,13698,2008,1,2,2050000.0,Mississippi
+Winter storm,South,13946,2008,3,7,45000.0,Oklahoma
+Winter storm,South,14140,2008,2,5,15200.0,Texas
+Winter storm,South,14686,2008,1,0,0.0,Arkansas
+Winter storm,South,15027,2008,1,0,10000.0,Louisiana
+Winter storm,South,23859,2008,3,6,0.0,Oklahoma
+Winter storm,South,24093,2008,2,0,0.0,Kentucky
+Winter storm,South,24103,2008,1,7,1000000.0,Texas
+Winter storm,South,24203,2008,3,4,185000.0,Kentucky
+Winter storm,South,24210,2008,1,1,0.0,Arkansas
+Winter storm,South,24837,2008,1,0,0.0,Maryland
+Winter storm,South,24937,2008,1,0,0.0,Tennessee
+Winter storm,South,25084,2008,2,0,0.0,Arkansas
+Winter storm,South,25377,2008,2,19,0.0,Oklahoma
+Winter storm,South,24389,2009,2,0,0.0,North Carolina
+Winter storm,South,24572,2009,7,0,0.0,Kentucky
+Winter storm,South,24576,2009,0,0,675050000.0,Arkansas
+Winter storm,South,24577,2009,1,208,0.0,Oklahoma
+Winter storm,South,24578,2009,1,4,0.0,Texas
+Winter storm,South,24681,2009,2,0,0.0,Texas
+Winter storm,South,24917,2009,1,0,0.0,Florida
+Winter storm,South,25458,2009,2,139,1127000.0,Texas
+Winter storm,South,25481,2009,1,2,0.0,Maryland
+Winter storm,South,25492,2009,5,0,10060000.0,Arkansas
+Winter storm,South,25494,2009,2,3,0.0,Tennessee
+Winter storm,South,25500,2009,11,1,307100000.0,Kentucky
+Winter storm,South,25507,2009,1,1,0.0,Arkansas
+Winter storm,South,26080,2009,0,1,108425000.0,Arkansas
+Winter storm,South,26216,2009,1,0,0.0,Arkansas
+Winter storm,South,26999,2009,1,0,0.0,North Carolina
+Winter storm,South,27336,2009,2,5,1950000.0,Oklahoma
+Winter storm,South,34789,2009,3,0,2100000.0,Oklahoma
+Winter storm,South,34815,2009,6,0,2060000.0,Texas
+Winter storm,South,34889,2009,1,2,60000.0,Texas
+Winter storm,South,34981,2009,1,0,15000.0,Kentucky
+Winter storm,South,35560,2009,1,5,0.0,Texas
+Winter storm,South,35596,2009,1,0,0.0,Texas
+Winter storm,South,35757,2009,1,1,10000.0,Tennessee
+Winter storm,South,35833,2009,1,6,930000.0,Texas
+Winter storm,South,35893,2009,1,0,65000.0,Virginia
+Winter storm,South,35914,2009,1,0,0.0,Texas
+Winter storm,South,35982,2009,3,0,0.0,Oklahoma
+Winter storm,South,35570,2010,2,4,7800000.0,Delaware
+Winter storm,South,35667,2010,1,2,0.0,Alabama
+Winter storm,South,35739,2010,1,0,0.0,Kentucky
+Winter storm,South,36008,2010,1,1,3940000.0,Texas
+Winter storm,South,36161,2010,2,1,0.0,Alabama
+Winter storm,South,36187,2010,1,2,25000.0,Tennessee
+Winter storm,South,36487,2010,3,37,0.0,Georgia
+Winter storm,South,36514,2010,1,3,350000.0,Texas
+Winter storm,South,36534,2010,1,8,47987000.0,Texas
+Winter storm,South,36535,2010,1,0,680000.0,Texas
+Winter storm,South,36605,2010,1,1,0.0,North Carolina
+Winter storm,South,36648,2010,1,0,725000.0,Tennessee
+Winter storm,South,36703,2010,2,4,0.0,Alabama
+Winter storm,South,36710,2010,1,0,0.0,Tennessee
+Winter storm,South,36791,2010,2,1,0.0,Alabama
+Winter storm,South,36919,2010,1,0,0.0,Texas
+Winter storm,South,36983,2010,2,6,210000.0,Texas
+Winter storm,South,37142,2010,2,0,270000.0,Virginia
+Winter storm,South,37160,2010,2,0,754000.0,North Carolina
+Winter storm,South,37178,2010,1,6,0.0,Oklahoma
+Winter storm,South,37246,2010,1,6,0.0,Georgia
+Winter storm,South,45784,2010,1,0,0.0,Maryland
+Winter storm,South,45873,2010,1,0,0.0,North Carolina
+Winter storm,South,45876,2010,1,0,0.0,North Carolina
+Winter storm,South,46798,2010,2,0,100000.0,North Carolina
+Winter storm,South,46803,2010,6,12,0.0,North Carolina
+Winter storm,South,46820,2010,3,3,0.0,North Carolina
+Winter storm,South,46859,2010,1,4,0.0,Tennessee
+Winter storm,South,46860,2010,1,15,0.0,Tennessee
+Winter storm,South,47019,2010,3,18,0.0,Mississippi
+Winter storm,South,47148,2010,3,4,0.0,Alabama
+Winter storm,South,47189,2010,1,0,0.0,Tennessee
+Winter storm,South,46063,2011,2,2,0.0,Louisiana
+Winter storm,South,46064,2011,1,1,0.0,South Carolina
+Winter storm,South,46093,2011,1,0,0.0,Maryland
+Winter storm,South,46253,2011,1,0,0.0,North Carolina
+Winter storm,South,46500,2011,1,5,0.0,Delaware
+Winter storm,South,46505,2011,3,0,0.0,Oklahoma
+Winter storm,South,46655,2011,1,1,0.0,Kentucky
+Winter storm,South,46731,2011,1,1,10000.0,Kentucky
+Winter storm,South,46768,2011,2,3,0.0,Texas
+Winter storm,South,46789,2011,1,1,0.0,Kentucky
+Winter storm,South,46976,2011,1,0,970000.0,Texas
+Winter storm,South,47003,2011,1,0,0.0,Louisiana
+Winter storm,South,47436,2011,1,1,0.0,Arkansas
+Winter storm,South,47463,2011,2,6,1450000.0,Texas
+Winter storm,South,47573,2011,1,0,0.0,Oklahoma
+Winter storm,South,47828,2011,1,0,0.0,Tennessee
+Winter storm,South,47837,2011,2,37,4335000.0,Texas
+Winter storm,South,47849,2011,1,0,0.0,North Carolina
+Winter storm,South,47870,2011,1,0,0.0,Mississippi
+Winter storm,South,47982,2011,1,6,55000.0,Georgia
+Winter storm,South,48042,2011,1,2,0.0,North Carolina
+Winter storm,South,48131,2011,2,9,0.0,Alabama
+Winter storm,South,48165,2011,1,0,0.0,Tennessee
+Winter storm,South,48765,2011,1,0,31000.0,Texas
+Winter storm,South,48793,2011,2,0,0.0,Texas
+Winter storm,South,48987,2011,3,5,30200000.0,Oklahoma
+Winter storm,South,48991,2011,1,0,0.0,Oklahoma
+Winter storm,South,48992,2011,2,0,0.0,Arkansas
+Winter storm,South,49018,2011,1,1,0.0,Tennessee
+Winter storm,South,49296,2011,1,2,1065000.0,Texas
+Winter storm,South,49410,2011,4,9,15400000.0,Mississippi
+Winter storm,South,58483,2011,1,0,505000.0,Texas
+Winter storm,South,59695,2011,2,0,55000.0,Texas
+Winter storm,South,59248,2012,1,11,0.0,Delaware
+Winter storm,South,68681,2012,2,0,30000000.0,West Virginia
+Winter storm,South,69281,2012,1,0,0.0,West Virginia
+Winter storm,South,69305,2012,1,0,0.0,Oklahoma
+Winter storm,South,69312,2012,1,1,0.0,Texas
+Winter storm,South,69852,2012,1,0,115800000.0,Arkansas
+Winter storm,South,70785,2012,1,0,0.0,Tennessee
+Winter storm,South,70945,2012,1,1,0.0,Virginia
+Winter storm,South,70953,2013,1,0,220000.0,Oklahoma
+Winter storm,South,74137,2013,3,3,70000.0,Texas
+Winter storm,South,79855,2013,1,1,0.0,Arkansas
+Winter storm,South,80011,2013,1,2,0.0,Texas
+Winter storm,South,80170,2013,1,1,25850000.0,Arkansas
+Winter storm,South,80276,2013,1,4,0.0,Kentucky
+Winter storm,South,80313,2013,1,0,55000.0,Texas
+Winter storm,South,80829,2013,3,0,330000.0,Texas
+Winter storm,South,80851,2013,8,376,49660000.0,Texas
+Winter storm,South,80854,2013,2,3,0.0,Texas
+Winter storm,South,80905,2013,2,0,0.0,Texas
+Winter storm,South,81448,2013,1,5,50000.0,Texas
+Winter storm,South,81515,2013,1,0,30000.0,Texas
+Winter storm,South,81751,2013,1,0,145000.0,Tennessee
+Winter storm,South,80518,2014,1,0,0.0,Kentucky
+Winter storm,South,80627,2014,3,6,0.0,Arkansas
+Winter storm,South,80631,2014,1,0,18000.0,Virginia
+Winter storm,South,81115,2014,2,0,0.0,Louisiana
+Winter storm,South,81144,2014,1,0,0.0,Kentucky
+Winter storm,South,81184,2014,1,4,0.0,Texas
+Winter storm,South,81220,2014,1,0,0.0,Arkansas
+Winter storm,South,81236,2014,2,1,8300000.0,Arkansas
+Winter storm,South,81241,2014,1,0,0.0,Arkansas
+Winter storm,South,81457,2014,2,0,0.0,Louisiana
+Winter storm,South,81695,2014,2,19,0.0,Kentucky
+Winter storm,South,81762,2014,9,5,0.0,Alabama
+Winter storm,South,81986,2014,1,2,3400000.0,Arkansas
+Winter storm,South,82026,2014,1,0,0.0,Kentucky
+Winter storm,South,82038,2014,4,0,0.0,Georgia
+Winter storm,South,82039,2014,1,0,0.0,Georgia
+Winter storm,South,82669,2014,1,0,0.0,Virginia
+Winter storm,South,82676,2014,2,5,0.0,North Carolina
+Winter storm,South,83108,2014,1,1,1377500.0,Virginia
+Winter storm,South,83218,2014,1,6,0.0,North Carolina
+Winter storm,South,83219,2014,2,0,0.0,South Carolina
+Winter storm,South,83262,2014,2,3,0.0,South Carolina
+Winter storm,South,83272,2014,3,1,330000.0,Texas
+Winter storm,South,83275,2014,1,7,100000.0,Texas
+Winter storm,South,83488,2014,3,1,0.0,Texas
+Winter storm,South,84034,2014,1,4,0.0,Arkansas
+Winter storm,South,90398,2014,1,0,0.0,Arkansas
+Winter storm,South,90500,2014,3,0,0.0,Texas
+Winter storm,South,91119,2014,1,0,0.0,West Virginia
+Winter storm,South,91504,2014,1,0,0.0,Kentucky
+Winter storm,South,91788,2014,1,2,0.0,Tennessee
+Winter storm,South,91789,2014,2,1,0.0,Mississippi
+Winter storm,South,101343,2015,2,0,32645000.0,Texas
+Winter storm,South,101488,2015,4,0,38429000.0,Oklahoma
+Winter storm,South,101765,2015,3,0,0.0,Texas
+Winter storm,South,92091,2015,1,8,0.0,Kentucky
+Winter storm,South,92221,2015,2,0,450000.0,West Virginia
+Winter storm,South,92257,2015,1,0,0.0,Tennessee
+Winter storm,South,92351,2015,1,6,500000.0,Texas
+Winter storm,South,92401,2015,1,0,0.0,North Carolina
+Winter storm,South,92420,2015,2,0,0.0,Kentucky
+Winter storm,South,92488,2015,2,0,0.0,Kentucky
+Winter storm,South,92514,2015,1,0,0.0,Tennessee
+Winter storm,South,92572,2015,1,0,0.0,Kentucky
+Winter storm,South,92589,2015,1,0,0.0,Kentucky
+Winter storm,South,92805,2015,1,0,70000.0,North Carolina
+Winter storm,South,92810,2015,3,1,0.0,Texas
+Winter storm,South,92822,2015,4,2,0.0,Texas
+Winter storm,South,92824,2015,2,0,0.0,Texas
+Winter storm,South,92934,2015,2,0,40000.0,Texas
+Winter storm,South,92942,2015,3,0,39000.0,Mississippi
+Winter storm,South,93164,2015,1,2,270000.0,Texas
+Winter storm,South,93167,2015,1,3,8000.0,Kentucky
+Winter storm,South,93329,2015,2,11,0.0,Kentucky
+Winter storm,South,93673,2015,1,0,0.0,Texas
+Winter storm,South,93706,2015,2,0,0.0,Kentucky
+Winter storm,South,93745,2015,1,0,0.0,Virginia
+Winter storm,South,93749,2015,2,2,0.0,Tennessee
+Winter storm,South,93750,2015,2,1,0.0,Mississippi
+Winter storm,South,93878,2015,2,1,15000.0,Texas
+Winter storm,South,94026,2015,1,0,0.0,Georgia
+Winter storm,South,99713,2015,2,9,0.0,Maryland
+Winter storm,South,101655,2016,1,1,0.0,Delaware
+Winter storm,South,101784,2016,1,0,425000.0,West Virginia
+Winter storm,South,102853,2016,1,1,0.0,North Carolina
+Winter storm,South,102966,2016,2,1,30000.0,North Carolina
+Winter storm,South,102967,2016,1,0,0.0,Virginia
+Winter storm,South,103107,2016,2,3,0.0,Virginia
+Winter storm,South,103158,2016,1,0,0.0,North Carolina
+Winter storm,South,112180,2016,1,4,0.0,Virginia
+Winter storm,South,112182,2016,2,12,0.0,Maryland
+Winter storm,South,112383,2016,1,5,20000.0,Virginia
+Winter storm,South,111441,2017,1,0,15000.0,Kentucky
+Winter storm,South,111599,2017,1,0,0.0,Kentucky
+Winter storm,South,112106,2017,1,8,8190000.0,Oklahoma
+Winter storm,South,112112,2017,1,0,0.0,Texas
+Winter storm,South,112699,2017,1,1,40000000.0,Oklahoma
+Winter storm,South,113059,2017,1,0,0.0,North Carolina
+Winter storm,South,121341,2017,1,0,0.0,Arkansas
+Winter storm,South,121858,2017,1,1,820000.0,Mississippi
+Winter storm,South,122167,2017,3,0,37000.0,Texas
+Winter storm,South,121314,2018,2,0,0.0,North Carolina
+Winter storm,South,121557,2018,2,0,80000.0,Texas
+Winter storm,South,121562,2018,1,0,0.0,North Carolina
+Winter storm,South,121713,2018,1,4,6000.0,Kentucky
+Winter storm,South,122230,2018,4,2,0.0,Louisiana
+Winter storm,South,122431,2018,1,0,0.0,Tennessee
+Winter storm,South,122476,2018,2,3,0.0,Georgia
+Winter storm,South,122604,2018,3,0,0.0,South Carolina
+Winter storm,South,122814,2018,1,0,0.0,Virginia
+Winter storm,South,122883,2018,3,0,10000.0,North Carolina
+Winter storm,South,122933,2018,3,0,0.0,Texas
+Winter storm,South,122970,2018,1,0,0.0,Mississippi
+Winter storm,South,123036,2018,2,0,0.0,Texas
+Winter storm,South,131868,2018,1,0,175000.0,North Carolina
+Winter storm,South,132366,2018,4,2,0.0,Arkansas
+Winter storm,South,132618,2018,2,44,0.0,Mississippi
+Winter storm,South,132555,2019,1,2,75000.0,Virginia
+Winter storm,South,133947,2019,1,0,0.0,Virginia
+Winter storm,South,134147,2019,1,0,0.0,Virginia
+Winter storm,South,134271,2019,3,0,0.0,Texas
+Winter storm,South,134286,2019,3,0,0.0,Texas
+Winter storm,South,134342,2019,2,0,0.0,Kentucky
+Winter storm,South,143913,2020,1,0,25000.0,Kentucky
+Winter storm,South,144013,2020,2,1,0.0,Texas
+Winter storm,South,144559,2020,2,0,0.0,Kentucky
+Winter storm,South,145027,2020,1,1,0.0,Texas
+Winter storm,South,145855,2020,1,0,0.0,Texas
+Winter storm,South,145935,2020,1,2,0.0,Texas
+Winter storm,South,152610,2020,2,0,0.0,Texas
+Winter storm,South,153454,2020,1,0,3500.0,Oklahoma
+Winter storm,South,153567,2020,1,0,0.0,Texas
+Winter storm,South,155246,2021,1,0,225000.0,Kentucky
+Winter storm,South,155266,2021,1,1,0.0,Kentucky
+Winter storm,South,155464,2021,13,103,2910000.0,Texas
+Winter storm,South,155465,2021,30,0,137867000.0,Texas
+Winter storm,South,155751,2021,1,0,17251000.0,Texas
+Winter storm,South,155912,2021,1,0,60000.0,Texas
+Winter storm,South,156018,2021,2,0,50000.0,Oklahoma
+Winter storm,South,156075,2021,1,0,1000000.0,Texas
+Winter storm,South,156169,2021,3,0,59500.0,Texas
+Winter storm,South,156216,2021,1,1,0.0,Kentucky
+Winter storm,South,156251,2021,4,0,12172000.0,Texas
+Winter storm,South,156286,2021,5,0,0.0,Louisiana
+Winter storm,South,156289,2021,1,0,0.0,Texas
+Winter storm,South,156310,2021,2,2,35000.0,Kentucky
+Winter storm,South,156321,2021,20,0,0.0,Texas
+Winter storm,South,156357,2021,1,2,0.0,Kentucky
+Winter storm,South,156652,2021,1,0,0.0,Texas
+Winter storm,South,164650,2022,1,3,0.0,Texas
+Winter storm,South,165770,2022,1,5,0.0,Kentucky
+Winter storm,South,166492,2022,3,0,70000.0,Texas
+Winter storm,South,166615,2022,1,0,0.0,Texas
+Winter storm,South,166753,2022,1,0,180000.0,Tennessee
+Winter storm,South,166756,2022,1,0,0.0,Tennessee
+Winter storm,South,166868,2022,1,0,0.0,Virginia
+Winter storm,South,175504,2022,1,24,0.0,Kentucky
+Winter storm,South,176075,2022,1,0,0.0,Kentucky
+Winter storm,South,175941,2023,4,0,0.0,Texas
+Winter storm,South,176983,2023,2,1,0.0,Oklahoma
+Winter storm,South,177013,2023,1,37,0.0,Texas
+Winter storm,South,177173,2023,1,0,0.0,Texas
+Winter storm,South,177188,2023,1,0,0.0,Oklahoma
+Winter storm,South,177366,2023,1,0,0.0,Texas
+Winter storm,South,186916,2023,1,0,1500000.0,Oklahoma
+Winter storm,South,187066,2024,3,0,0.0,Tennessee
+Winter storm,South,187125,2024,1,0,0.0,Tennessee
+Winter storm,South,187901,2024,6,22,540000.0,Mississippi
+Winter storm,South,188192,2024,2,0,0.0,Tennessee
+Winter storm,South,188289,2024,3,0,0.0,Kentucky
+Winter storm,South,188367,2024,1,1,0.0,Kentucky
+Winter storm,South,188375,2024,1,0,0.0,Tennessee
+Winter storm,South,188382,2024,4,0,0.0,Tennessee
+Winter storm,South,188476,2024,12,0,0.0,Tennessee
+Winter storm,South,188597,2024,1,1,0.0,Texas
+Winter storm,South,197853,2024,2,0,50000.0,Kentucky
+Winter storm,West,1090318,2000,3,0,12000.0,Alaska
+Winter storm,West,1090319,2000,1,0,0.0,Alaska
+Winter storm,West,1090798,2000,1,0,0.0,Oregon
+Winter storm,West,1091145,2000,1,0,0.0,Alaska
+Winter storm,West,1091429,2000,1,4,20000.0,Oregon
+Winter storm,West,1091525,2000,2,10,0.0,Arizona
+Winter storm,West,1091559,2000,1,0,0.0,Arizona
+Winter storm,West,1092629,2000,3,13,50000.0,California
+Winter storm,West,1092688,2000,5,0,0.0,Arizona
+Winter storm,West,1104414,2000,2,0,50000.0,Alaska
+Winter storm,West,1104605,2000,1,3,15000.0,Oregon
+Winter storm,West,1104906,2000,1,0,0.0,Idaho
+Winter storm,West,1105902,2000,1,1,20000.0,Utah
+Winter storm,West,1110618,2001,2,0,0.0,New Mexico
+Winter storm,West,1110634,2001,1,0,0.0,California
+Winter storm,West,1110755,2001,1,2,0.0,Montana
+Winter storm,West,1111518,2001,1,1,0.0,Alaska
+Winter storm,West,1124563,2001,1,5,0.0,Arizona
+Winter storm,West,1124644,2001,1,1,0.0,Alaska
+Winter storm,West,1125344,2001,1,0,0.0,Idaho
+Winter storm,West,1125858,2001,1,10,100000.0,Utah
+Winter storm,West,1125882,2001,3,13,170000.0,Utah
+Winter storm,West,1130066,2002,1,0,1980000.0,California
+Winter storm,West,1130337,2002,1,0,0.0,Idaho
+Winter storm,West,1130744,2002,1,0,0.0,Nevada
+Winter storm,West,1130903,2002,2,0,0.0,Idaho
+Winter storm,West,1131962,2002,2,0,150000.0,Nevada
+Winter storm,West,1132644,2002,2,0,10000.0,Idaho
+Winter storm,West,1134451,2002,3,1,0.0,Washington
+Winter storm,West,1145562,2002,1,5,0.0,Arizona
+Winter storm,West,2151813,2002,2,50,200000.0,Utah
+Winter storm,West,1162379,2003,2,0,0.0,Wyoming
+Winter storm,West,2152054,2003,1,0,180000.0,Utah
+Winter storm,West,2152057,2003,2,0,320000.0,Utah
+Winter storm,West,1165421,2004,1,6,0.0,Montana
+Winter storm,West,1176968,2004,1,0,0.0,Colorado
+Winter storm,West,1181621,2004,2,0,0.0,California
+Winter storm,West,1181914,2004,2,0,0.0,Idaho
+Winter storm,West,1183027,2004,1,0,0.0,Alaska
+Winter storm,West,1183737,2005,2,0,0.0,Idaho
+Winter storm,West,1184456,2005,2,0,0.0,Arizona
+Winter storm,West,1184566,2005,1,0,0.0,California
+Winter storm,West,1185406,2005,1,0,0.0,Utah
+Winter storm,West,1187223,2005,2,8,0.0,Utah
+Winter storm,West,1188867,2005,2,0,0.0,Washington
+Winter storm,West,1196480,2005,1,0,0.0,Nevada
+Winter storm,West,1199496,2005,1,0,0.0,Colorado
+Winter storm,West,1203295,2006,1,0,0.0,California
+Winter storm,West,1203296,2006,1,6,0.0,Nevada
+Winter storm,West,1203580,2006,1,0,0.0,Utah
+Winter storm,West,1203612,2006,5,0,0.0,Arizona
+Winter storm,West,1204062,2006,1,0,0.0,Alaska
+Winter storm,West,1206154,2006,1,7,160000.0,California
+Winter storm,West,1206446,2006,3,0,0.0,Arizona
+Winter storm,West,1206675,2006,2,15,0.0,California
+Winter storm,West,1262,2006,1,0,30000.0,Nevada
+Winter storm,West,1379,2006,1,0,0.0,Wyoming
+Winter storm,West,183,2006,1,0,7000.0,Colorado
+Winter storm,West,556,2006,2,0,0.0,Colorado
+Winter storm,West,11065,2007,1,0,0.0,New Mexico
+Winter storm,West,12333,2007,1,0,0.0,California
+Winter storm,West,12803,2007,4,0,0.0,Oregon
+Winter storm,West,13015,2007,3,0,0.0,Oregon
+Winter storm,West,13131,2007,1,0,0.0,Arizona
+Winter storm,West,1387,2007,2,0,0.0,Oregon
+Winter storm,West,1742,2007,1,6,0.0,Washington
+Winter storm,West,2105,2007,1,2,0.0,Nevada
+Winter storm,West,12802,2008,1,0,0.0,Montana
+Winter storm,West,13718,2008,1,27,0.0,Utah
+Winter storm,West,13726,2008,1,0,0.0,Oregon
+Winter storm,West,14877,2008,1,0,50000.0,Alaska
+Winter storm,West,15777,2008,2,53,0.0,Arizona
+Winter storm,West,16484,2008,1,22,0.0,Colorado
+Winter storm,West,19070,2008,1,2,0.0,Washington
+Winter storm,West,22278,2008,1,0,7000.0,Montana
+Winter storm,West,22535,2008,4,4,0.0,Wyoming
+Winter storm,West,23040,2008,1,0,0.0,California
+Winter storm,West,23041,2008,2,0,10000.0,California
+Winter storm,West,23629,2008,1,2,0.0,Idaho
+Winter storm,West,23681,2008,2,0,0.0,New Mexico
+Winter storm,West,23812,2008,2,0,0.0,New Mexico
+Winter storm,West,24194,2008,1,0,0.0,Washington
+Winter storm,West,24297,2008,1,1,0.0,California
+Winter storm,West,24518,2008,1,0,200000.0,Montana
+Winter storm,West,24664,2008,1,0,0.0,Oregon
+Winter storm,West,24703,2008,1,0,30900000.0,Oregon
+Winter storm,West,25141,2008,1,0,0.0,Idaho
+Winter storm,West,23955,2009,1,0,0.0,New Mexico
+Winter storm,West,24504,2009,1,0,0.0,New Mexico
+Winter storm,West,24524,2009,2,0,0.0,Nevada
+Winter storm,West,24954,2009,1,0,0.0,New Mexico
+Winter storm,West,25410,2009,2,0,0.0,Alaska
+Winter storm,West,25873,2009,3,1,0.0,Montana
+Winter storm,West,26035,2009,1,0,0.0,New Mexico
+Winter storm,West,26175,2009,1,2,0.0,New Mexico
+Winter storm,West,27238,2009,5,5,0.0,Colorado
+Winter storm,West,34305,2009,1,0,0.0,New Mexico
+Winter storm,West,34412,2009,1,0,0.0,Oregon
+Winter storm,West,34449,2009,2,0,20000.0,New Mexico
+Winter storm,West,34476,2009,1,10,0.0,Arizona
+Winter storm,West,34594,2009,1,1,0.0,Idaho
+Winter storm,West,34705,2009,1,3,0.0,New Mexico
+Winter storm,West,34775,2009,2,3,0.0,New Mexico
+Winter storm,West,34910,2009,1,6,0.0,Idaho
+Winter storm,West,34936,2009,1,0,0.0,Montana
+Winter storm,West,35193,2009,2,0,0.0,Wyoming
+Winter storm,West,35585,2009,1,1,0.0,California
+Winter storm,West,35191,2010,1,11,2000000.0,California
+Winter storm,West,35303,2010,1,0,0.0,New Mexico
+Winter storm,West,35581,2010,2,3,0.0,New Mexico
+Winter storm,West,35586,2010,1,0,0.0,New Mexico
+Winter storm,West,35615,2010,1,0,0.0,New Mexico
+Winter storm,West,36437,2010,1,0,0.0,New Mexico
+Winter storm,West,36465,2010,1,0,0.0,New Mexico
+Winter storm,West,36761,2010,2,6,0.0,Arizona
+Winter storm,West,36896,2010,1,0,0.0,Nevada
+Winter storm,West,45401,2010,2,0,0.0,Washington
+Winter storm,West,45515,2010,1,0,0.0,Montana
+Winter storm,West,45683,2010,1,2,0.0,Washington
+Winter storm,West,45750,2010,1,20,0.0,New Mexico
+Winter storm,West,45970,2010,1,0,0.0,New Mexico
+Winter storm,West,46269,2010,1,0,0.0,New Mexico
+Winter storm,West,46382,2010,2,12,0.0,Washington
+Winter storm,West,46403,2010,1,0,0.0,California
+Winter storm,West,47084,2010,1,11,0.0,Oregon
+Winter storm,West,45966,2011,1,2,50000.0,Oregon
+Winter storm,West,46427,2011,1,0,0.0,Alaska
+Winter storm,West,47532,2011,1,1,0.0,Arizona
+Winter storm,West,47988,2011,1,0,0.0,Idaho
+Winter storm,West,48918,2011,1,1,0.0,Washington
+Winter storm,West,49116,2011,1,0,5000.0,Washington
+Winter storm,West,49556,2011,1,10,0.0,Arizona
+Winter storm,West,52079,2011,2,0,0.0,Arizona
+Winter storm,West,57762,2011,2,0,0.0,Oregon
+Winter storm,West,58792,2011,5,7,53000.0,New Mexico
+Winter storm,West,58793,2011,1,2,0.0,New Mexico
+Winter storm,West,59094,2011,1,0,0.0,Arizona
+Winter storm,West,59305,2011,1,0,0.0,Wyoming
+Winter storm,West,59846,2011,3,8,0.0,Colorado
+Winter storm,West,59848,2011,1,3,25000.0,Wyoming
+Winter storm,West,59511,2012,1,0,100000.0,Alaska
+Winter storm,West,59955,2012,1,1,20000.0,Idaho
+Winter storm,West,60620,2012,1,2,6950000.0,Washington
+Winter storm,West,68601,2012,1,0,0.0,California
+Winter storm,West,69377,2012,1,0,0.0,Idaho
+Winter storm,West,69487,2012,1,2,0.0,Idaho
+Winter storm,West,70088,2012,2,1,25000.0,Montana
+Winter storm,West,70329,2012,1,0,0.0,Montana
+Winter storm,West,70486,2012,2,10,5600000.0,Washington
+Winter storm,West,70630,2012,1,0,0.0,California
+Winter storm,West,70744,2012,1,0,0.0,Montana
+Winter storm,West,70761,2012,1,0,0.0,Washington
+Winter storm,West,70912,2013,1,0,0.0,Montana
+Winter storm,West,70969,2013,1,0,0.0,Montana
+Winter storm,West,71063,2013,1,0,0.0,New Mexico
+Winter storm,West,71079,2013,1,473,0.0,Utah
+Winter storm,West,71081,2013,1,1,0.0,Utah
+Winter storm,West,71729,2013,2,1,0.0,California
+Winter storm,West,71750,2013,1,0,25000.0,Washington
+Winter storm,West,72985,2013,1,0,0.0,Idaho
+Winter storm,West,72987,2013,1,0,0.0,Idaho
+Winter storm,West,79819,2013,2,0,0.0,Montana
+Winter storm,West,79870,2013,1,2,25000.0,New Mexico
+Winter storm,West,80030,2013,1,1,0.0,New Mexico
+Winter storm,West,80474,2013,1,4,205000.0,Washington
+Winter storm,West,80490,2013,1,1,40000.0,Washington
+Winter storm,West,80554,2013,1,0,0.0,Washington
+Winter storm,West,80753,2013,1,0,0.0,Idaho
+Winter storm,West,81237,2013,1,1,0.0,Montana
+Winter storm,West,82362,2013,1,7,0.0,Montana
+Winter storm,West,81229,2014,1,5,0.0,Arizona
+Winter storm,West,82157,2014,2,0,0.0,Idaho
+Winter storm,West,82233,2014,2,0,0.0,Washington
+Winter storm,West,82811,2014,2,2,20000.0,Washington
+Winter storm,West,82879,2014,1,1,0.0,Montana
+Winter storm,West,82884,2014,1,0,0.0,California
+Winter storm,West,83187,2014,1,0,0.0,Montana
+Winter storm,West,83341,2014,1,0,0.0,Idaho
+Winter storm,West,83614,2014,3,3,0.0,Montana
+Winter storm,West,84260,2014,1,30,0.0,Colorado
+Winter storm,West,87957,2014,1,0,0.0,Utah
+Winter storm,West,90842,2014,1,5,0.0,Montana
+Winter storm,West,91654,2014,1,1,0.0,Alaska
+Winter storm,West,92166,2014,2,0,0.0,Idaho
+Winter storm,West,92189,2014,2,8,23000.0,Idaho
+Winter storm,West,100995,2015,1,0,25000.0,California
+Winter storm,West,101245,2015,1,1,401005000.0,New Mexico
+Winter storm,West,101525,2015,1,0,233000.0,Montana
+Winter storm,West,101563,2015,1,0,0.0,Alaska
+Winter storm,West,101617,2015,1,0,0.0,Idaho
+Winter storm,West,101880,2015,1,0,0.0,Nevada
+Winter storm,West,102315,2015,1,0,15000.0,Idaho
+Winter storm,West,102321,2015,1,0,0.0,Idaho
+Winter storm,West,91816,2015,1,0,3000.0,Montana
+Winter storm,West,95150,2015,1,18,0.0,Utah
+Winter storm,West,102768,2016,2,0,0.0,Montana
+Winter storm,West,103960,2016,2,0,0.0,Arizona
+Winter storm,West,104547,2016,1,2,0.0,Utah
+Winter storm,West,104663,2016,1,0,0.0,California
+Winter storm,West,110353,2016,1,0,0.0,Montana
+Winter storm,West,111128,2016,2,12,400000.0,New Mexico
+Winter storm,West,111135,2016,1,3,0.0,Alaska
+Winter storm,West,111627,2016,1,0,0.0,Wyoming
+Winter storm,West,111923,2016,1,7,45000.0,Idaho
+Winter storm,West,111695,2017,1,0,0.0,Oregon
+Winter storm,West,113125,2017,0,500,2000.0,Colorado
+Winter storm,West,113158,2017,1,0,20000.0,Idaho
+Winter storm,West,113366,2017,1,1,0.0,Montana
+Winter storm,West,113425,2017,0,0,100000000.0,Idaho
+Winter storm,West,113426,2017,0,0,100000000.0,Oregon
+Winter storm,West,114888,2017,1,0,0.0,Oregon
+Winter storm,West,115814,2017,1,0,0.0,California
+Winter storm,West,119095,2017,1,0,0.0,California
+Winter storm,West,119814,2017,1,2,1000.0,Montana
+Winter storm,West,120485,2017,1,0,0.0,Wyoming
+Winter storm,West,121533,2017,1,0,0.0,Montana
+Winter storm,West,121558,2018,2,20,1000000.0,New Mexico
+Winter storm,West,121664,2018,1,0,0.0,Montana
+Winter storm,West,122129,2018,1,1,0.0,Montana
+Winter storm,West,122349,2018,1,0,0.0,Montana
+Winter storm,West,123637,2018,2,0,0.0,California
+Winter storm,West,123845,2018,1,0,0.0,California
+Winter storm,West,123856,2018,1,0,0.0,Oregon
+Winter storm,West,124399,2018,1,16,0.0,Utah
+Winter storm,West,124487,2018,1,0,0.0,California
+Winter storm,West,131891,2018,1,0,60750.0,Washington
+Winter storm,West,132324,2018,1,2,0.0,New Mexico
+Winter storm,West,132475,2018,1,1,0.0,Idaho
+Winter storm,West,132741,2018,2,3,1000.0,Montana
+Winter storm,West,134741,2018,1,0,15000.0,Arizona
+Winter storm,West,132306,2019,1,0,0.0,Washington
+Winter storm,West,132325,2019,1,66,500000.0,New Mexico
+Winter storm,West,132970,2019,2,0,0.0,Washington
+Winter storm,West,133113,2019,1,0,0.0,Washington
+Winter storm,West,133360,2019,1,0,330000.0,California
+Winter storm,West,133846,2019,1,0,0.0,Colorado
+Winter storm,West,134019,2019,1,1,5000.0,Idaho
+Winter storm,West,134028,2019,1,0,0.0,Wyoming
+Winter storm,West,134511,2019,2,0,10000.0,California
+Winter storm,West,134972,2019,1,2,0.0,Oregon
+Winter storm,West,135076,2019,1,0,0.0,Idaho
+Winter storm,West,135177,2019,1,0,0.0,Idaho
+Winter storm,West,135207,2019,1,10,0.0,Montana
+Winter storm,West,135860,2019,3,0,100000.0,Colorado
+Winter storm,West,142305,2019,1,0,0.0,Colorado
+Winter storm,West,142433,2019,1,0,0.0,Wyoming
+Winter storm,West,142732,2019,1,2,0.0,Washington
+Winter storm,West,142952,2019,1,0,0.0,Colorado
+Winter storm,West,143128,2019,1,0,0.0,Wyoming
+Winter storm,West,143333,2019,1,0,0.0,Wyoming
+Winter storm,West,143625,2019,1,0,0.0,Wyoming
+Winter storm,West,143677,2019,1,0,0.0,California
+Winter storm,West,143839,2019,1,0,0.0,Montana
+Winter storm,West,144822,2019,2,0,0.0,California
+Winter storm,West,144456,2020,2,2,0.0,Montana
+Winter storm,West,145795,2020,2,1,0.0,Montana
+Winter storm,West,145961,2020,1,0,0.0,Colorado
+Winter storm,West,146274,2020,1,0,0.0,Washington
+Winter storm,West,152772,2020,2,4,0.0,Wyoming
+Winter storm,West,153490,2020,1,1,0.0,Oregon
+Winter storm,West,153604,2020,2,0,0.0,Arizona
+Winter storm,West,153688,2020,1,1,0.0,Oregon
+Winter storm,West,154172,2020,1,0,0.0,Idaho
+Winter storm,West,154881,2020,1,0,10000.0,Idaho
+Winter storm,West,155381,2021,1,0,0.0,Idaho
+Winter storm,West,155481,2021,1,0,0.0,Montana
+Winter storm,West,155533,2021,1,0,0.0,Wyoming
+Winter storm,West,156619,2021,1,0,2100000.0,Washington
+Winter storm,West,157744,2021,1,0,8000.0,Idaho
+Winter storm,West,164483,2021,2,3,0.0,Montana
+Winter storm,West,164724,2021,1,0,0.0,Oregon
+Winter storm,West,165091,2021,1,0,0.0,Washington
+Winter storm,West,165245,2021,1,0,0.0,Washington
+Winter storm,West,164846,2022,1,1,0.0,New Mexico
+Winter storm,West,164857,2022,4,9,0.0,New Mexico
+Winter storm,West,166209,2022,1,0,0.0,Washington
+Winter storm,West,166220,2022,1,0,0.0,Idaho
+Winter storm,West,168346,2022,1,4,0.0,California
+Winter storm,West,168557,2022,1,0,200000.0,Idaho
+Winter storm,West,174877,2022,1,0,1000.0,Montana
+Winter storm,West,174941,2022,2,1,0.0,Montana
+Winter storm,West,175138,2022,1,0,0.0,Alaska
+Winter storm,West,175472,2022,2,0,10000.0,Washington
+Winter storm,West,176124,2022,1,2,40000.0,Utah
+Winter storm,West,176426,2022,1,0,0.0,Oregon
+Winter storm,West,176040,2023,1,1,0.0,Nevada
+Winter storm,West,176243,2023,1,40,0.0,Wyoming
+Winter storm,West,176664,2023,1,0,0.0,Montana
+Winter storm,West,176878,2023,1,0,0.0,Montana
+Winter storm,West,177486,2023,1,0,0.0,California
+Winter storm,West,177490,2023,1,0,0.0,Montana
+Winter storm,West,177645,2023,1,1,900000.0,California
+Winter storm,West,178662,2023,1,0,0.0,California
+Winter storm,West,178830,2023,3,1,40000.0,Utah
+Winter storm,West,186311,2023,1,2,0.0,Montana
+Winter storm,West,186378,2023,1,2,0.0,Montana
+Winter storm,West,186901,2023,1,3,130000.0,Montana
+Winter storm,West,187478,2023,3,0,5000.0,Washington
+Winter storm,West,187877,2023,1,1,15000.0,Idaho
+Winter storm,West,186852,2024,1,1,500000.0,New Mexico
+Winter storm,West,187060,2024,1,3,50000.0,Utah
+Winter storm,West,188447,2024,1,3,0.0,California
+Winter storm,West,188523,2024,9,16,47603000.0,Oregon
+Winter storm,West,189035,2024,1,0,0.0,California
+Winter storm,West,189336,2024,6,0,0.0,Oregon
+Winter storm,West,194466,2024,1,0,0.0,Montana
+Winter storm,West,196541,2024,2,1,4000000.0,New Mexico
+Winter storm,West,196780,2024,1,2,150000.0,Utah
+Winter storm,West,197854,2024,1,1,50000.0,Utah
+Winter storm,West,198119,2024,1,1,50000.0,Oregon
+Winter storm,West,198810,2024,1,8,28000.0,Washington
+Winter storm,West,198914,2024,1,1,0.0,Alaska

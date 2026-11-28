@@ -1,0 +1,25 @@
+hazard,region,qualifying_episode_region_count_2000_2024,annualized_count_per_year,period_years,event_definition
+Drought,Northeast,0,0.000000,25,episode-region with >=1 death OR >=100 injuries OR >=$100M reported nominal combined property/crop loss
+Drought,Midwest,21,0.840000,25,episode-region with >=1 death OR >=100 injuries OR >=$100M reported nominal combined property/crop loss
+Drought,South,46,1.840000,25,episode-region with >=1 death OR >=100 injuries OR >=$100M reported nominal combined property/crop loss
+Drought,West,1,0.040000,25,episode-region with >=1 death OR >=100 injuries OR >=$100M reported nominal combined property/crop loss
+Flood,Northeast,109,4.360000,25,episode-region with >=1 death OR >=100 injuries OR >=$100M reported nominal combined property/crop loss
+Flood,Midwest,318,12.720000,25,episode-region with >=1 death OR >=100 injuries OR >=$100M reported nominal combined property/crop loss
+Flood,South,559,22.360000,25,episode-region with >=1 death OR >=100 injuries OR >=$100M reported nominal combined property/crop loss
+Flood,West,247,9.880000,25,episode-region with >=1 death OR >=100 injuries OR >=$100M reported nominal combined property/crop loss
+Hurricane,Northeast,9,0.360000,25,episode-region with >=1 death OR >=100 injuries OR >=$100M reported nominal combined property/crop loss
+Hurricane,Midwest,0,0.000000,25,episode-region with >=1 death OR >=100 injuries OR >=$100M reported nominal combined property/crop loss
+Hurricane,South,137,5.480000,25,episode-region with >=1 death OR >=100 injuries OR >=$100M reported nominal combined property/crop loss
+Hurricane,West,0,0.000000,25,episode-region with >=1 death OR >=100 injuries OR >=$100M reported nominal combined property/crop loss
+Tornado,Northeast,10,0.400000,25,episode-region with >=1 death OR >=100 injuries OR >=$100M reported nominal combined property/crop loss
+Tornado,Midwest,141,5.640000,25,episode-region with >=1 death OR >=100 injuries OR >=$100M reported nominal combined property/crop loss
+Tornado,South,312,12.480000,25,episode-region with >=1 death OR >=100 injuries OR >=$100M reported nominal combined property/crop loss
+Tornado,West,5,0.200000,25,episode-region with >=1 death OR >=100 injuries OR >=$100M reported nominal combined property/crop loss
+Wildfire,Northeast,1,0.040000,25,episode-region with >=1 death OR >=100 injuries OR >=$100M reported nominal combined property/crop loss
+Wildfire,Midwest,13,0.520000,25,episode-region with >=1 death OR >=100 injuries OR >=$100M reported nominal combined property/crop loss
+Wildfire,South,44,1.760000,25,episode-region with >=1 death OR >=100 injuries OR >=$100M reported nominal combined property/crop loss
+Wildfire,West,105,4.200000,25,episode-region with >=1 death OR >=100 injuries OR >=$100M reported nominal combined property/crop loss
+Winter storm,Northeast,159,6.360000,25,episode-region with >=1 death OR >=100 injuries OR >=$100M reported nominal combined property/crop loss
+Winter storm,Midwest,590,23.600000,25,episode-region with >=1 death OR >=100 injuries OR >=$100M reported nominal combined property/crop loss
+Winter storm,South,359,14.360000,25,episode-region with >=1 death OR >=100 injuries OR >=$100M reported nominal combined property/crop loss
+Winter storm,West,312,12.480000,25,episode-region with >=1 death OR >=100 injuries OR >=$100M reported nominal combined property/crop loss

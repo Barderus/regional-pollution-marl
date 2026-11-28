@@ -1,0 +1,25 @@
+hazard,region,joint_probability_among_six_NOAA_types
+Drought,Northeast,0.000000
+Drought,Midwest,0.006003
+Drought,South,0.013150
+Drought,West,0.000286
+Flood,Northeast,0.031161
+Flood,Midwest,0.090909
+Flood,South,0.159806
+Flood,West,0.070612
+Hurricane,Northeast,0.002573
+Hurricane,Midwest,0.000000
+Hurricane,South,0.039165
+Hurricane,West,0.000000
+Tornado,Northeast,0.002859
+Tornado,Midwest,0.040309
+Tornado,South,0.089194
+Tornado,West,0.001429
+Wildfire,Northeast,0.000286
+Wildfire,Midwest,0.003716
+Wildfire,South,0.012579
+Wildfire,West,0.030017
+Winter storm,Northeast,0.045455
+Winter storm,Midwest,0.168668
+Winter storm,South,0.102630
+Winter storm,West,0.089194

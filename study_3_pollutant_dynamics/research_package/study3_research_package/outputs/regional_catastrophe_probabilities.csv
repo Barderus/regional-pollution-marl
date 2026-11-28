@@ -1,0 +1,7 @@
+hazard,Northeast,Midwest,South,West,basis
+Drought,0.000000,0.308824,0.676471,0.014706,normalized NOAA severe-weather episode-region counts; conditional among listed regions
+Flood,0.088402,0.257908,0.453366,0.200324,normalized NOAA severe-weather episode-region counts; conditional among listed regions
+Hurricane,0.061644,0.000000,0.938356,0.000000,normalized NOAA severe-weather episode-region counts; conditional among listed regions
+Tornado,0.021368,0.301282,0.666667,0.010684,normalized NOAA severe-weather episode-region counts; conditional among listed regions
+Wildfire,0.006135,0.079755,0.269939,0.644172,normalized NOAA severe-weather episode-region counts; conditional among listed regions
+Winter storm,0.111972,0.415493,0.252817,0.219718,normalized NOAA severe-weather episode-region counts; conditional among listed regions

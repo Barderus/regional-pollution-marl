@@ -8,7 +8,7 @@ from study_3_pollutant_dynamics.dqn_agent import encode_dqn_observation
 class PPOAgent:
     def __init__(self, state_size, action_count, seed, learning_rate=0.0003, discount_factor=0.99,
                  gae_lambda=0.95, clip_ratio=0.2, entropy_coefficient=0.01, value_coefficient=0.5,
-                 update_epochs=4, minibatch_size=64, hidden_size=128):
+                 update_epochs=4, minibatch_size=64, hidden_size=128, state_encoder=None):
         try:
             import torch
         except ImportError as error:
@@ -27,6 +27,7 @@ class PPOAgent:
         self.value_coefficient = value_coefficient
         self.update_epochs = update_epochs
         self.minibatch_size = minibatch_size
+        self.state_encoder = state_encoder
         self.rng = random.Random(seed)
         self.training_states = set()
         self.training_state_count = 0
@@ -47,38 +48,69 @@ class PPOAgent:
         features = self.network(states)
         return self.policy_head(features), self.value_head(features).squeeze(-1)
 
-    def act(self, observation):
+    def _action_mask(self, valid_actions=None):
+        if valid_actions is None:
+            return tuple([True] * self.action_count)
+        if len(valid_actions) != self.action_count:
+            raise ValueError("Action mask length must equal action_count")
+        mask = tuple(bool(value) for value in valid_actions)
+        if not any(mask):
+            raise ValueError("At least one action must be valid")
+        return mask
+
+    def _encode(self, observation):
+        if self.state_encoder is not None:
+            return tuple(self.state_encoder(observation))
+        return encode_dqn_observation(observation)
+
+    def _masked_logits(self, logits, action_masks):
+        masks = self.torch.as_tensor(action_masks, dtype=self.torch.bool, device=self.device)
+        if masks.ndim == 1:
+            masks = masks.unsqueeze(0)
+        if masks.shape[-1] != self.action_count or not self.torch.all(masks.any(dim=-1)):
+            raise ValueError("Each action mask must have the configured length and at least one valid action")
+        return logits.masked_fill(~masks, -self.torch.inf)
+
+    def act(self, observation, valid_actions=None):
         torch = self.torch
-        state = encode_dqn_observation(observation)
+        action_mask = self._action_mask(valid_actions)
+        state = self._encode(observation)
         self.training_states.add(state)
         state_tensor = torch.tensor(state, dtype=torch.float32, device=self.device).unsqueeze(0)
         with torch.no_grad():
             logits, value = self._policy_and_value(state_tensor)
+            logits = self._masked_logits(logits, action_mask)
             distribution = torch.distributions.Categorical(logits=logits)
             action = distribution.sample()
-        return state, int(action.item()), float(distribution.log_prob(action).item()), float(value.item())
+        return state, int(action.item()), float(distribution.log_prob(action).item()), float(value.item()), action_mask
 
-    def select_action(self, observation, deterministic=True):
+    def select_action(self, observation, deterministic=True, valid_actions=None):
         torch = self.torch
-        state = encode_dqn_observation(observation)
+        action_mask = self._action_mask(valid_actions)
+        state = self._encode(observation)
         state_tensor = torch.tensor(state, dtype=torch.float32, device=self.device).unsqueeze(0)
         with torch.no_grad():
             logits, _ = self._policy_and_value(state_tensor)
+            logits = self._masked_logits(logits, action_mask)
             if deterministic:
                 action = torch.argmax(logits, dim=1)
             else:
                 action = torch.distributions.Categorical(logits=logits).sample()
         return int(action.item())
 
-    def remember(self, state, action, reward, old_log_probability, value, terminal):
-        self.rollout.append((state, action, float(reward), old_log_probability, value, float(terminal)))
+    def remember(self, state, action, reward, old_log_probability, value, terminal, valid_actions=None):
+        action_mask = self._action_mask(valid_actions)
+        if not action_mask[action]:
+            raise ValueError("The recorded PPO action is invalid under its action mask")
+        self.rollout.append((state, action, float(reward), old_log_probability, value,
+                             float(terminal), action_mask))
 
     def update(self):
         if not self.rollout:
             return
 
         torch = self.torch
-        states, actions, rewards, old_log_probabilities, values, terminals = zip(*self.rollout)
+        states, actions, rewards, old_log_probabilities, values, terminals, action_masks = zip(*self.rollout)
         advantages = [0.0] * len(rewards)
         next_advantage = 0.0
         next_value = 0.0
@@ -96,6 +128,7 @@ class PPOAgent:
         states_tensor = torch.tensor(states, dtype=torch.float32, device=self.device)
         actions_tensor = torch.tensor(actions, dtype=torch.int64, device=self.device)
         old_log_probabilities_tensor = torch.tensor(old_log_probabilities, dtype=torch.float32, device=self.device)
+        action_masks_tensor = torch.tensor(action_masks, dtype=torch.bool, device=self.device)
 
         for _ in range(self.update_epochs):
             indices = list(range(len(rewards)))
@@ -103,6 +136,7 @@ class PPOAgent:
             for start in range(0, len(indices), self.minibatch_size):
                 batch = torch.tensor(indices[start:start + self.minibatch_size], dtype=torch.int64, device=self.device)
                 logits, predicted_values = self._policy_and_value(states_tensor[batch])
+                logits = self._masked_logits(logits, action_masks_tensor[batch])
                 distribution = torch.distributions.Categorical(logits=logits)
                 log_probabilities = distribution.log_prob(actions_tensor[batch])
                 ratios = torch.exp(log_probabilities - old_log_probabilities_tensor[batch])

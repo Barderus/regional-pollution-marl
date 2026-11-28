@@ -50,8 +50,18 @@ def co2_concentration(initial_concentration_ppm, background_growth_ppm_year, yea
 
 
 def nitrate_annual_step(stock_kg_n, annual_discharge_m3, water_volume_m3, annual_input_kg_n, denitrification_rate_per_year):
+    values = (stock_kg_n, annual_discharge_m3, water_volume_m3, annual_input_kg_n,
+              denitrification_rate_per_year)
+    if any(not math.isfinite(float(value)) for value in values):
+        raise ValueError("Nitrate step inputs must be finite")
+    stock_kg_n, annual_discharge_m3, water_volume_m3, annual_input_kg_n, denitrification_rate_per_year = map(float, values)
+    if (stock_kg_n < 0 or annual_discharge_m3 < 0 or water_volume_m3 <= 0
+            or annual_input_kg_n < 0 or denitrification_rate_per_year < 0):
+        raise ValueError("Nitrate stocks, input, and loss rates must be nonnegative; water volume must be positive")
     discharge_rate_per_year = annual_discharge_m3 / water_volume_m3
     total_loss_rate_per_year = discharge_rate_per_year + denitrification_rate_per_year
+    if not math.isfinite(total_loss_rate_per_year):
+        raise ValueError("Nitrate total annual loss rate must be finite")
 
     if total_loss_rate_per_year == 0:
         next_stock_kg_n = stock_kg_n + annual_input_kg_n
@@ -59,10 +69,18 @@ def nitrate_annual_step(stock_kg_n, annual_discharge_m3, water_volume_m3, annual
         denitrified_kg_n = 0.0
     else:
         decay_fraction = math.exp(-total_loss_rate_per_year)
-        next_stock_kg_n = (stock_kg_n * decay_fraction + annual_input_kg_n / total_loss_rate_per_year * (1 - decay_fraction))
-        integrated_stock_kg_n_years = (stock_kg_n * (1 - decay_fraction) / total_loss_rate_per_year
-                                       + annual_input_kg_n / total_loss_rate_per_year
-                                       * (1 - (1 - decay_fraction) / total_loss_rate_per_year))
+        one_minus_decay = -math.expm1(-total_loss_rate_per_year)
+        average_response = one_minus_decay / total_loss_rate_per_year
+        next_stock_kg_n = (stock_kg_n * decay_fraction
+                           + annual_input_kg_n * average_response)
+        if total_loss_rate_per_year < 1e-4:
+            rate = total_loss_rate_per_year
+            input_response = (rate / 2 - rate ** 2 / 6 + rate ** 3 / 24
+                              - rate ** 4 / 120 + rate ** 5 / 720)
+        else:
+            input_response = 1 - average_response
+        integrated_stock_kg_n_years = (stock_kg_n * average_response
+                                       + annual_input_kg_n / total_loss_rate_per_year * input_response)
 
         outflow_kg_n = discharge_rate_per_year * integrated_stock_kg_n_years
         denitrified_kg_n = denitrification_rate_per_year * integrated_stock_kg_n_years
@@ -80,6 +98,13 @@ def nitrate_annual_step(stock_kg_n, annual_discharge_m3, water_volume_m3, annual
 
 
 def lead_annual_step(total_stock_kg_pb, annual_input_kg_pb, mobile_fraction, annual_mobile_export_fraction):
+    values = (total_stock_kg_pb, annual_input_kg_pb, mobile_fraction, annual_mobile_export_fraction)
+    if any(not math.isfinite(float(value)) for value in values):
+        raise ValueError("Lead step inputs must be finite")
+    total_stock_kg_pb, annual_input_kg_pb, mobile_fraction, annual_mobile_export_fraction = map(float, values)
+    if (total_stock_kg_pb < 0 or annual_input_kg_pb < 0
+            or not 0 <= mobile_fraction <= 1 or not 0 <= annual_mobile_export_fraction <= 1):
+        raise ValueError("Lead stocks and inputs must be nonnegative; mobile and export fractions must be in [0,1]")
     stock_after_emission = total_stock_kg_pb + annual_input_kg_pb
     mobile_before_export_kg_pb = stock_after_emission * mobile_fraction
     exported_kg_pb = mobile_before_export_kg_pb * annual_mobile_export_fraction

@@ -1,6 +1,7 @@
 """Editable source anchors and low/reference/high scenario assumptions."""
 
 import copy
+from study_3_pollutant_dynamics.co2_pathways import external_emissions_path
 REGION_NAMES = ("Northeast", "Midwest", "South", "West")
 
 PM25_BASELINE_EXPOSURE_UG_M3 = {"Northeast": 7.420, "Midwest": 8.079, "South": 8.145, "West": 10.608}
@@ -37,7 +38,7 @@ SCENARIO_SETTINGS = {
 }
 
 
-def get_parameters(scenarios=None, episode_steps=40):
+def get_parameters(scenarios=None, episode_steps=40, co2_external_condition=None):
     selected_scenarios = {"pm25": "reference", "co2": "reference", "nitrate": "reference", "lead": "reference"}
 
     if scenarios is not None:
@@ -62,6 +63,8 @@ def get_parameters(scenarios=None, episode_steps=40):
     co2_emissions = []
     for emission in co2_reference:
         co2_emissions.append(emission * settings["co2"]["emission_multiplier"])
+
+    condition = co2_external_condition or (scenarios or {}).get("co2_external")
 
     discharge_m3_year = KEOKUK_ANNUALIZED_DISCHARGE_M3
     water_volume_m3 = discharge_m3_year * settings["nitrate"]["residence_time_years"]
@@ -101,6 +104,7 @@ def get_parameters(scenarios=None, episode_steps=40):
             "ppm_per_gtco2": 1 / 7.78,
             "reference_emissions_gtco2_year": co2_reference,
             "annual_emissions_gtco2_year": co2_emissions,
+            "annual_catastrophe_emissions_gtco2_year": [0.0] * 4,
         },
         "nitrate": {
             "initial_stock_kg_n": [nitrate_initial_stock] * 4,
@@ -121,5 +125,10 @@ def get_parameters(scenarios=None, episode_steps=40):
             "annual_input_kg_pb": lead_input_values,
         },
     }
+
+    if condition is not None:
+        parameters["co2"]["external_condition"] = condition
+        parameters["co2"]["external_emissions_gtco2_year"] = external_emissions_path(
+            condition, max(200, episode_steps))
 
     return parameters

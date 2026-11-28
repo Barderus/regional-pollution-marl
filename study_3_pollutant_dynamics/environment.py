@@ -96,20 +96,28 @@ class PollutantDynamicsEnvironment:
                                              self.config.pm25["transfer_ug_m3_per_1000_tons"],
                                              self.config.pm25["cross_region_share"]
                                              )
-        co2_deviation_gtco2 = 0.0
-        for region in range(len(self.config.regions)):
-            co2_deviation_gtco2 += (self.config.co2["annual_emissions_gtco2_year"][region]
-                                    - self.config.co2["reference_emissions_gtco2_year"][region])
-
         aging_cohorts = []
         for age_years, mass_gtco2 in self.co2_emission_cohorts:
             aging_cohorts.append((age_years + 1, mass_gtco2))
-        aging_cohorts.append((0, co2_deviation_gtco2))
-
         self.co2_emission_cohorts = aging_cohorts
         next_year = self.step_count + 1
-        co2_ppm = co2_concentration(self.config.co2["initial_concentration_ppm"], self.config.co2["background_growth_ppm_year"],
-                                    next_year, self.co2_emission_cohorts, self.config.co2["ppm_per_gtco2"])
+        if "external_emissions_gtco2_year" in self.config.co2:
+            regional_gtco2 = sum(self.config.co2["annual_emissions_gtco2_year"])
+            external_path = self.config.co2["external_emissions_gtco2_year"]
+            external_gtco2 = external_path[min(next_year - 1, len(external_path) - 1)]
+            catastrophe_by_region = self.config.co2.get("annual_catastrophe_emissions_gtco2_year", (0.0,) * len(self.config.regions))
+            catastrophe_gtco2 = sum(catastrophe_by_region)
+            self.co2_emission_cohorts.append((0, regional_gtco2 + external_gtco2 + catastrophe_gtco2))
+            co2_ppm = co2_concentration(self.config.co2["initial_concentration_ppm"], 0.0,
+                                        next_year, self.co2_emission_cohorts, self.config.co2["ppm_per_gtco2"])
+        else:
+            co2_deviation_gtco2 = sum(
+                self.config.co2["annual_emissions_gtco2_year"][region]
+                - self.config.co2["reference_emissions_gtco2_year"][region]
+                for region in range(len(self.config.regions)))
+            self.co2_emission_cohorts.append((0, co2_deviation_gtco2))
+            co2_ppm = co2_concentration(self.config.co2["initial_concentration_ppm"], self.config.co2["background_growth_ppm_year"],
+                                        next_year, self.co2_emission_cohorts, self.config.co2["ppm_per_gtco2"])
 
         next_nitrate_stocks = []
         nitrate_flows = []
@@ -157,7 +165,9 @@ class PollutantDynamicsEnvironment:
                 "Nitrate-N_kg_year": self.config.nitrate["annual_input_kg_n"],
                 "Lead_kg_year": self.config.lead["annual_input_kg_pb"],
             },
-            "co2_emission_deviation_gtco2": co2_deviation_gtco2,
+            "co2_emission_deviation_gtco2": (co2_deviation_gtco2 if "external_emissions_gtco2_year" not in self.config.co2 else None),
+            "co2_sources_gtco2_year": (None if "external_emissions_gtco2_year" not in self.config.co2 else {
+                "regional": regional_gtco2, "external": external_gtco2, "catastrophe": catastrophe_gtco2}),
             "nitrate_flows": tuple(nitrate_flows),
             "lead_flows": tuple(lead_flows),
             "failed_pollutants": (),

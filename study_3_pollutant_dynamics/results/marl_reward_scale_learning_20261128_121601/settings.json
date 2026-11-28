@@ -1,0 +1,55 @@
+{
+  "environment": "Frozen Study 3 v2; local reference, adverse external CO2; 40 years",
+  "training_episodes_per_run": 1000,
+  "seeds": [
+    11,
+    23,
+    37
+  ],
+  "evaluation_seeds": [
+    100011,
+    100023,
+    100037
+  ],
+  "calibration_seeds_disjoint": [
+    200011,
+    200023,
+    200037
+  ],
+  "normalization_scales": {
+    "edi_change": 0.8794049085299065,
+    "regional_risk_change": 0.0031337985837468496,
+    "global_risk_change": 0.007517980690077586,
+    "method": "p95 absolute per-step changes pooled across six deterministic policies and three calibration seeds; disjoint from train/evaluation seeds"
+  },
+  "gamma": 0.95,
+  "algorithms": [
+    "IQL",
+    "IPPO"
+  ],
+  "reward_mode": "global",
+  "formulations": [
+    "original",
+    "normalized_p95",
+    "normalized_p95_abs025"
+  ],
+  "iql": {
+    "learning_rate": 0.2,
+    "epsilon_start": 1.0,
+    "epsilon_minimum": 0.05,
+    "epsilon_decay": 0.9970087504549047
+  },
+  "ippo": {
+    "learning_rate": 0.0003,
+    "gae_lambda": 0.95,
+    "clip_ratio": 0.2,
+    "entropy_coefficient": 0.01,
+    "value_coefficient": 0.5,
+    "update_epochs": 4,
+    "minibatch_size": 64,
+    "hidden_size": 128
+  },
+  "dynamics_modified": false,
+  "observations_modified": false,
+  "action_space_modified": false
+}

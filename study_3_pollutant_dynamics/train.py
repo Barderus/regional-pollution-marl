@@ -25,19 +25,31 @@ def run_agent_episode(environment, agents, seed, state_encoder, action_decoder, 
         for observation in observations:
             states.append(state_encoder(observation))
 
+        if hasattr(environment, "get_action_masks"):
+            action_masks = environment.get_action_masks()
+        else:
+            action_masks = [None] * len(agents)
         action_indices = []
         for region, agent in enumerate(agents):
-            action_indices.append(agent.select_action(states[region], greedy=greedy))
+            action_indices.append(agent.select_action(states[region], greedy=greedy,
+                                                     valid_actions=action_masks[region]))
 
         regional_actions = action_decoder(action_indices)
         next_observations, terminated, truncated, info = environment.step(regional_actions)
         rewards = reward_function(observations, regional_actions, info, next_observations)
         episode_finished = terminated or truncated
+        if episode_finished:
+            next_action_masks = [None] * len(agents)
+        elif hasattr(environment, "get_action_masks"):
+            next_action_masks = environment.get_action_masks()
+        else:
+            next_action_masks = [None] * len(agents)
 
         for region, agent in enumerate(agents):
             next_state = state_encoder(next_observations[region])
             if update_q_values:
-                agent.update(states[region], action_indices[region], rewards[region], next_state, episode_finished)
+                agent.update(states[region], action_indices[region], rewards[region], next_state,
+                             episode_finished, next_action_masks[region])
             total_rewards[region] += rewards[region]
             action_counts[region][regional_actions[region]] += 1
 

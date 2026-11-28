@@ -24,7 +24,8 @@ def make_state_encoder(bin_edges):
 
 def train_agents_with_checkpoints(environment, action_count, training_seed, checkpoints, state_encoder,
                                   action_decoder, reward_function, learning_rate=0.2, discount_factor=0.95,
-                                  epsilon_start=1.0, epsilon_decay=0.99, epsilon_minimum=0.05):
+                                  epsilon_start=1.0, epsilon_decay=0.99, epsilon_minimum=0.05,
+                                  progress_callback=None):
     checkpoint_set = set(checkpoints)
     if not checkpoint_set or min(checkpoint_set) <= 0:
         raise ValueError("Training checkpoints must be positive episode counts")
@@ -48,6 +49,8 @@ def train_agents_with_checkpoints(environment, action_count, training_seed, chec
                              "visited_state_action_pairs": sum(len(agent.action_visits) for agent in agents)})
         for agent in agents:
             agent.decay_epsilon(epsilon_decay, epsilon_minimum)
+        if progress_callback is not None:
+            progress_callback(episode_rows[-1], max(checkpoint_set))
         if episode in checkpoint_set:
             checkpoint_agents[episode] = copy.deepcopy(agents)
 
@@ -55,6 +58,8 @@ def train_agents_with_checkpoints(environment, action_count, training_seed, chec
 
 
 def summarize_episode_metrics(trajectory, environment):
+    if getattr(environment, "environment_version", "legacy") == "v2":
+        return summarize_v2_episode_metrics(trajectory, environment)
     from study_3_pollutant_dynamics.policy_evaluation import summarize_integrated_episode
 
     summary = summarize_integrated_episode("policy", trajectory, environment)
@@ -80,6 +85,39 @@ def summarize_episode_metrics(trajectory, environment):
     summary["mean_nitrate_mg_N_L"] = sum(pollution_values["Nitrate-N"]) / len(pollution_values["Nitrate-N"])
     summary["mean_lead_total_kg"] = sum(pollution_values["Lead"]) / len(pollution_values["Lead"])
     return summary
+
+
+def summarize_v2_episode_metrics(trajectory, environment):
+    final = trajectory[-1]
+    region_results = [result for info in trajectory for result in info["regional_economy"]]
+    pm_values = [value for info in trajectory for value in info["stocks"]["PM2.5"]]
+    nitrate_values = [1000 * value / environment.config.nitrate["water_volume_m3"]
+                      for info in trajectory for value in info["stocks"]["Nitrate-N"]]
+    lead_values = [value for info in trajectory for value in info["stocks"]["Lead"]]
+    edi_values = [result["EDI"] for result in final["regional_economy"]]
+    return {
+        "policy": "study3_v2_policy",
+        "environment_version": "v2",
+        "years": len(trajectory),
+        "final_mean_EDI": sum(edi_values) / len(edi_values),
+        "final_min_EDI": min(edi_values),
+        "final_mean_currency": sum(result["currency"] for result in final["regional_economy"]) / len(environment.regions),
+        "final_CO2_ppm": final["stocks"]["CO2"],
+        "final_mean_PM2.5_ug_m3": sum(final["stocks"]["PM2.5"]) / len(environment.regions),
+        "final_mean_nitrate_mg_N_L": sum(1000 * value / environment.config.nitrate["water_volume_m3"]
+                                          for value in final["stocks"]["Nitrate-N"]) / len(environment.regions),
+        "final_mean_lead_total_kg": sum(final["stocks"]["Lead"]) / len(environment.regions),
+        "mean_PM2.5_ug_m3": sum(pm_values) / max(1, len(pm_values)),
+        "mean_nitrate_mg_N_L": sum(nitrate_values) / max(1, len(nitrate_values)),
+        "mean_lead_total_kg": sum(lead_values) / max(1, len(lead_values)),
+        "cumulative_gross_income": sum(result["gross_income"] for result in region_results),
+        "cumulative_net_income": sum(result["net_income"] for result in region_results),
+        "development_spending": sum(result["development_cost"] for result in region_results),
+        "mitigation_spending": sum(result["investment_cost"] for result in region_results),
+        "regional_collapsed": tuple(result["collapsed"] for result in final["regional_collapse"]),
+        "global_collapsed": final["global_collapse"]["collapsed"],
+        "active_regions": final["active_regions"],
+    }
 
 
 def _make_environment(pollution_scenario, episode_years, starting_currency_multiplier, income_retention_fraction,
@@ -236,6 +274,10 @@ def evaluate_agent_policy(environment, agents, state_encoder, action_decoder, re
 
     while True:
         states = [state_encoder(observation) for observation in observations]
+        if hasattr(environment, "get_action_masks"):
+            action_masks = environment.get_action_masks()
+        else:
+            action_masks = [None] * len(agents)
         action_indices = []
         for region, agent in enumerate(agents):
             state = states[region]
@@ -248,7 +290,8 @@ def evaluate_agent_policy(environment, agents, state_encoder, action_decoder, re
                     raise ValueError("Unknown unseen-state action: " + str(unseen_action))
                 action_indices.append(environment.action_names.index(unseen_action))
             else:
-                action_indices.append(agent.select_action(state, greedy=True))
+                action_indices.append(agent.select_action(state, greedy=True,
+                                                         valid_actions=action_masks[region]))
         regional_actions = action_decoder(action_indices)
         next_observations, terminated, truncated, info = environment.step(regional_actions)
         step_rewards = reward_function(observations, regional_actions, info, next_observations)
@@ -260,7 +303,9 @@ def evaluate_agent_policy(environment, agents, state_encoder, action_decoder, re
         if terminated or truncated:
             break
 
-    summary = summarize_episode_metrics(trajectories, environment)
+    summary = (summarize_v2_episode_metrics(trajectories, environment)
+               if getattr(environment, "environment_version", "legacy") == "v2"
+               else summarize_episode_metrics(trajectories, environment))
     summary["cumulative_reward_all_regions"] = sum(rewards)
     summary["mean_reward_per_region"] = sum(rewards) / len(rewards)
     summary["evaluation_state_visits"] = sum(total_state_visits)
@@ -276,7 +321,8 @@ def evaluate_agent_policy(environment, agents, state_encoder, action_decoder, re
 
 def train_agents_across_scenarios(environments, action_count, training_seed, checkpoints, state_encoder,
                                   action_decoder, reward_functions, learning_rate=0.2, discount_factor=0.95,
-                                  epsilon_start=1.0, epsilon_decay=0.999, epsilon_minimum=0.05):
+                                  epsilon_start=1.0, epsilon_decay=0.999, epsilon_minimum=0.05,
+                                  progress_callback=None):
     checkpoint_set = set(checkpoints)
     if not checkpoint_set or min(checkpoint_set) <= 0:
         raise ValueError("Training checkpoints must be positive episode counts")
@@ -307,6 +353,8 @@ def train_agents_across_scenarios(environments, action_count, training_seed, che
                              "visited_state_action_pairs": sum(len(agent.action_visits) for agent in agents)})
         for agent in agents:
             agent.decay_epsilon(epsilon_decay, epsilon_minimum)
+        if progress_callback is not None:
+            progress_callback(episode_rows[-1], max(checkpoint_set))
         if episode in checkpoint_set:
             snapshot = copy.deepcopy(agents)
             for agent in snapshot:

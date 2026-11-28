@@ -2,7 +2,7 @@
 
 import random
 from study_3_pollutant_dynamics.dqn_agent import DQNAgent, encode_dqn_observation
-from study_3_pollutant_dynamics.rl_experiments import summarize_episode_metrics
+from study_3_pollutant_dynamics.rl_experiments import summarize_episode_metrics, summarize_v2_episode_metrics
 from study_3_pollutant_dynamics.rl_formulation import STATE_BIN_EDGES
 
 
@@ -20,11 +20,15 @@ def train_dqn_agents(environments, reward_functions, training_seed, training_epi
         raise ValueError("Each training scenario needs its own reward function")
 
     first_environment = environments[scenarios[0]]
+    state_bin_edges = getattr(first_environment, "state_bin_edges", STATE_BIN_EDGES)
+    state_encoder = getattr(first_environment, "encode_agent_observation", None)
+    if state_encoder is None:
+        state_encoder = lambda observation: encode_dqn_observation(observation, state_bin_edges)
     agents = []
 
     for region in range(len(first_environment.regions)):
         agent_seed = training_seed * 10 + region
-        agent = DQNAgent(len(STATE_BIN_EDGES), len(first_environment.action_names), agent_seed, learning_rate, discount_factor,
+        agent = DQNAgent(len(state_bin_edges), len(first_environment.action_names), agent_seed, learning_rate, discount_factor,
                          epsilon_start, replay_buffer_size, batch_size, learning_starts, train_frequency,
                          target_update_frequency, hidden_size)
         agents.append(agent)
@@ -49,14 +53,18 @@ def train_dqn_agents(environments, reward_functions, training_seed, training_epi
             states = []
 
             for region, observation in enumerate(observations):
-                state = encode_dqn_observation(observation)
+                state = tuple(state_encoder(observation))
                 agents[region].training_states.add(state)
                 states.append(state)
 
+            if hasattr(environment, "get_action_masks"):
+                action_masks = environment.get_action_masks()
+            else:
+                action_masks = [None] * len(agents)
             action_indices = []
 
             for region, agent in enumerate(agents):
-                action_indices.append(agent.select_action(states[region]))
+                action_indices.append(agent.select_action(states[region], valid_actions=action_masks[region]))
 
             actions = []
 
@@ -68,12 +76,19 @@ def train_dqn_agents(environments, reward_functions, training_seed, training_epi
             next_states = []
 
             for observation in next_observations:
-                next_states.append(encode_dqn_observation(observation))
+                next_states.append(tuple(state_encoder(observation)))
 
             finished = terminated or truncated
+            if finished:
+                next_action_masks = [None] * len(agents)
+            elif hasattr(environment, "get_action_masks"):
+                next_action_masks = environment.get_action_masks()
+            else:
+                next_action_masks = [None] * len(agents)
 
             for region, agent in enumerate(agents):
-                agent.update(states[region], action_indices[region], rewards[region], next_states[region], finished)
+                agent.update(states[region], action_indices[region], rewards[region], next_states[region],
+                             finished, next_action_masks[region])
                 episode_rewards[region] += rewards[region]
 
             observations = next_observations
@@ -97,6 +112,10 @@ def train_dqn_agents(environments, reward_functions, training_seed, training_epi
 
 
 def evaluate_dqn_agents(environment, agents, reward_function, seed=0):
+    state_bin_edges = getattr(environment, "state_bin_edges", STATE_BIN_EDGES)
+    state_encoder = getattr(environment, "encode_agent_observation", None)
+    if state_encoder is None:
+        state_encoder = lambda observation: encode_dqn_observation(observation, state_bin_edges)
     observations = environment.reset(seed)
     episode_rewards = [0.0] * len(agents)
     action_counts = []
@@ -117,13 +136,18 @@ def evaluate_dqn_agents(environment, agents, reward_function, seed=0):
         states = []
 
         for observation in observations:
-            states.append(encode_dqn_observation(observation))
+            states.append(tuple(state_encoder(observation)))
 
+        if hasattr(environment, "get_action_masks"):
+            action_masks = environment.get_action_masks()
+        else:
+            action_masks = [None] * len(agents)
         action_indices = []
 
         for region, agent in enumerate(agents):
             evaluation_states[region].add(states[region])
-            action_indices.append(agent.select_action(states[region], greedy=True))
+            action_indices.append(agent.select_action(states[region], greedy=True,
+                                                      valid_actions=action_masks[region]))
 
         actions = []
 
@@ -141,7 +165,9 @@ def evaluate_dqn_agents(environment, agents, reward_function, seed=0):
         observations = next_observations
         finished = terminated or truncated
 
-    summary = summarize_episode_metrics(trajectory, environment)
+    summary = (summarize_v2_episode_metrics(trajectory, environment)
+               if getattr(environment, "environment_version", "legacy") == "v2"
+               else summarize_episode_metrics(trajectory, environment))
     summary["cumulative_reward_all_regions"] = sum(episode_rewards)
     summary["mean_reward_per_region"] = sum(episode_rewards) / len(episode_rewards)
     training_state_counts = []

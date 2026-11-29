@@ -1,0 +1,201 @@
+{
+  "objective": "Test actor information availability and decentralized coordination.",
+  "environment": "Frozen Study 3 v2; adverse synthetic external CO2; reference local pollutants; 40 years.",
+  "environment_modified": false,
+  "reward_modified": false,
+  "action_space_modified": false,
+  "reward_mode": "global",
+  "reward_formulation": "P95-normalized original global reward",
+  "reward_equation": "r_i = mean_j(Delta EDI_j / s_EDI - Delta regional_risk_j / s_regional - 10*new regional collapse_j) - Delta global_risk / s_global - 20*global collapse; same reward for every region",
+  "normalization_scales_frozen_from": "C:\\Users\\Barderus_Legion\\PycharmProjects\\regional-pollution-marl\\study_3_pollutant_dynamics\\results\\marl_reward_scale_learning_20261128_121601\\settings.json",
+  "normalization_scales": {
+    "edi_change": 0.8794049085299065,
+    "regional_risk_change": 0.0031337985837468496,
+    "global_risk_change": 0.007517980690077586,
+    "method": "p95 absolute per-step changes pooled across six deterministic policies and three calibration seeds; disjoint from train/evaluation seeds"
+  },
+  "profiles": {
+    "local_only": {
+      "actor_features": [
+        "EDI",
+        "currency",
+        "PM2.5_ug_m3",
+        "Nitrate-N_mg_L",
+        "Lead_total_mg_kg",
+        "Lead_mobile_kg",
+        "year",
+        "regional_risk",
+        "collapse_countdown",
+        "permanent_damage",
+        "DPI",
+        "dominant_sector_index",
+        "sector_diversity",
+        "recovery_years_remaining",
+        "active",
+        "peer_active_mask"
+      ],
+      "actor_input_dimension": 16,
+      "discrete_state_count_upper_bound": 352719360000,
+      "mappo_critic_features_per_region": [
+        "EDI",
+        "currency",
+        "PM2.5_ug_m3",
+        "CO2_ppm",
+        "Nitrate-N_mg_L",
+        "Lead_total_mg_kg",
+        "Lead_mobile_kg",
+        "year",
+        "regional_risk",
+        "global_risk",
+        "collapse_countdown",
+        "permanent_damage",
+        "DPI",
+        "dominant_sector_index",
+        "sector_diversity",
+        "recovery_years_remaining",
+        "active",
+        "peer_active_mask"
+      ],
+      "mappo_critic_state_size_per_region": 18,
+      "mappo_critic_information": "Full current observations of all regions, identical across profiles and available only during training."
+    },
+    "local_plus_global_pollution": {
+      "actor_features": [
+        "EDI",
+        "currency",
+        "PM2.5_ug_m3",
+        "CO2_ppm",
+        "Nitrate-N_mg_L",
+        "Lead_total_mg_kg",
+        "Lead_mobile_kg",
+        "year",
+        "regional_risk",
+        "global_risk",
+        "collapse_countdown",
+        "permanent_damage",
+        "DPI",
+        "dominant_sector_index",
+        "sector_diversity",
+        "recovery_years_remaining",
+        "active",
+        "peer_active_mask"
+      ],
+      "actor_input_dimension": 18,
+      "discrete_state_count_upper_bound": 12697896960000,
+      "mappo_critic_features_per_region": [
+        "EDI",
+        "currency",
+        "PM2.5_ug_m3",
+        "CO2_ppm",
+        "Nitrate-N_mg_L",
+        "Lead_total_mg_kg",
+        "Lead_mobile_kg",
+        "year",
+        "regional_risk",
+        "global_risk",
+        "collapse_countdown",
+        "permanent_damage",
+        "DPI",
+        "dominant_sector_index",
+        "sector_diversity",
+        "recovery_years_remaining",
+        "active",
+        "peer_active_mask"
+      ],
+      "mappo_critic_state_size_per_region": 18,
+      "mappo_critic_information": "Full current observations of all regions, identical across profiles and available only during training."
+    },
+    "local_plus_neighbor_information": {
+      "actor_features": [
+        "EDI",
+        "currency",
+        "PM2.5_ug_m3",
+        "Nitrate-N_mg_L",
+        "Lead_total_mg_kg",
+        "Lead_mobile_kg",
+        "year",
+        "regional_risk",
+        "collapse_countdown",
+        "permanent_damage",
+        "DPI",
+        "dominant_sector_index",
+        "sector_diversity",
+        "recovery_years_remaining",
+        "active",
+        "peer_active_mask",
+        "neighbor_1_EDI",
+        "neighbor_1_regional_risk",
+        "neighbor_2_EDI",
+        "neighbor_2_regional_risk"
+      ],
+      "actor_input_dimension": 20,
+      "discrete_state_count_upper_bound": 622196951040000,
+      "mappo_critic_features_per_region": [
+        "EDI",
+        "currency",
+        "PM2.5_ug_m3",
+        "CO2_ppm",
+        "Nitrate-N_mg_L",
+        "Lead_total_mg_kg",
+        "Lead_mobile_kg",
+        "year",
+        "regional_risk",
+        "global_risk",
+        "collapse_countdown",
+        "permanent_damage",
+        "DPI",
+        "dominant_sector_index",
+        "sector_diversity",
+        "recovery_years_remaining",
+        "active",
+        "peer_active_mask"
+      ],
+      "mappo_critic_state_size_per_region": 18,
+      "mappo_critic_information": "Full current observations of all regions, identical across profiles and available only during training."
+    }
+  },
+  "neighbor_map": {
+    "Northeast": [
+      "Midwest",
+      "South"
+    ],
+    "Midwest": [
+      "Northeast",
+      "South"
+    ],
+    "South": [
+      "Midwest",
+      "West"
+    ],
+    "West": [
+      "Midwest",
+      "South"
+    ]
+  },
+  "training_seeds": [
+    11,
+    23,
+    37
+  ],
+  "held_out_evaluation_seeds": [
+    100011,
+    100023,
+    100037
+  ],
+  "interaction_budget_environment_years_per_run": 40000,
+  "algorithm_budget_comparison": "Matched 40,000 environment-year interactions per training seed and condition, maximum logged overshoot < 40.",
+  "gamma": 0.95,
+  "algorithms": [
+    "IPPO",
+    "MAPPO"
+  ],
+  "mappo_information_split": "Decentralized actors receive only their profile view. Centralized critic receives the full 19-feature observation for each of the four regions in every condition; this privileged training-only critic input is held constant across conditions. Evaluation executes actors only.",
+  "deterministic_baselines": [
+    "maintain",
+    "development_only",
+    "prevention_only",
+    "cleanup_only",
+    "balanced_mitigation",
+    "threshold_based"
+  ]
+}

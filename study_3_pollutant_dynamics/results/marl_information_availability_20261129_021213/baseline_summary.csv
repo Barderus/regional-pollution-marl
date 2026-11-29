@@ -1,0 +1,7 @@
+policy,evaluation_seeds,collapse_rate,years_observed_mean,years_observed_sd,final_mean_EDI_mean,final_mean_EDI_sd,final_global_risk_mean,final_global_risk_sd,peak_global_risk_mean,peak_global_risk_sd
+balanced_mitigation,3,0.0,40.0,0.0,65.0,0.0,0.6250003614094408,0.0,0.6250003614094408,0.0
+cleanup_only,3,0.0,40.0,0.0,65.0,0.0,0.6502497994908752,0.0,0.6502497994908752,0.0
+development_only,3,1.0,30.0,0.0,90.69838178178207,0.0,0.6774311667027605,0.0,0.6774311667027605,0.0
+maintain,3,1.0,37.0,0.0,65.0,0.0,0.6685674791721474,0.0,0.6685674791721474,0.0
+prevention_only,3,0.0,40.0,0.0,65.0,0.0,0.648325664777672,0.0,0.648325664777672,0.0
+threshold_based,3,0.0,40.0,0.0,82.39731189557372,0.0,0.6546704923614395,0.0,0.6546704923614395,0.0

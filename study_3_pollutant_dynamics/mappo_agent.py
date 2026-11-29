@@ -14,7 +14,8 @@ class MAPPOAgent:
                  learning_rate: float = 3e-4, discount_factor: float = 0.95,
                  gae_lambda: float = 0.95, clip_ratio: float = 0.2,
                  entropy_coefficient: float = 0.01, value_coefficient: float = 0.5,
-                 update_epochs: int = 4, minibatch_size: int = 64, hidden_size: int = 128):
+                 update_epochs: int = 4, minibatch_size: int = 64, hidden_size: int = 128,
+                 critic_state_size: int | None = None):
         try:
             import torch
         except ImportError as error:
@@ -22,6 +23,7 @@ class MAPPOAgent:
         self.torch = torch
         self.device = torch.device("cpu")
         self.state_size = state_size
+        self.critic_state_size = state_size if critic_state_size is None else critic_state_size
         self.agent_count = agent_count
         self.action_count = action_count
         self.discount_factor = discount_factor
@@ -42,7 +44,7 @@ class MAPPOAgent:
 
         self.actors = torch.nn.ModuleList([actor() for _ in range(agent_count)]).to(self.device)
         self.critic = torch.nn.Sequential(
-            torch.nn.Linear(state_size * agent_count, hidden_size), torch.nn.Tanh(),
+            torch.nn.Linear(self.critic_state_size * agent_count, hidden_size), torch.nn.Tanh(),
             torch.nn.Linear(hidden_size, hidden_size), torch.nn.Tanh(),
             torch.nn.Linear(hidden_size, agent_count),
         ).to(self.device)
@@ -58,14 +60,19 @@ class MAPPOAgent:
             raise ValueError("Each action mask must have configured length and a valid action")
         return logits.masked_fill(~masks, -torch.inf)
 
-    def act(self, observations, action_masks):
+    def act(self, observations, action_masks, critic_observations=None):
         """Sample one decentralized action per agent with centralized values."""
         torch = self.torch
         states = [tuple(float(x) for x in observation) for observation in observations]
+        separate_critic_observations = critic_observations is not None
+        critic_states = states if critic_observations is None else [
+            tuple(float(x) for x in observation) for observation in critic_observations]
+        if len(critic_states) != self.agent_count or any(len(state) != self.critic_state_size for state in critic_states):
+            raise ValueError("Central critic observations do not match the configured size")
         for index, state in enumerate(states):
             self.training_states[index].add(state)
         state_tensor = torch.as_tensor(states, dtype=torch.float32, device=self.device)
-        joint_state = state_tensor.reshape(1, -1)
+        joint_state = torch.as_tensor(critic_states, dtype=torch.float32, device=self.device).reshape(1, -1)
         masks = torch.as_tensor(action_masks, dtype=torch.bool, device=self.device)
         with torch.no_grad():
             values = self.critic(joint_state).squeeze(0)
@@ -77,13 +84,17 @@ class MAPPOAgent:
                 action = distribution.sample()
                 actions.append(int(action.item()))
                 log_probabilities.append(float(distribution.log_prob(action).item()))
-        return states, actions, log_probabilities, values.cpu().tolist(), masks.cpu().tolist()
+        result = (states, actions, log_probabilities, values.cpu().tolist(), masks.cpu().tolist())
+        return result + (critic_states,) if separate_critic_observations else result
 
     def remember(self, states, actions, rewards, log_probabilities, values, masks,
-                 active, global_terminal):
+                 active, global_terminal, critic_states=None):
+        critic_states = states if critic_states is None else critic_states
+        if len(critic_states) != self.agent_count or any(len(state) != self.critic_state_size for state in critic_states):
+            raise ValueError("Central critic observations do not match the configured size")
         self.rollout.append({"states": states, "actions": actions, "rewards": list(map(float, rewards)),
             "log_probabilities": log_probabilities, "values": list(map(float, values)),
-            "masks": masks, "active": list(map(bool, active)),
+            "masks": masks, "active": list(map(bool, active)), "critic_states": critic_states,
             "global_terminal": bool(global_terminal)})
 
     def select_actions(self, observations, action_masks, deterministic=True):
@@ -110,7 +121,8 @@ class MAPPOAgent:
         rows = self.rollout
         time_steps = len(rows)
         states = torch.tensor([row["states"] for row in rows], dtype=torch.float32, device=self.device)
-        joint_states = states.reshape(time_steps, -1)
+        joint_states = torch.tensor([row["critic_states"] for row in rows], dtype=torch.float32,
+                                    device=self.device).reshape(time_steps, -1)
         actions = torch.tensor([row["actions"] for row in rows], dtype=torch.int64, device=self.device)
         rewards = torch.tensor([row["rewards"] for row in rows], dtype=torch.float32, device=self.device)
         old_log_probabilities = torch.tensor([row["log_probabilities"] for row in rows], dtype=torch.float32, device=self.device)

@@ -1,0 +1,134 @@
+{
+  "environment": "frozen Study 3 v2 adverse external CO2, local reference, 40y",
+  "calibration_scales_frozen_from": "C:\\Users\\Barderus_Legion\\PycharmProjects\\regional-pollution-marl\\study_3_pollutant_dynamics\\results\\marl_reward_scale_learning_20261128_121601\\settings.json",
+  "calibration_seeds": [
+    200011,
+    200023,
+    200037
+  ],
+  "evaluation_seeds": [
+    100011,
+    100023,
+    100037
+  ],
+  "training_seeds": [
+    11,
+    23,
+    37
+  ],
+  "episodes": 1000,
+  "gamma": 0.95,
+  "followup_scope": {
+    "iql_ippo_modes": [
+      "local",
+      "mixed"
+    ],
+    "idqn_mappo_modes": [
+      "local",
+      "global",
+      "mixed"
+    ]
+  },
+  "formulations": [
+    "original",
+    "normalized_p95",
+    "normalized_p95_abs025"
+  ],
+  "algorithms": [
+    "iql",
+    "ippo",
+    "idqn",
+    "mappo"
+  ],
+  "environment_modified": false,
+  "normalization_scales": {
+    "edi_change": 0.8794049085299065,
+    "regional_risk_change": 0.0031337985837468496,
+    "global_risk_change": 0.007517980690077586
+  },
+  "reward_equations": {
+    "original": "local_i = dEDI_i - dRegionalRisk_i - 10*newRegionalCollapse_i - 20*globalCollapse; global = mean(local_i) - dGlobalRisk; mixed_i = 0.7*local_i + 0.3*global",
+    "normalized_p95": "Replace dEDI_i, dRegionalRisk_i, dGlobalRisk with each divided by the frozen p95 scales. Collapse costs are unchanged.",
+    "normalized_p95_abs025": "normalized_p95 plus -0.25*mean(next regional risk) - 0.25*next global risk in shared reward components."
+  },
+  "algorithm_hyperparameters": {
+    "iql": {
+      "learning_rate": 0.2,
+      "gamma": 0.95,
+      "epsilon_start": 1.0,
+      "epsilon_minimum": 0.05,
+      "epsilon_decay": "0.05 ** (1/1000)"
+    },
+    "idqn": {
+      "learning_rate": 0.001,
+      "gamma": 0.95,
+      "epsilon_start": 1.0,
+      "epsilon_minimum": 0.05,
+      "replay_buffer_size": 20000,
+      "batch_size": 64,
+      "learning_starts": 256,
+      "train_frequency": 4,
+      "target_update_frequency": 250,
+      "hidden_size": 128
+    },
+    "ippo": {
+      "learning_rate": 0.0003,
+      "gamma": 0.95,
+      "gae_lambda": 0.95,
+      "clip_ratio": 0.2,
+      "entropy_coefficient": 0.01,
+      "value_coefficient": 0.5,
+      "update_epochs": 4,
+      "minibatch_size": 64,
+      "hidden_size": 128
+    },
+    "mappo": {
+      "learning_rate": 0.0003,
+      "gamma": 0.95,
+      "gae_lambda": 0.95,
+      "clip_ratio": 0.2,
+      "entropy_coefficient": 0.01,
+      "value_coefficient": 0.5,
+      "update_epochs": 4,
+      "minibatch_size": 64,
+      "hidden_size": 128
+    }
+  },
+  "long_horizon_evaluation": {
+    "source_followup": "C:\\Users\\Barderus_Legion\\PycharmProjects\\regional-pollution-marl\\study_3_pollutant_dynamics\\results\\marl_reward_scale_followup_20261128_130739",
+    "source_initial_global_iql_ippo": "C:\\Users\\Barderus_Legion\\PycharmProjects\\regional-pollution-marl\\study_3_pollutant_dynamics\\results\\marl_reward_scale_learning_20261128_121601",
+    "horizons_years": [
+      40,
+      100,
+      200
+    ],
+    "training_seeds": [
+      11,
+      23,
+      37
+    ],
+    "evaluation_seeds": [
+      100011,
+      100023,
+      100037
+    ],
+    "formulations": [
+      "original",
+      "normalized_p95",
+      "normalized_p95_abs025"
+    ],
+    "baseline_policies": [
+      "maintain",
+      "development_only",
+      "prevention_only",
+      "cleanup_only",
+      "balanced_mitigation",
+      "threshold_based"
+    ],
+    "training_performed": false,
+    "environment_dynamics_modified": false,
+    "observation_action_and_reward_training_definitions_modified": false,
+    "event_sampling_note": "Each horizon uses the frozen 1% episode event probability; event year is drawn uniformly within that horizon.",
+    "observation_novelty_note": "Only IQL Q-table states are directly identifiable as absent from the saved training table. Neural checkpoints preserve parameter weights but not full training observation support."
+  }
+}

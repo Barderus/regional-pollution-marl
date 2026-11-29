@@ -1,8 +1,8 @@
-from study_3_pollutant_dynamics.config import EnvironmentConfig
-from study_3_pollutant_dynamics.integrated_environment_v2 import Study3IntegratedEnvironmentV2
-from study_3_pollutant_dynamics.pollutant_models import co2_concentration
-from study_3_pollutant_dynamics.scenario_parameters import get_parameters
-from study_3_pollutant_dynamics.severity import assess_pollutant_severity
+from study_3_pollutant_dynamics.configuration.config import EnvironmentConfig
+from study_3_pollutant_dynamics.environment.integrated_v2 import Study3IntegratedEnvironmentV2
+from study_3_pollutant_dynamics.environment.pollutant_models import co2_concentration
+from study_3_pollutant_dynamics.configuration.scenario_parameters import get_parameters
+from study_3_pollutant_dynamics.environment.severity import assess_pollutant_severity
 
 HORIZON = 40
 SECTORS = ("Agriculture", "Manufacturing", "Energy", "Technology", "Services")

@@ -5,12 +5,11 @@ from __future__ import annotations
 import csv
 import os
 
-from study_3_pollutant_dynamics.co2_pathways import EXTERNAL_PATHWAY_KEYFRAMES, external_emissions_path
-from study_3_pollutant_dynamics.config import EnvironmentConfig
-from study_3_pollutant_dynamics.environment import PollutantDynamicsEnvironment
-from study_3_pollutant_dynamics.integrated_environment_v2 import ACTION_NAMES_V2, Study3IntegratedEnvironmentV2
-from study_3_pollutant_dynamics.pollutant_models import co2_concentration
-from study_3_pollutant_dynamics.scenario_parameters import CO2_REFERENCE_EMISSIONS_GTCO2_YEAR, get_parameters
+
+from study_3_pollutant_dynamics.configuration.config import EnvironmentConfig
+from study_3_pollutant_dynamics.legacy.environment import PollutantDynamicsEnvironment
+from study_3_pollutant_dynamics.environment.integrated_v2 import ACTION_NAMES_V2, Study3IntegratedEnvironmentV2
+from study_3_pollutant_dynamics.configuration.scenario_parameters import CO2_REFERENCE_EMISSIONS_GTCO2_YEAR, get_parameters
 
 
 REGIONAL_REFERENCE = sum(CO2_REFERENCE_EMISSIONS_GTCO2_YEAR.values())

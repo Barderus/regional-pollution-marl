@@ -1,0 +1,95 @@
+{
+  "objective": "Measure saved actors' local action-probability sensitivity to one observation feature at a time.",
+  "source_checkpoints": "C:\\Users\\Barderus_Legion\\PycharmProjects\\regional-pollution-marl\\study_3_pollutant_dynamics\\results\\marl_information_availability_20261129_021213",
+  "environment": "Frozen Study 3 v2; reference local pollutants, adverse synthetic external CO2; actor probes use states visited by the saved policy.",
+  "algorithms": [
+    "IPPO",
+    "MAPPO"
+  ],
+  "profiles": [
+    "local_only",
+    "local_plus_global_pollution",
+    "local_plus_neighbor_information"
+  ],
+  "training_seeds": [
+    11,
+    23,
+    37
+  ],
+  "held_out_state_generation_seeds": [
+    100011,
+    100023,
+    100037
+  ],
+  "state_years_sampled": [
+    5,
+    15,
+    25,
+    35
+  ],
+  "matched_state_method": "At each sampled real policy state, replace one feature in the actor's encoded observation while every other feature and the original valid-action mask remain fixed. Recompute categorical action probabilities.",
+  "action_groups": [
+    "maintain",
+    "development",
+    "mitigation",
+    "preparedness",
+    "assistance"
+  ],
+  "probed_features": {
+    "local_only": [
+      "EDI",
+      "currency",
+      "PM2.5_ug_m3",
+      "Nitrate-N_mg_L",
+      "Lead_total_mg_kg",
+      "Lead_mobile_kg",
+      "regional_risk",
+      "collapse_countdown",
+      "permanent_damage",
+      "DPI",
+      "dominant_sector_index",
+      "sector_diversity",
+      "recovery_years_remaining"
+    ],
+    "local_plus_global_pollution": [
+      "EDI",
+      "currency",
+      "PM2.5_ug_m3",
+      "CO2_ppm",
+      "Nitrate-N_mg_L",
+      "Lead_total_mg_kg",
+      "Lead_mobile_kg",
+      "regional_risk",
+      "global_risk",
+      "collapse_countdown",
+      "permanent_damage",
+      "DPI",
+      "dominant_sector_index",
+      "sector_diversity",
+      "recovery_years_remaining"
+    ],
+    "local_plus_neighbor_information": [
+      "EDI",
+      "currency",
+      "PM2.5_ug_m3",
+      "Nitrate-N_mg_L",
+      "Lead_total_mg_kg",
+      "Lead_mobile_kg",
+      "regional_risk",
+      "collapse_countdown",
+      "permanent_damage",
+      "DPI",
+      "dominant_sector_index",
+      "sector_diversity",
+      "recovery_years_remaining",
+      "neighbor_1_EDI",
+      "neighbor_1_regional_risk",
+      "neighbor_2_EDI",
+      "neighbor_2_regional_risk"
+    ]
+  },
+  "unobserved_gaps": [
+    "Mitigation project status is not an actor observation and cannot be probed directly."
+  ],
+  "interpretation_warning": "Counterfactual feature values may be physically inconsistent with the rest of the state. Probes measure policy sensitivity, not causal environment response or beneficial behavior."
+}

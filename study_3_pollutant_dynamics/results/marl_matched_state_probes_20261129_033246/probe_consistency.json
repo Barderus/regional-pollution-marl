@@ -1,0 +1,7 @@
+{
+  "probe_rows": 273600,
+  "matched_feature_level_contexts": 54720,
+  "max_absolute_sum_of_family_probability_changes": 5.018214324081782e-07,
+  "interpretation": "The five action-family probability changes should sum to zero for each matched probe because they partition the masked action distribution.",
+  "passed_numerical_probability_mass_check": true
+}

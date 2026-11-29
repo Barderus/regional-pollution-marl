@@ -92,6 +92,10 @@ def plot_trajectories():
         file.write('</svg>\n')
 
 
+
+def axis_position(value, minimum, maximum, start, span):
+    return start + (value - minimum) / (maximum - minimum) * span
+
 def plot_uncertainty():
     for scenario, label in (("spillover_02", "0.2"), ("spillover_00", "0.0")):
         rows = read_csv(f"{OUTPUT_DIRECTORY}/{scenario}/policy_summary.csv")
@@ -108,16 +112,13 @@ def plot_uncertainty():
             min_load = min(value - sd for value, sd in zip(loads, load_sds)) - 1
             max_load = max(value + sd for value, sd in zip(loads, load_sds)) + 1
 
-            def x_position(value):
-                return 80 + (value - min_cost) / (max_cost - min_cost) * 620
-
             def y_position(value):
                 return 475 - (value - min_load) / (max_load - min_load) * 385
 
             for tick in range(5):
                 cost = min_cost + tick * (max_cost - min_cost) / 4
                 load = min_load + tick * (max_load - min_load) / 4
-                file.write(f'<text x="{x_position(cost):.1f}" y="497" text-anchor="middle">{cost:.0f}</text>\n')
+                file.write(f'<text x="{axis_position(cost, min_cost, max_cost, 80, 620):.1f}" y="497" text-anchor="middle">{cost:.0f}</text>\n')
                 file.write(f'<text x="70" y="{y_position(load)+4:.1f}" text-anchor="end">{load:.1f}</text>\n')
             file.write('<text x="280" y="535">Mitigation cost per episode</text>\n')
             file.write('<text transform="translate(19 370) rotate(-90)">Mean regional pollution</text>\n')
@@ -127,9 +128,9 @@ def plot_uncertainty():
                 load = float(row["mean_regional_pollution_mean"])
                 cost_sd = float(row["mitigation_cost_sd"])
                 load_sd = float(row["mean_regional_pollution_sd"])
-                x, y = x_position(cost), y_position(load)
-                file.write(f'<path d="M{x_position(cost-cost_sd):.1f} {y:.1f} '
-                           f'H{x_position(cost+cost_sd):.1f} M{x:.1f} {y_position(load-load_sd):.1f} '
+                x, y = axis_position(cost, min_cost, max_cost, 80, 620), y_position(load)
+                file.write(f'<path d="M{axis_position(cost-cost_sd, min_cost, max_cost, 80, 620):.1f} {y:.1f} '
+                           f'H{axis_position(cost+cost_sd, min_cost, max_cost, 80, 620):.1f} M{x:.1f} {y_position(load-load_sd):.1f} '
                            f'V{y_position(load+load_sd):.1f}" stroke="{COLORS[policy]}" '
                            f'stroke-width="2"/>\n')
                 file.write(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5" fill="{COLORS[policy]}"/>\n')
@@ -156,13 +157,10 @@ def plot_ablation():
             low -= padding
             high += padding
 
-            def x_position(value):
-                return left + 130 + (value - low) / (high - low) * 275
-
             title = "Mean pollution difference" if panel == 0 else "Mitigation cost difference"
             file.write(f'<text x="{left}" y="110">{title}</text>\n')
             if low <= 0 <= high:
-                x = x_position(0)
+                x = axis_position(0, low, high, left + 130, 275)
                 file.write(f'<path d="M{x:.1f} 140 V350" stroke="#aaa" stroke-dasharray="4 4"/>\n')
             for index, row in enumerate(panel_rows):
                 y = 170 + index * 85
@@ -171,10 +169,10 @@ def plot_ablation():
                 label = row["comparison"].replace("spillover_02_minus_00", "change in gap")
                 label = label.replace("spillover_02", "spillover 0.2").replace("spillover_00", "spillover 0.0")
                 file.write(f'<text x="{left}" y="{y+5}">{escape(label)}</text>\n')
-                file.write(f'<path d="M{x_position(mean-sd):.1f} {y} '
-                           f'H{x_position(mean+sd):.1f}" stroke="#1769aa" stroke-width="3"/>\n')
-                file.write(f'<circle cx="{x_position(mean):.1f}" cy="{y}" r="6" fill="#1769aa"/>\n')
-                file.write(f'<text x="{x_position(mean):.1f}" y="{y+26}" text-anchor="middle">{mean:.2f}</text>\n')
+                file.write(f'<path d="M{axis_position(mean-sd, low, high, left + 130, 275):.1f} {y} '
+                           f'H{axis_position(mean+sd, low, high, left + 130, 275):.1f}" stroke="#1769aa" stroke-width="3"/>\n')
+                file.write(f'<circle cx="{axis_position(mean, low, high, left + 130, 275):.1f}" cy="{y}" r="6" fill="#1769aa"/>\n')
+                file.write(f'<text x="{axis_position(mean, low, high, left + 130, 275):.1f}" y="{y+26}" text-anchor="middle">{mean:.2f}</text>\n')
         file.write('</svg>\n')
 
 

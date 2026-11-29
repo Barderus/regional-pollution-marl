@@ -1,5 +1,5 @@
 # Simple policies with the same local information as IQL
-import random
+
 
 def random_action(observation, rng):
     return rng.randrange(3)

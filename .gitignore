@@ -4,3 +4,20 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 .ipynb_checkpoints/
+.uv-cache/
+
+# New generated experiment runs stay local until selected outputs are reviewed.
+# Existing tracked results remain tracked; explicitly force-add selected results.
+/release_staging/
+/study_3_pollutant_dynamics/archive/research_package/
+study_*/results/marl_*/
+study_*/results/rl_*/
+study_*/results/*_current/
+results/cli_runs/
+
+# Keep tabular and structured experiment output local by default.
+# The visualization's episode JSON files are required to render its examples.
+*.csv
+*.json
+!study_3_pollutant_dynamics/visualization/data/
+!study_3_pollutant_dynamics/visualization/data/*.json

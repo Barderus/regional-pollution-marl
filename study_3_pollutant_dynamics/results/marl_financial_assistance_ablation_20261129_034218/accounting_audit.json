@@ -1,0 +1,12 @@
+{
+  "enabled_transfer_events": 30,
+  "total_debit": 1420.8049298698875,
+  "total_recipient_credit": 1278.7244368828988,
+  "total_transaction_cost": 142.08049298698876,
+  "debit_minus_credit_and_fee": -5.684341886080802e-14,
+  "all_transfer_rows_obey_90_10_split": true,
+  "disabled_training_and_evaluation_assistance_fraction_sum": 0.0,
+  "disabled_condition_uses_no_assistance_actions": true,
+  "all_fixed_baseline_masks_match": true,
+  "note": "The environment resolver's mass-balance residual is also checked internally each transfer year. This file audits the saved event ledger totals."
+}

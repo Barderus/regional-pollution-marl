@@ -1,0 +1,39 @@
+{
+  "objective": "Estimate the effect of allowing voluntary assistance actions under the same frozen dynamics.",
+  "environment": "Frozen v2 reference local pollutants, adverse synthetic external CO2, 40-year episodes.",
+  "environment_dynamics_modified": false,
+  "intervention": "The disabled condition masks assistance actions from policy selection; currency transfer equations, fee, and all other dynamics are unchanged.",
+  "reward_formulation": "normalized_p95",
+  "reward_modes": [
+    "local",
+    "global",
+    "mixed"
+  ],
+  "reward_equations_source": "marl_reward_scale_followup_experiment.reward_components; existing P95-normalized equations and fixed collapse penalties.",
+  "normalization_scales_frozen_from": "C:\\Users\\Barderus_Legion\\PycharmProjects\\regional-pollution-marl\\study_3_pollutant_dynamics\\results\\marl_reward_scale_learning_20261128_121601\\settings.json",
+  "normalization_scales": {
+    "edi_change": 0.8794049085299065,
+    "regional_risk_change": 0.0031337985837468496,
+    "global_risk_change": 0.007517980690077586,
+    "method": "p95 absolute per-step changes pooled across six deterministic policies and three calibration seeds; disjoint from train/evaluation seeds"
+  },
+  "algorithms": [
+    "ippo",
+    "mappo"
+  ],
+  "training_seeds": [
+    11,
+    23,
+    37
+  ],
+  "held_out_evaluation_seeds": [
+    100011,
+    100023,
+    100037
+  ],
+  "interaction_budget_environment_years": 40000,
+  "enabled_policies": "Reused saved normalized_p95 policies from the previous reward-scale experiments; their logged training interactions are within the same approximate budget and preserved in source folders.",
+  "disabled_policies": "Retrained from scratch for exactly 40,000 environment-year interactions (final episode overshoot under 40), same seeds, architecture, reward, observations, action indices, and feasible-action mask except assistance unavailable.",
+  "transfer_equations": "Donor pays 5% or 20% of start-year currency; recipient receives 90% of debit; 10% is an explicit transaction cost. Same-year incoming aid cannot fund outgoing aid.",
+  "interpretation": "Compare shared environmental/economic outcomes and transfers; transfer counts alone do not establish cooperation."
+}

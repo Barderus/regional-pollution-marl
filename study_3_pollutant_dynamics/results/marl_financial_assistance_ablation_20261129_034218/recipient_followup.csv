@@ -1,0 +1,4 @@
+algorithm,reward_mode,condition,recipient_region,transfer_count,next_year_develop_Services,most_common_next_year_action,next_year_mitigate_balanced,next_year_episode_ended,next_year_develop_Technology
+ippo,global,enabled,Northeast,6,6,develop_Services,,,
+ippo,global,enabled,South,21,15,develop_Services,3,3,
+ippo,mixed,enabled,West,3,,develop_Technology,,,3

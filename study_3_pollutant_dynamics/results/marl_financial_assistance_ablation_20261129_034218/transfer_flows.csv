@@ -1,0 +1,4 @@
+algorithm,reward_mode,condition,donor_region,recipient_region,transfer_events,unique_training_seeds,unique_evaluation_episodes,amount_debited_total,recipient_credit_total,transaction_cost_total,mean_donor_risk_before,mean_recipient_risk_before,mean_recipient_currency_before
+ippo,global,enabled,Midwest,Northeast,6,1,3,140.9539128,126.85852152,14.095391280000001,0.2519783920336522,0.20564261014045204,646.3023759191328
+ippo,global,enabled,West,South,21,1,3,1198.9132670698875,1079.0219403628987,119.89132670698875,0.3591023096230009,0.2543879147583757,493.5437544891185
+ippo,mixed,enabled,Northeast,West,3,1,3,80.93775000000001,72.843975,8.093775,0.2229576652681715,0.3520227174534354,645.81

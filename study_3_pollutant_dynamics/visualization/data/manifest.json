@@ -1,0 +1,149 @@
+{
+  "title": "Study 3 v2 episode recordings",
+  "episodes": [
+    {
+      "id": "ippo_local",
+      "label": "IPPO · local reward",
+      "file": "episode_01_ippo_local_seed_100011.json",
+      "algorithm": "ippo",
+      "reward_mode": "local",
+      "kind": "learned checkpoint",
+      "seed": 100011,
+      "years": 40,
+      "collapse": false,
+      "catastrophe": null
+    },
+    {
+      "id": "ippo_global",
+      "label": "IPPO · global reward",
+      "file": "episode_02_ippo_global_seed_100011.json",
+      "algorithm": "ippo",
+      "reward_mode": "global",
+      "kind": "learned checkpoint",
+      "seed": 100011,
+      "years": 40,
+      "collapse": false,
+      "catastrophe": null
+    },
+    {
+      "id": "ippo_mixed",
+      "label": "IPPO · mixed reward",
+      "file": "episode_03_ippo_mixed_seed_100011.json",
+      "algorithm": "ippo",
+      "reward_mode": "mixed",
+      "kind": "learned checkpoint",
+      "seed": 100011,
+      "years": 40,
+      "collapse": false,
+      "catastrophe": null
+    },
+    {
+      "id": "mappo_local",
+      "label": "MAPPO · local reward",
+      "file": "episode_04_mappo_local_seed_100011.json",
+      "algorithm": "mappo",
+      "reward_mode": "local",
+      "kind": "learned checkpoint",
+      "seed": 100011,
+      "years": 40,
+      "collapse": false,
+      "catastrophe": null
+    },
+    {
+      "id": "mappo_global",
+      "label": "MAPPO · global reward",
+      "file": "episode_05_mappo_global_seed_100011.json",
+      "algorithm": "mappo",
+      "reward_mode": "global",
+      "kind": "learned checkpoint",
+      "seed": 100011,
+      "years": 40,
+      "collapse": true,
+      "catastrophe": null
+    },
+    {
+      "id": "mappo_mixed",
+      "label": "MAPPO · mixed reward",
+      "file": "episode_06_mappo_mixed_seed_100011.json",
+      "algorithm": "mappo",
+      "reward_mode": "mixed",
+      "kind": "learned checkpoint",
+      "seed": 100011,
+      "years": 40,
+      "collapse": false,
+      "catastrophe": null
+    },
+    {
+      "id": "baseline_maintain",
+      "label": "Baseline · Maintain",
+      "file": "episode_07_baseline_maintain_seed_100011.json",
+      "algorithm": "deterministic",
+      "reward_mode": null,
+      "kind": "deterministic baseline",
+      "seed": 100011,
+      "years": 37,
+      "collapse": true,
+      "catastrophe": null
+    },
+    {
+      "id": "baseline_development_only",
+      "label": "Baseline · Development Only",
+      "file": "episode_08_baseline_development_only_seed_100011.json",
+      "algorithm": "deterministic",
+      "reward_mode": null,
+      "kind": "deterministic baseline",
+      "seed": 100011,
+      "years": 30,
+      "collapse": true,
+      "catastrophe": null
+    },
+    {
+      "id": "baseline_prevention_only",
+      "label": "Baseline · Prevention Only",
+      "file": "episode_09_baseline_prevention_only_seed_100011.json",
+      "algorithm": "deterministic",
+      "reward_mode": null,
+      "kind": "deterministic baseline",
+      "seed": 100011,
+      "years": 40,
+      "collapse": false,
+      "catastrophe": null
+    },
+    {
+      "id": "baseline_cleanup_only",
+      "label": "Baseline · Cleanup Only",
+      "file": "episode_10_baseline_cleanup_only_seed_100011.json",
+      "algorithm": "deterministic",
+      "reward_mode": null,
+      "kind": "deterministic baseline",
+      "seed": 100011,
+      "years": 40,
+      "collapse": false,
+      "catastrophe": null
+    },
+    {
+      "id": "baseline_balanced_mitigation",
+      "label": "Baseline · Balanced Mitigation",
+      "file": "episode_11_baseline_balanced_mitigation_seed_100011.json",
+      "algorithm": "deterministic",
+      "reward_mode": null,
+      "kind": "deterministic baseline",
+      "seed": 100011,
+      "years": 40,
+      "collapse": false,
+      "catastrophe": null
+    },
+    {
+      "id": "baseline_threshold_based",
+      "label": "Baseline · Threshold Based",
+      "file": "episode_12_baseline_threshold_based_seed_100011.json",
+      "algorithm": "deterministic",
+      "reward_mode": null,
+      "kind": "deterministic baseline",
+      "seed": 100011,
+      "years": 40,
+      "collapse": false,
+      "catastrophe": null
+    }
+  ]
+}

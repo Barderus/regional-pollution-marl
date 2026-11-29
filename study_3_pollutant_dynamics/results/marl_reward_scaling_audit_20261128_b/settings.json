@@ -1,0 +1,38 @@
+{
+  "environment": "Frozen Study 3 v2; local reference, adverse external CO2; 40-year horizon",
+  "policies": [
+    "maintain",
+    "development_only",
+    "prevention_only",
+    "cleanup_only",
+    "balanced_mitigation",
+    "threshold_based"
+  ],
+  "reward_modes": [
+    "local",
+    "global",
+    "mixed"
+  ],
+  "reward_coefficients_original": {
+    "pollution_weight": 1.0,
+    "mixed_local_weight": 0.7,
+    "regional_collapse_penalty": 10.0,
+    "global_collapse_penalty": 20.0
+  },
+  "normalization_scales_p95": {
+    "edi_change": 0.8794049085299065,
+    "regional_risk_change": 0.0031337985837468496,
+    "global_risk_change": 0.007517980690077586
+  },
+  "risk_barrier_equation": "phi(risk, tau) = 0 if risk <= .60*tau; otherwise min(1, ((risk-.60*tau)/(.40*tau))^2)",
+  "regional_threshold": 0.75,
+  "global_threshold": 0.65,
+  "collapse_costs_unchanged": {
+    "regional": 10.0,
+    "global": 20.0
+  },
+  "normalized_scale_method": "95th percentile absolute per-step component change across all six deterministic policies x three held-out seeds; no survival target used",
+  "counterfactual_protocol": "From threshold-policy adverse states, deep-copy the exact environment state, hold peer actions fixed to threshold policy actions, change only the target region action, and replay the same environment RNG state.",
+  "environment_modified": false,
+  "agent_training": false
+}

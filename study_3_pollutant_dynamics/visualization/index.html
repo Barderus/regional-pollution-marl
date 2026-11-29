@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Replay recorded Study 3 multi-agent environment episodes.">
+  <title>Study 3 | Environment Replay</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">STUDY 3 · V2 ENVIRONMENT</p>
+        <h1>Environment replay</h1>
+        <p class="subtitle">Watch recorded regional decisions and environmental changes over time.</p>
+      </div>
+      <div class="header-badge"><span class="live-dot"></span> Recorded episode</div>
+    </header>
+
+    <main>
+      <section class="selection-panel panel" aria-label="Episode selection and playback">
+        <div class="selectors">
+          <label>Policy
+            <select id="policy-select" aria-label="Select policy"></select>
+          </label>
+          <label>Episode seed
+            <select id="episode-select" aria-label="Select evaluation episode"></select>
+          </label>
+          <div class="metadata-chip" id="policy-kind">Loading recordings…</div>
+        </div>
+
+        <div class="playback-row">
+          <div class="transport-controls">
+            <button id="restart-button" class="icon-button" type="button" title="Restart episode" aria-label="Restart episode">↺</button>
+            <button id="previous-button" class="icon-button" type="button" title="Previous year" aria-label="Previous year">‹</button>
+            <button id="play-button" class="play-button" type="button" aria-label="Play episode">▶ <span>Play</span></button>
+            <button id="next-button" class="icon-button" type="button" title="Next year" aria-label="Next year">›</button>
+          </div>
+          <label class="speed-control">Playback speed
+            <select id="speed-select">
+              <option value="0.5">0.5×</option>
+              <option value="1" selected>1×</option>
+              <option value="2">2×</option>
+              <option value="5">5×</option>
+            </select>
+          </label>
+          <div class="timeline-wrap">
+            <div class="timeline-labels"><span>Year <strong id="current-year">0</strong></span><span>of <strong id="total-years">0</strong></span></div>
+            <input id="timeline" type="range" min="0" max="0" value="0" aria-label="Episode timeline">
+          </div>
+        </div>
+      </section>
+
+      <section class="global-grid" aria-label="Global episode information">
+        <article class="global-card panel global-risk-card">
+          <div class="metric-heading"><span class="metric-icon risk-icon">◎</span><span>Global pollution risk</span></div>
+          <div class="large-value"><span id="global-risk-value">—</span><small>/ 1.00</small></div>
+          <div class="meter risk-meter"><div id="global-risk-bar" class="meter-fill"></div><span id="global-risk-marker" class="threshold-marker"></span></div>
+          <div class="metric-foot"><span>Collapse threshold <b id="global-threshold">—</b></span><span id="global-countdown">No active countdown</span></div>
+        </article>
+        <article class="global-card panel">
+          <div class="metric-heading"><span class="metric-icon edi-icon">↗</span><span>Average regional EDI</span></div>
+          <div class="large-value"><span id="average-edi">—</span><small>/ 100</small></div>
+          <div class="meter edi-meter"><div id="average-edi-bar" class="meter-fill"></div></div>
+          <div class="metric-foot"><span>EDI is a synthetic index</span><span>Year <b id="year-badge">0</b></span></div>
+        </article>
+        <article class="global-card panel">
+          <div class="metric-heading"><span class="metric-icon status-icon">◉</span><span>Episode status</span></div>
+          <div id="episode-status" class="status-value">—</div>
+          <div id="episode-status-note" class="metric-note">—</div>
+          <div class="metric-foot"><span>Policy <b id="header-policy">—</b></span><span>Seed <b id="header-seed">—</b></span></div>
+        </article>
+        <article class="global-card panel catastrophe-card">
+          <div class="metric-heading"><span class="metric-icon event-icon">✦</span><span>Catastrophe</span></div>
+          <div id="catastrophe-name" class="event-value">No event</div>
+          <div id="catastrophe-detail" class="metric-note">No catastrophe recorded in this episode.</div>
+          <div class="metric-foot"><span>Current year</span><b id="catastrophe-year">—</b></div>
+        </article>
+      </section>
+      <section id="transfer-panel" class="transfer-panel panel" hidden aria-live="polite">
+        <div class="transfer-title">Financial assistance this year</div>
+        <div id="transfer-list" class="transfer-list"></div>
+      </section>
+
+      <section class="region-section">
+        <div class="section-heading">
+          <div><p class="eyebrow">REGIONAL SNAPSHOT</p><h2>Four agents, one shared atmosphere</h2></div>
+          <div class="legend"><span><i class="legend-dot lower"></i>Lower risk</span><span><i class="legend-dot higher"></i>Higher risk</span></div>
+        </div>
+        <div class="region-map" id="region-map">
+          <svg class="connection-lines" viewBox="0 0 1000 500" preserveAspectRatio="none" aria-hidden="true">
+            <line x1="250" y1="125" x2="750" y2="125"></line>
+            <line x1="750" y1="125" x2="250" y2="375"></line>
+            <line x1="750" y1="125" x2="750" y2="375"></line>
+            <line x1="250" y1="375" x2="750" y2="375"></line>
+          </svg>
+          <article class="region-card" data-region="Northeast" aria-label="Northeast region"></article>
+          <article class="region-card" data-region="Midwest" aria-label="Midwest region"></article>
+          <article class="region-card" data-region="South" aria-label="South region"></article>
+          <article class="region-card" data-region="West" aria-label="West region"></article>
+        </div>
+        <p class="topology-note">Lines show the model’s coarse regional adjacency used for catastrophe footprints. They do not represent pollutant transfer or measured geographic flows.</p>
+      </section>
+
+      <section class="trend-section panel">
+        <div class="section-heading trend-heading">
+          <div><p class="eyebrow">EPISODE TRAJECTORY</p><h2 id="trend-title">Global pollution risk</h2></div>
+          <label class="chart-select">Show
+            <select id="chart-metric"><option value="global_risk">Global pollution risk</option><option value="CO2_ppm">Shared CO₂ concentration</option></select>
+          </label>
+        </div>
+        <div class="chart-wrap">
+          <svg id="trend-chart" viewBox="0 0 900 190" role="img" aria-label="Episode metric over time"></svg>
+        </div>
+        <p id="chart-scale-note" class="chart-note">Values are taken from the recorded episode. No transitions are recalculated in the browser.</p>
+      </section>
+      <footer class="page-footer">
+        <span>Synthetic research environment · Not a forecast</span>
+        <span id="source-note">Values shown are recorded states.</span>
+      </footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+{
+  "objective": "Evaluate heterogeneous regional priorities against a homogeneous balanced team.",
+  "environment": "Frozen Study 3 v2 adverse external CO2, local reference, 40-year episodes",
+  "interaction_budget_environment_years": 40000,
+  "maximum_episodes_to_reach_budget": 1100,
+  "training_seeds": [
+    11,
+    23,
+    37
+  ],
+  "held_out_evaluation_seeds": [
+    100011,
+    100023,
+    100037
+  ],
+  "calibration_seeds": [
+    200011,
+    200023,
+    200037
+  ],
+  "algorithms": [
+    "IPPO",
+    "MAPPO"
+  ],
+  "reward_formulation": "P95-normalized component scores with fixed collapse penalties",
+  "normalization_scales_frozen_from": "C:\\Users\\Barderus_Legion\\PycharmProjects\\regional-pollution-marl\\study_3_pollutant_dynamics\\results\\marl_reward_scale_learning_20261128_121601\\settings.json",
+  "normalization_scales": {
+    "edi_change": 0.8794049085299065,
+    "regional_risk_change": 0.0031337985837468496,
+    "global_risk_change": 0.007517980690077586,
+    "method": "p95 absolute per-step changes pooled across six deterministic policies and three calibration seeds; disjoint from train/evaluation seeds"
+  },
+  "finance_normalization_p95_absolute_delta_currency": 124.9626511638728,
+  "finance_calibration_method": "95th percentile of absolute annual regional currency changes under six deterministic baselines across the designated calibration seeds; frozen before training/evaluation.",
+  "equations": {
+    "economic": "(EDI_next - EDI_previous) / frozen_p95_EDI_change",
+    "environment": "-0.5*(regional_risk_change/frozen_p95_regional_risk_change) - 0.5*(global_risk_change/frozen_p95_global_risk_change)",
+    "finance": "(currency_next - currency_previous) / calibration_p95_absolute_currency_change",
+    "regional_reward": "w_economic*economic + w_environment*environment + w_finance*finance - 10*new_regional_collapse - 20*global_collapse",
+    "homogeneous_weights": {
+      "economic": 0.4,
+      "environment": 0.4,
+      "finance": 0.2
+    },
+    "heterogeneous_mean_weights": {
+      "economic": 0.4,
+      "environment": 0.4,
+      "finance": 0.2
+    }
+  },
+  "profiles": {
+    "economic_development": {
+      "economic": 0.7,
+      "environment": 0.2,
+      "finance": 0.1
+    },
+    "environmental_sustainability": {
+      "economic": 0.2,
+      "environment": 0.7,
+      "finance": 0.1
+    },
+    "financial_accumulation": {
+      "economic": 0.25,
+      "environment": 0.25,
+      "finance": 0.5
+    },
+    "balanced": {
+      "economic": 0.45,
+      "environment": 0.45,
+      "finance": 0.1
+    },
+    "homogeneous_team_mean": {
+      "economic": 0.4,
+      "environment": 0.4,
+      "finance": 0.2
+    }
+  },
+  "rotations": {
+    "0": {
+      "Northeast": "economic_development",
+      "Midwest": "environmental_sustainability",
+      "South": "financial_accumulation",
+      "West": "balanced"
+    },
+    "1": {
+      "Northeast": "environmental_sustainability",
+      "Midwest": "financial_accumulation",
+      "South": "balanced",
+      "West": "economic_development"
+    },
+    "2": {
+      "Northeast": "financial_accumulation",
+      "Midwest": "balanced",
+      "South": "economic_development",
+      "West": "environmental_sustainability"
+    },
+    "3": {
+      "Northeast": "balanced",
+      "Midwest": "economic_development",
+      "South": "environmental_sustainability",
+      "West": "financial_accumulation"
+    }
+  },
+  "environment_modified": false,
+  "action_space_modified": false,
+  "observation_space_modified": false,
+  "policy_execution": "decentralized actors; MAPPO critic centralized during training only",
+  "budget_note": "All conditions use a fixed 40,000 environment-year interaction budget per seed. Episodes run to global collapse or the 40-year time limit; final-episode overshoot is at most 39 environment-year interactions and actual totals are logged."
+}

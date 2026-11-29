@@ -1,0 +1,109 @@
+{
+  "objective": "Checkpoint-only robustness evaluation; no training and no dynamic parameter tuning.",
+  "environment_dynamics_modified": false,
+  "agents_retrained": false,
+  "training_checkpoint_conditions": "frozen adverse synthetic external CO2; local reference; normalized_p95; original observation/action/reward setup",
+  "checkpoint_sources": {
+    "IPPO_global": "C:\\Users\\Barderus_Legion\\PycharmProjects\\regional-pollution-marl\\study_3_pollutant_dynamics\\results\\marl_reward_scale_learning_20261128_121601",
+    "remaining": "C:\\Users\\Barderus_Legion\\PycharmProjects\\regional-pollution-marl\\study_3_pollutant_dynamics\\results\\marl_reward_scale_followup_20261128_130739"
+  },
+  "algorithms": [
+    "ippo",
+    "mappo"
+  ],
+  "reward_modes": [
+    "local",
+    "global",
+    "mixed"
+  ],
+  "formulation": "normalized_p95",
+  "training_seeds": [
+    11,
+    23,
+    37
+  ],
+  "held_out_evaluation_seeds": [
+    100011,
+    100023,
+    100037
+  ],
+  "horizon_years": 40,
+  "external_co2_conditions": [
+    "favorable",
+    "reference",
+    "adverse",
+    "extreme"
+  ],
+  "initial_state_stress_tests": {
+    "baseline": {
+      "local_pollutant_multiplier": 1.0,
+      "initial_co2_ppm": null,
+      "currency_multiplier": 1.0
+    },
+    "lower_pollution": {
+      "local_pollutant_multiplier": 0.75,
+      "initial_co2_ppm": 400.0,
+      "currency_multiplier": 1.0
+    },
+    "higher_pollution": {
+      "local_pollutant_multiplier": 1.25,
+      "initial_co2_ppm": 500.0,
+      "currency_multiplier": 1.0
+    },
+    "lower_currency": {
+      "local_pollutant_multiplier": 1.0,
+      "initial_co2_ppm": null,
+      "currency_multiplier": 0.5
+    },
+    "higher_currency": {
+      "local_pollutant_multiplier": 1.0,
+      "initial_co2_ppm": null,
+      "currency_multiplier": 1.5
+    }
+  },
+  "forced_catastrophe_stress_tests": {
+    "hazards": [
+      "Drought",
+      "Flood",
+      "Hurricane",
+      "Tornado",
+      "Wildfire",
+      "Winter storm",
+      "Earthquake",
+      "Tsunami",
+      "Volcanic eruption"
+    ],
+    "severities": [
+      "low",
+      "high"
+    ],
+    "year": 5,
+    "region_by_hazard": {
+      "Drought": "South",
+      "Flood": "South",
+      "Hurricane": "South",
+      "Tornado": "South",
+      "Wildfire": "West",
+      "Winter storm": "Midwest",
+      "Earthquake": "West",
+      "Tsunami": "West",
+      "Volcanic eruption": "West"
+    },
+    "classification": "controlled synthetic stress tests, not calibrated catastrophe forecasts"
+  },
+  "baseline_policies": [
+    "maintain",
+    "development_only",
+    "prevention_only",
+    "cleanup_only",
+    "balanced_mitigation",
+    "threshold_based"
+  ],
+  "observation_and_action_spaces": "Unchanged checkpoint-compatible 18 numerical features and original action index set with normal feasibility masks.",
+  "scenario_count": 27,
+  "learned_scenario_count": 27,
+  "deterministic_baseline_scenario_count": 27,
+  "evaluation_episode_count_learned": 1458,
+  "evaluation_episode_count_deterministic": 486,
+  "deterministic_baselines_include_forced_catastrophes": true
+}

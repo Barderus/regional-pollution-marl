@@ -1,0 +1,19 @@
+scenario,episodes,collapse_rate,mean_EDI,final_risk,triggered
+Drought_high,54,0.0556,90.2655,0.658,1.0
+Drought_low,54,0.0556,91.5552,0.6598,1.0
+Earthquake_high,54,0.0556,90.7538,0.6588,1.0
+Earthquake_low,54,0.0,91.7968,0.6601,1.0
+Flood_high,54,0.0556,90.2632,0.658,1.0
+Flood_low,54,0.0556,91.5542,0.6598,1.0
+Hurricane_high,54,0.0556,90.2632,0.658,1.0
+Hurricane_low,54,0.0556,91.5542,0.6598,1.0
+Tornado_high,54,0.0556,90.2655,0.658,1.0
+Tornado_low,54,0.0556,91.5552,0.6598,1.0
+Tsunami_high,54,0.0556,90.7527,0.6588,1.0
+Tsunami_low,54,0.0,91.7968,0.6601,1.0
+Volcanic eruption_high,54,0.0556,90.7537,0.6588,1.0
+Volcanic eruption_low,54,0.0,91.7968,0.6601,1.0
+Wildfire_high,54,0.0556,90.7537,0.6588,1.0
+Wildfire_low,54,0.0,91.7968,0.6601,1.0
+Winter storm_high,54,0.1111,90.2033,0.6576,1.0
+Winter storm_low,54,0.0556,91.5549,0.6598,1.0

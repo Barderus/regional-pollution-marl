@@ -1,0 +1,46 @@
+{
+  "objective": "Test whether IPPO trained with 100-year maximum episodes learns behavior that transfers beyond the original 40-year horizon.",
+  "environment": "Frozen Study 3 v2 adverse external CO2, local reference",
+  "training_horizon_years": 100,
+  "evaluation_horizons_years": [
+    40,
+    100,
+    200
+  ],
+  "training_seeds": [
+    11,
+    23,
+    37
+  ],
+  "held_out_evaluation_seeds": [
+    100011,
+    100023,
+    100037
+  ],
+  "reward_mode": "global",
+  "reward_formulation": "normalized_p95",
+  "normalization_scales_frozen_from": "C:\\Users\\Barderus_Legion\\PycharmProjects\\regional-pollution-marl\\study_3_pollutant_dynamics\\results\\marl_reward_scale_learning_20261128_121601\\settings.json",
+  "normalization_scales": {
+    "edi_change": 0.8794049085299065,
+    "regional_risk_change": 0.0031337985837468496,
+    "global_risk_change": 0.007517980690077586,
+    "method": "p95 absolute per-step changes pooled across six deterministic policies and three calibration seeds; disjoint from train/evaluation seeds"
+  },
+  "episodes_per_seed": 1000,
+  "gamma": 0.95,
+  "ppo_hyperparameters": {
+    "learning_rate": 0.0003,
+    "gae_lambda": 0.95,
+    "clip_ratio": 0.2,
+    "entropy_coefficient": 0.01,
+    "value_coefficient": 0.5,
+    "update_epochs": 4,
+    "minibatch_size": 64,
+    "hidden_size": 128
+  },
+  "environment_modified": false,
+  "reward_modified": false,
+  "observations_modified": false,
+  "action_space_modified": false,
+  "training_comparison_note": "Existing 40-year P95 IPPO global checkpoints are reused as the control. Each condition uses 1000 training episodes; realized environment interaction counts are reported because collapse can end an episode early."
+}

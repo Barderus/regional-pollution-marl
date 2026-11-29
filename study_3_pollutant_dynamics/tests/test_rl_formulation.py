@@ -1,18 +1,18 @@
 """Focused checks for the Study 3 tabular RL formulation."""
 
-from study_3_pollutant_dynamics.config import EnvironmentConfig
-from study_3_pollutant_dynamics.integrated_environment import Study3IntegratedEnvironment
-from study_3_pollutant_dynamics.rl_formulation import (ACTION_NAMES, STATE_BIN_EDGES, build_no_action_reference,
+from study_3_pollutant_dynamics.configuration.config import EnvironmentConfig
+from study_3_pollutant_dynamics.legacy.integrated_environment import Study3IntegratedEnvironment
+from study_3_pollutant_dynamics.legacy.rl_formulation import (ACTION_NAMES, STATE_BIN_EDGES, build_no_action_reference,
                                                         calculate_reward_components, decode_actions, encode_observation,
                                                         rewards_for_mode)
-from study_3_pollutant_dynamics.rl_experiments import (evaluate_agent_policy, make_state_encoder,
+from study_3_pollutant_dynamics.training.rl_experiments import (evaluate_agent_policy, make_state_encoder,
                                                        train_agents_across_scenarios,
                                                        train_agents_with_checkpoints)
-from study_3_pollutant_dynamics.scenario_parameters import get_parameters
+from study_3_pollutant_dynamics.configuration.scenario_parameters import get_parameters
 import os
 
-from study_3_pollutant_dynamics.agents import TabularQLearner
-from study_3_pollutant_dynamics.train import load_q_table, save_q_table, train_agents
+from study_3_pollutant_dynamics.agents.tabular import TabularQLearner
+from study_3_pollutant_dynamics.training.tabular import load_q_table, save_q_table, train_agents
 
 
 def _require(condition, message):

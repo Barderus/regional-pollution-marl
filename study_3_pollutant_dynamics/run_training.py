@@ -8,21 +8,21 @@ import json
 import os
 from datetime import datetime
 
-from study_3_pollutant_dynamics.agents import TabularQLearner
-from study_3_pollutant_dynamics.config import EnvironmentConfig
-from study_3_pollutant_dynamics.policy_evaluation import run_fixed_policy_episode
-from study_3_pollutant_dynamics.rl_experiments import (_make_environment, evaluate_agent_policy,
+from study_3_pollutant_dynamics.agents.tabular import TabularQLearner
+from study_3_pollutant_dynamics.configuration.config import EnvironmentConfig
+from study_3_pollutant_dynamics.training.policy_evaluation import run_fixed_policy_episode
+from study_3_pollutant_dynamics.training.rl_experiments import (_make_environment, evaluate_agent_policy,
                                                        make_state_encoder, summarize_episode_metrics,
                                                        summarize_v2_episode_metrics,
                                                        train_agents_across_scenarios, train_agents_with_checkpoints)
-from study_3_pollutant_dynamics.rl_formulation import (ACTION_NAMES, STATE_BIN_EDGES, build_no_action_reference,
+from study_3_pollutant_dynamics.legacy.rl_formulation import (ACTION_NAMES, STATE_BIN_EDGES, build_no_action_reference,
                                                        decode_actions, make_reward_function)
-from study_3_pollutant_dynamics.train import load_q_table, save_q_table
-from study_3_pollutant_dynamics.integrated_environment_v2 import Study3IntegratedEnvironmentV2
-from study_3_pollutant_dynamics.scenario_parameters import get_parameters
-from study_3_pollutant_dynamics.rl_formulation_v2 import (ACTION_NAMES_V2, STATE_BIN_EDGES_V2,
+from study_3_pollutant_dynamics.training.tabular import load_q_table, save_q_table
+from study_3_pollutant_dynamics.environment.integrated_v2 import Study3IntegratedEnvironmentV2
+from study_3_pollutant_dynamics.configuration.scenario_parameters import get_parameters
+from study_3_pollutant_dynamics.training.formulation_v2 import (ACTION_NAMES_V2, STATE_BIN_EDGES_V2,
                                                          decode_actions_v2, make_reward_function_v2,
-                                                         make_state_encoder_v2, encode_dqn_observation_v2)
+                                                         make_state_encoder_v2)
 
 
 RUNS_DIRECTORY = "../results/cli_runs"
@@ -256,7 +256,7 @@ def train_v2_tabular_model(settings):
 
 
 def train_dqn_model(settings):
-    from study_3_pollutant_dynamics.dqn_training import train_dqn_agents
+    from study_3_pollutant_dynamics.training.dqn import train_dqn_agents
     environments, reward_functions = _make_training_context(settings)
 
     training_options = {"learning_rate": settings["learning_rate"],
@@ -278,7 +278,7 @@ def train_dqn_model(settings):
 
 
 def train_ppo_model(settings):
-    from study_3_pollutant_dynamics.ppo_training import train_ppo_agents
+    from study_3_pollutant_dynamics.training.ppo import train_ppo_agents
     environments, reward_functions = _make_training_context(settings)
 
     training_options = {key: settings[key] for key in PPO_SETTINGS}
@@ -377,9 +377,9 @@ def load_saved_model(settings):
         ppo_state_encoder = reference_environment.encode_agent_observation
 
     if settings["algorithm"] == "independent_dqn":
-        from study_3_pollutant_dynamics.dqn_agent import DQNAgent
+        from study_3_pollutant_dynamics.agents.dqn import DQNAgent
     elif settings["algorithm"] == "independent_ppo":
-        from study_3_pollutant_dynamics.ppo_agent import PPOAgent
+        from study_3_pollutant_dynamics.agents.ppo import PPOAgent
 
     for region in range(4):
         if settings["algorithm"] == "independent_dqn":
@@ -415,10 +415,10 @@ def evaluate_saved_model(run_directory, settings):
     dqn_evaluator = None
 
     if settings["algorithm"] == "independent_dqn":
-        from study_3_pollutant_dynamics.dqn_training import evaluate_dqn_agents
+        from study_3_pollutant_dynamics.training.dqn import evaluate_dqn_agents
         dqn_evaluator = evaluate_dqn_agents
     elif settings["algorithm"] == "independent_ppo":
-        from study_3_pollutant_dynamics.ppo_training import evaluate_ppo_agents
+        from study_3_pollutant_dynamics.training.ppo import evaluate_ppo_agents
         ppo_evaluator = evaluate_ppo_agents
     scenarios = choose_option("Evaluate under which pollution conditions? ",
                               {"1": "Low", "2": "Reference", "3": "High", "4": "All three"}, "4")

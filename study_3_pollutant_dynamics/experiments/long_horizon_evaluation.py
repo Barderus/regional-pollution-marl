@@ -161,6 +161,7 @@ def _slope(values: list[float]) -> float | None:
     denominator = sum((index - xbar) ** 2 for index in range(len(values)))
     if denominator == 0:
         return 0.0
+    # This is the ordinary least-squares trend per year over the supplied window.
     return sum((index - xbar) * (value - ybar) for index, value in enumerate(values)) / denominator
 
 

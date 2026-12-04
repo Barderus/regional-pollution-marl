@@ -1,8 +1,5 @@
 """Matched IQL/IDQN-baseline PPO comparison on frozen Study 3 v2.
 
-Run from repository root:
-    python -u -m study_3_pollutant_dynamics.experiments.ppo_comparison
-
 IPPO is trained first for all reward modes, followed by MAPPO. Output is saved
 to a new timestamped experiment folder and never overwrites prior results.
 """

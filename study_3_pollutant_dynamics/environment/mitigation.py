@@ -41,6 +41,7 @@ def validate_mitigation_parameters(project_parameters, prevention_fraction_cap=P
 def project_is_active(project, year, project_parameters=None):
     project_parameters = MITIGATION_PROJECTS if project_parameters is None else project_parameters
     parameters = project_parameters[project["category"]][project["pollutant"]]
+    # Benefits begin after the project delay and expire after its persistence window.
     active_year = project["investment_year"] + parameters["delay_years"]
     final_active_year = active_year + parameters["persistence_years"]
     is_active = active_year <= year < final_active_year
@@ -83,6 +84,7 @@ def cleanup_capacity(projects, year, pollutant, reference_emissions, initial_sto
     project_parameters = project_parameters["cleanup"][pollutant]
 
     if pollutant == "CO2":
+        # CO2 capacity scales with reference emissions; other cleanup scales with initial stock.
         capacity = (reference_emissions * project_parameters["capacity_fraction_reference_emissions"] * active_count)
     else:
         capacity = (initial_stock * project_parameters["capacity_fraction_initial_stock"] * active_count)

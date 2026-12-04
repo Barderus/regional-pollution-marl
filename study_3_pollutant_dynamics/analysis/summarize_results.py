@@ -35,6 +35,7 @@ def summarize(results_directory):
             year = int(row["year"])
             if year in seen_years:
                 continue
+            # The same annual transfer ledger is repeated once per region in the trace.
             seen_years.add(year)
             for transfer in json.loads(row["assistance_ledger"]):
                 if transfer["accepted"]:

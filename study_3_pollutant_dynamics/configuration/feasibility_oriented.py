@@ -9,8 +9,7 @@ EXTERNAL_EMISSION_SCALES = (1.0, 0.5, 0.25, 0.0)
 CO2_CLEANUP_CAPACITY_FRACTIONS = (0.005, 0.15, 0.30, 0.50)
 
 
-def apply_feasibility_overlay(environment, external_emission_scale,
-                              co2_cleanup_capacity_fraction):
+def apply_feasibility_overlay(environment, external_emission_scale, co2_cleanup_capacity_fraction):
     """Apply the sensitivity factors to a single environment instance.
 
     Catastrophes are disabled for this deterministic feasibility screen, as
@@ -24,10 +23,11 @@ def apply_feasibility_overlay(environment, external_emission_scale,
     if not 0.0 <= co2_cleanup_capacity_fraction <= 1.0:
         raise ValueError("CO2 cleanup capacity fraction must be in [0, 1]")
 
-    environment.config.co2["external_emissions_gtco2_year"] = [
-        float(value) * external_emission_scale
-        for value in environment.config.co2["external_emissions_gtco2_year"]
-    ]
+    # Apply factors to this environment copy without changing shared baselines.
+    scaled_external_emissions = []
+    for value in environment.config.co2["external_emissions_gtco2_year"]:
+        scaled_external_emissions.append(float(value) * external_emission_scale)
+    environment.config.co2["external_emissions_gtco2_year"] = scaled_external_emissions
     environment.parameters["mitigation_projects"]["cleanup"]["CO2"][
         "capacity_fraction_reference_emissions"
     ] = co2_cleanup_capacity_fraction

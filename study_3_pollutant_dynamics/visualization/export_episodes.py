@@ -8,15 +8,15 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from study_3_pollutant_dynamics.catastrophes import REGIONAL_NEIGHBORS
-from study_3_pollutant_dynamics.environment_v2_parameters import REGIONS
-from study_3_pollutant_dynamics.integrated_environment_v2 import ACTION_NAMES_V2
-from study_3_pollutant_dynamics.marl_controlled_learning_experiment import baseline_action
-from study_3_pollutant_dynamics.marl_financial_assistance_ablation import (
-    FORMULATION, INITIAL_RESULTS, FOLLOWUP_RESULTS, load_enabled_agents,
+from study_3_pollutant_dynamics.environment.catastrophes import REGIONAL_NEIGHBORS
+from study_3_pollutant_dynamics.configuration.environment_v2_parameters import REGIONS
+from study_3_pollutant_dynamics.environment.integrated_v2 import ACTION_NAMES_V2
+from study_3_pollutant_dynamics.experiments.controlled_learning import baseline_action
+from study_3_pollutant_dynamics.experiments.financial_assistance import (
+    FORMULATION, INITIAL_RESULTS, load_enabled_agents,
 )
-from study_3_pollutant_dynamics.marl_reward_scale_followup_experiment import reward_components
-from study_3_pollutant_dynamics.marl_reward_scale_learning_experiment import EVAL_SEEDS
+from study_3_pollutant_dynamics.experiments.reward_scale_followup import reward_components
+from study_3_pollutant_dynamics.experiments.reward_scale_learning import EVAL_SEEDS
 from study_3_pollutant_dynamics.run_training import _make_environment_v2
 
 
@@ -172,7 +172,7 @@ def state_record(env, observations, year, info=None, actions=None, rewards=None)
 
 
 def policy_catalog(scales):
-    from study_3_pollutant_dynamics.marl_financial_assistance_ablation import (
+    from study_3_pollutant_dynamics.experiments.financial_assistance import (
         make_env as make_loading_env,
     )
     checkpoint_env = make_loading_env()

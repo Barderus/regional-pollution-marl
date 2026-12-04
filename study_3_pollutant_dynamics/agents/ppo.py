@@ -115,6 +115,7 @@ class PPOAgent:
         next_advantage = 0.0
         next_value = 0.0
         for index in range(len(rewards) - 1, -1, -1):
+            # Continuation gates both value bootstrapping and the GAE trace at episode ends.
             continuation = 1.0 - terminals[index]
             delta = rewards[index] + self.discount_factor * next_value * continuation - values[index]
             next_advantage = delta + self.discount_factor * self.gae_lambda * continuation * next_advantage

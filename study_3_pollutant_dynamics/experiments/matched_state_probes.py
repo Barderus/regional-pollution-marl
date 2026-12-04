@@ -102,6 +102,7 @@ def policy_probabilities(agent, algorithm, region, profile, view, action_mask):
         else:
             actor = agent.actors[region]
             logits = actor["head"](actor["body"](state))
+        # Keep infeasible actions out of the probability mass before grouping actions.
         probabilities = torch.softmax(logits.masked_fill(~mask.unsqueeze(0), -torch.inf), dim=-1)[0]
     values = probabilities.cpu().tolist()
     return {family: sum(values[i] for i, action in enumerate(ACTION_NAMES_V2) if predicate(action))

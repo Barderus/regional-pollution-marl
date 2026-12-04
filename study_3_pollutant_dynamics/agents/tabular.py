@@ -38,6 +38,7 @@ class TabularQLearner:
         values = self.q_values.get(state, [0.0] * self.action_count)
         best_action = actions[0]
 
+        # Keeping the first maximum makes greedy tie-breaking deterministic.
         for action in actions[1:]:
             if values[action] > values[best_action]:
                 best_action = action
@@ -52,6 +53,7 @@ class TabularQLearner:
         learning_rate = self.learning_rate / math.sqrt(visits)
 
         if terminal:
+            # Terminal transitions have no future value to bootstrap from.
             target = reward
         else:
             valid_actions = self._valid_actions(next_valid_actions)

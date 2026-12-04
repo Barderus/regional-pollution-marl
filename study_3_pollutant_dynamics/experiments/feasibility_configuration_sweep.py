@@ -5,16 +5,11 @@ emissions and CO2-cleanup-capacity factors are applied. Four deterministic
 controller families are evaluated across the four existing external paths.
 No RL training is performed.
 
-Run from the repository root:
-
-    uv run python -m study_3_pollutant_dynamics.experiments.feasibility_configuration_sweep
 """
-from __future__ import annotations
-
 import csv
 import json
+import os
 from datetime import datetime
-from pathlib import Path
 
 from study_3_pollutant_dynamics.configuration.feasibility_oriented import (
     CO2_CLEANUP_CAPACITY_FRACTIONS,
@@ -26,8 +21,10 @@ from study_3_pollutant_dynamics.experiments import feasibility_search as base
 from study_3_pollutant_dynamics.run_training import _make_environment_v2
 
 
-ROOT = Path(__file__).resolve().parents[1]
-OUTPUT = ROOT / "results" / f"feasibility_configuration_sweep_{datetime.now().strftime('%Y%m%d_%H%M%S')}"
+OUTPUT = (
+    "study_3_pollutant_dynamics/results/feasibility_configuration_sweep_"
+    f"{datetime.now().strftime('%Y%m%d_%H%M%S')}"
+)
 DISCOVERY_SEED = 100011
 VALIDATION_SEEDS = (100023, 100037)
 EXTERNAL_PATHWAYS = ("favorable", "reference", "adverse", "extreme")
@@ -44,10 +41,14 @@ def controller_specs():
             "controller_id": "frozen_best_F159",
             "kind": "centralized_feedback",
             "spec": {
-                "kind": "centralized_full_state", "profile": "full_state",
-                "sector": "Technology", "mitigation_action": "mitigate_balanced",
-                "mitigation_slots": 4, "local_risk_trigger": 0.45,
-                "co2_trigger_ppm": 700.0, "sector_target_share": 0.80,
+                "kind": "centralized_full_state",
+                "profile": "full_state",
+                "sector": "Technology",
+                "mitigation_action": "mitigate_balanced",
+                "mitigation_slots": 4,
+                "local_risk_trigger": 0.45,
+                "co2_trigger_ppm": 700.0,
+                "sector_target_share": 0.80,
                 "candidate_id": "F159",
             },
         },
@@ -55,10 +56,14 @@ def controller_specs():
             "controller_id": "centralized_threshold_420_slots2",
             "kind": "centralized_feedback",
             "spec": {
-                "kind": "centralized_full_state", "profile": "full_state",
-                "sector": "Technology", "mitigation_action": "mitigate_balanced",
-                "mitigation_slots": 2, "local_risk_trigger": 0.45,
-                "co2_trigger_ppm": 420.0, "sector_target_share": 1.0,
+                "kind": "centralized_full_state",
+                "profile": "full_state",
+                "sector": "Technology",
+                "mitigation_action": "mitigate_balanced",
+                "mitigation_slots": 2,
+                "local_risk_trigger": 0.45,
+                "co2_trigger_ppm": 420.0,
+                "sector_target_share": 1.0,
                 "candidate_id": "centralized_threshold_420_slots2",
             },
         },
@@ -68,19 +73,26 @@ def controller_specs():
             "spec": {
                 "kind": "independent_decentralized",
                 "profile": "local_plus_global_pollution",
-                "sector": "Technology", "mitigation_action": "mitigate_balanced",
-                "local_risk_trigger": 0.45, "co2_trigger_ppm": 420.0,
-                "edi_target_multiplier": 1.0, "development_sector": "Technology",
+                "sector": "Technology",
+                "mitigation_action": "mitigate_balanced",
+                "local_risk_trigger": 0.45,
+                "co2_trigger_ppm": 420.0,
+                "edi_target_multiplier": 1.0,
+                "development_sector": "Technology",
             },
         },
         {
             "controller_id": "independent_local_only",
             "kind": "independent_threshold",
             "spec": {
-                "kind": "independent_decentralized", "profile": "local_only",
-                "sector": "Technology", "mitigation_action": "mitigate_balanced",
-                "local_risk_trigger": 0.45, "co2_trigger_ppm": None,
-                "edi_target_multiplier": 1.0, "development_sector": "Technology",
+                "kind": "independent_decentralized",
+                "profile": "local_only",
+                "sector": "Technology",
+                "mitigation_action": "mitigate_balanced",
+                "local_risk_trigger": 0.45,
+                "co2_trigger_ppm": None,
+                "edi_target_multiplier": 1.0,
+                "development_sector": "Technology",
             },
         },
     ]
@@ -118,7 +130,10 @@ def make_overlaid_environment(scenario):
 def run_episode(scenario, controller, seed):
     environment = make_overlaid_environment(scenario)
     observations = environment.reset(seed)
-    environment.feasibility_initial_edi = [row["EDI"] for row in observations]
+    initial_edi = []
+    for row in observations:
+        initial_edi.append(row["EDI"])
+    environment.feasibility_initial_edi = initial_edi
     trace = [base.initial_record(observations)]
     development_counts = [0] * 4
     while True:
@@ -142,33 +157,42 @@ def run_episode(scenario, controller, seed):
         trace, environment.feasibility_initial_edi
     )
     summary["development_actions_by_region"] = development_counts
-    criterion = next(
-        row for row in criteria
-        if row["pollution_tier"] == PRIMARY_CRITERION["pollution_tier"]
-        and row["settling_years"] == PRIMARY_CRITERION["settling_years"]
-        and row["edi_floor_fraction"] == PRIMARY_CRITERION["edi_floor_fraction"]
-    )
+    criterion = None
+    for row in criteria:
+        matches_primary_criterion = (
+            row["pollution_tier"] == PRIMARY_CRITERION["pollution_tier"]
+            and row["settling_years"] == PRIMARY_CRITERION["settling_years"]
+            and row["edi_floor_fraction"] == PRIMARY_CRITERION["edi_floor_fraction"]
+        )
+        if matches_primary_criterion:
+            criterion = row
+            break
+    if criterion is None:
+        raise RuntimeError("Primary sustainability criterion was not evaluated")
     return summary, criterion, trace
 
 
 def serialize(row):
-    return {
-        key: json.dumps(value) if isinstance(value, (dict, list, tuple)) else value
-        for key, value in row.items()
-    }
+    serialized_row = {}
+    for key, value in row.items():
+        if isinstance(value, (dict, list, tuple)):
+            serialized_row[key] = json.dumps(value)
+        else:
+            serialized_row[key] = value
+    return serialized_row
 
 
 def write_rows(path, rows):
     if not rows:
         return
-    with path.open("w", newline="", encoding="utf-8") as handle:
+    with open(path, "w", newline="", encoding="utf-8") as handle:
         writer = csv.DictWriter(handle, fieldnames=list(rows[0]))
         writer.writeheader()
         writer.writerows(rows)
 
 
 def main():
-    OUTPUT.mkdir(parents=True, exist_ok=False)
+    os.makedirs(OUTPUT, exist_ok=False)
     controllers = controller_specs()
     settings = {
         "purpose": "Targeted finite-horizon sensitivity to external emissions and CO2 cleanup capacity",
@@ -193,11 +217,13 @@ def main():
         "limitations": [
             "This finite grid and four deterministic rules cannot prove infeasibility outside the tested scope.",
             "A deterministic no-catastrophe pass does not establish catastrophe resilience.",
-            "Increased cleanup capacity and external-emissions scaling are synthetic feasibility factors, not calibrated interventions.",
+            "Increased cleanup capacity and external-emissions scaling are synthetic feasibility factors, "
+            "not calibrated interventions.",
             "Critical-tier thresholds are sensitivity criteria and are not universal safety standards.",
         ],
     }
-    (OUTPUT / "settings.json").write_text(json.dumps(settings, indent=2), encoding="utf-8")
+    with open(f"{OUTPUT}/settings.json", "w", encoding="utf-8") as handle:
+        json.dump(settings, handle, indent=2)
 
     discovery_rows = []
     selected_by_pathway = {}
@@ -221,10 +247,11 @@ def main():
                     if criterion["joint_finite_horizon_pass"]:
                         pathway_candidates.append((scale, cleanup_fraction))
         if pathway_candidates:
+            # Prefer the highest external-emissions scale, then the least cleanup increase.
             selected_by_pathway[pathway] = sorted(
                 set(pathway_candidates), key=lambda values: (-values[0], values[1])
             )[0]
-    write_rows(OUTPUT / "discovery_sweep.csv", discovery_rows)
+    write_rows(f"{OUTPUT}/discovery_sweep.csv", discovery_rows)
 
     selected_rows = []
     validation_rows = []
@@ -270,9 +297,9 @@ def main():
                             "regional_collapse": record["regional_collapse"][region],
                         })
 
-    write_rows(OUTPUT / "selected_configurations.csv", selected_rows)
-    write_rows(OUTPUT / "validation_episodes.csv", validation_rows)
-    write_rows(OUTPUT / "validation_trajectories.csv", validation_trajectories)
+    write_rows(f"{OUTPUT}/selected_configurations.csv", selected_rows)
+    write_rows(f"{OUTPUT}/validation_episodes.csv", validation_rows)
+    write_rows(f"{OUTPUT}/validation_trajectories.csv", validation_trajectories)
     print(f"Wrote feasibility-oriented sensitivity results to {OUTPUT}")
 
 

@@ -39,6 +39,7 @@ def aggregate_scores(scores, method="noisy_or", weights=None, power=2.0):
     if method == "weighted_additive":
         return sum(weight * value for weight, value in zip(normalized_weights, values))
     if method == "noisy_or":
+        # Combine independent score contributions while keeping the result in [0, 1].
         remaining = 1.0
         if any(weight > 1 for weight in raw_weights):
             raise ValueError("Noisy-OR weights must be in [0, 1]")

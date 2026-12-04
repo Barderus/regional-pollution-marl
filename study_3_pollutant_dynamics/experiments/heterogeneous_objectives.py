@@ -83,6 +83,7 @@ def finance_normalization_scale() -> float:
 def preference_map(rotation: int | None) -> list[str]:
     if rotation is None:
         return ["homogeneous_team_mean"] * len(REGIONS)
+    # Rotate the four distinct preferences across regions to avoid fixing one objective to one region.
     names = list(HETEROGENEOUS_PROFILE_NAMES)
     return [names[(region + rotation) % len(names)] for region in range(len(REGIONS))]
 

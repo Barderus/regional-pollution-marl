@@ -65,6 +65,7 @@ class MAPPOAgent:
         torch = self.torch
         states = [tuple(float(x) for x in observation) for observation in observations]
         separate_critic_observations = critic_observations is not None
+        # Actors keep local inputs while the critic may receive the joint state during training.
         critic_states = states if critic_observations is None else [
             tuple(float(x) for x in observation) for observation in critic_observations]
         if len(critic_states) != self.agent_count or any(len(state) != self.critic_state_size for state in critic_states):
@@ -135,6 +136,7 @@ class MAPPOAgent:
         next_advantage = torch.zeros(self.agent_count, dtype=torch.float32, device=self.device)
         next_value = torch.zeros(self.agent_count, dtype=torch.float32, device=self.device)
         for index in range(time_steps - 1, -1, -1):
+            # A global terminal flag stops every agent's return from crossing an episode boundary.
             continuation = 1.0 - terminal[index]
             delta = rewards[index] + self.discount_factor * next_value * continuation - old_values[index]
             next_advantage = delta + self.discount_factor * self.gae_lambda * continuation * next_advantage
@@ -163,6 +165,7 @@ class MAPPOAgent:
                     adv = normalized_advantages[batch, agent_index]
                     unclipped = ratio * adv
                     clipped = torch.clamp(ratio, 1 - self.clip_ratio, 1 + self.clip_ratio) * adv
+                    # Exclude inactive agents from policy and entropy losses for this step.
                     actor_mask = active[batch, agent_index].float()
                     denominator = actor_mask.sum().clamp_min(1.0)
                     actor_losses.append(-(torch.minimum(unclipped, clipped) * actor_mask).sum() / denominator)

@@ -27,6 +27,7 @@ def resolve_transfers(balances, active, requests, transfer_fractions=DEFAULT_TRA
         raise TypeError("Active flags must be Boolean")
 
     debits = [0.0] * len(cash)
+    # Resolve every request from starting balances before applying any transfer.
     credits = [0.0] * len(cash)
     ledger = []
     for donor, request in enumerate(requests):

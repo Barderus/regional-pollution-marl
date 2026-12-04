@@ -1,8 +1,5 @@
 """Separate IQL initialization experiment from sustainable threshold-policy returns.
 
-Run from repository root:
-    python -u -m study_3_pollutant_dynamics.experiments.threshold_initialization
-
 Each agent's Q table receives Monte Carlo discounted returns for state-action
 pairs visited by the deterministic threshold policy in adverse conditions.
 Action visit counters start at zero so this tests value initialization without

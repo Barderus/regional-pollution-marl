@@ -1,8 +1,5 @@
 """Matched-budget IQL curriculum comparison for Study 3 v2.
 
-Run from repository root:
-    python -u -m study_3_pollutant_dynamics.experiments.curriculum
-
 All experimental outputs go to a new dated folder. Environment dynamics,
 reward, state encoder, action set, learning rate, gamma, epsilon schedule, total
 training episodes, training seeds, and held-out evaluation seeds are shared.

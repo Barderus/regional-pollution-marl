@@ -1,8 +1,4 @@
-"""Interactive terminal entry point for Study 3 RL training and evaluation.
-
-Run from the repository root with:
-python study_3_pollutant_dynamics/run_training.py
-"""
+"""Interactive terminal entry point for Study 3 RL training and evaluation."""
 
 import json
 import os

@@ -164,6 +164,7 @@ def train(algorithm, profile, seed, scales):
             years += 1
         for agent in agents:
             agent.update()
+        # Count complete episodes, so the final episode may exceed the exact budget slightly.
         total_interactions += years
         history.append({
             "algorithm": algorithm, "information_profile": profile, "training_seed": seed,

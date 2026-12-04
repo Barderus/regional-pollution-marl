@@ -1,9 +1,5 @@
 """Controlled IQL learning diagnostics for the frozen Study 3 v2 environment.
 
-Run from repository root:
-  python -u -m study_3_pollutant_dynamics.experiments.controlled_learning --stage deterministic
-  python -u -m study_3_pollutant_dynamics.experiments.controlled_learning --stage train
-
 The deterministic stage must pass before the training stage is run.
 """
 from __future__ import annotations

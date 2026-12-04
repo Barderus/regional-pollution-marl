@@ -59,6 +59,7 @@ def calculate_growth_transition(edi, potential_growth, regional_risk, exposure_m
             raise ValueError("Damage weights must be nonnegative and exposure scores in [0, 1]")
         exponent += weight * score
 
+    # Multiple pollutant exposures compound through the summed damage exponent.
     productivity = max(minimum_productivity, math.exp(-exponent))
     regression = regression_coefficient * max(0.0, regional_risk - regression_threshold) ** 2
     growth_after_damage = float(potential_growth) * productivity - regression - event_edi_loss

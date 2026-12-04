@@ -340,6 +340,7 @@ def train_agents_across_scenarios(environments, action_count, training_seed, che
     scenario_counts = {scenario: 0 for scenario in scenarios}
 
     for episode in range(1, max(checkpoint_set) + 1):
+        # The same regional agents carry their learned values across sampled scenarios.
         scenario = seed_generator.choice(scenarios)
         scenario_counts[scenario] += 1
         episode_seed = seed_generator.randrange(1_000_000)

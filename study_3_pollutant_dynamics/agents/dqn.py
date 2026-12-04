@@ -122,6 +122,7 @@ class DQNAgent:
             next_states.append(experience[3])
             terminals.append(experience[4])
             mask = experience[5]
+            # Terminal rows do not use this mask, but still need a valid max operation.
             next_action_masks.append(tuple([True] * self.action_count) if mask is None or experience[4] else mask)
 
         state_tensor = self.torch.tensor(states, dtype=self.torch.float32, device=self.device)
@@ -133,6 +134,7 @@ class DQNAgent:
         predicted_values = self.policy_network(state_tensor).gather(1, action_tensor).squeeze(1)
 
         with self.torch.no_grad():
+            # The target network supplies a slowly changing bootstrap estimate.
             next_action_values = self.target_network(next_state_tensor).masked_fill(~next_action_mask_tensor, -self.torch.inf)
             next_values = next_action_values.max(dim=1).values
             target_values = reward_tensor + self.discount_factor * next_values * (1 - terminal_tensor)

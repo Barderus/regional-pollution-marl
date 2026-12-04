@@ -2,7 +2,7 @@
 from __future__ import annotations
 
 import argparse
-import csv
+from study_3_pollutant_dynamics.analysis.common import read_csv_rows
 import json
 import math
 from pathlib import Path
@@ -15,12 +15,11 @@ MATCHED_FIELDS = ("EDI", "currency", "regional_risk", "global_risk", "PM2.5_ug_m
 
 def load_reference_rows(path):
     references = {}
-    with path.open(newline="", encoding="utf-8") as handle:
-        for row in csv.DictReader(handle):
-            if (row["scenario_family"] == "external_CO2" and row["scenario"] == "adverse"
-                    and row["evaluation_seed"] == "100011" and row["training_seed"] == "11"):
-                key = (row["algorithm"], row["reward_mode"], int(row["year"]), row["region"])
-                references[key] = row
+    for row in read_csv_rows(path):
+        if (row["scenario_family"] == "external_CO2" and row["scenario"] == "adverse"
+                and row["evaluation_seed"] == "100011" and row["training_seed"] == "11"):
+            key = (row["algorithm"], row["reward_mode"], int(row["year"]), row["region"])
+            references[key] = row
     return references
 
 
@@ -90,7 +89,7 @@ def main():
                         help="Prior saved robustness run used for exact checkpoint frame comparison.")
     args = parser.parse_args()
     manifest = json.loads((ROOT / "data" / "manifest.json").read_text(encoding="utf-8"))
-    references = load_reference_rows(args.robustness_results / "learned_trajectories.csv")
+    references = load_reference_rows(args.robustness_results / "learned_trajectories.csv.gz")
     total_frames = compared_frames = 0
     for item in manifest["episodes"]:
         path = ROOT / "data" / item["file"]

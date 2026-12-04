@@ -1,8 +1,5 @@
 """Deterministic reward-scale and action-marginal audit; no agent training.
 
-Run from the repository root:
-    python -u -m study_3_pollutant_dynamics.experiments.reward_scaling_audit
-
 The script changes no production reward function or environmental dynamics.
 Candidate reward equations are applied offline to existing transition fields.
 Counterfactual one-step actions are branched from identical deep-copied states.

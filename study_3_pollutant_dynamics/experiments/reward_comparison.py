@@ -1,7 +1,7 @@
 """Reproducible IQL/IDQN comparison for local, global, and mixed rewards.
 
-Run from the repository root. Writes each run into a fresh dated results folder;
-never overwrites earlier Study 3 results.
+Each run writes to a fresh dated results folder and never overwrites earlier
+Study 3 results.
 """
 
 from __future__ import annotations

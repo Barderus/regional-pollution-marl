@@ -29,6 +29,7 @@ def pm25_exposure(baseline_exposure_ug_m3, emission_change_tons, transfer_ug_m3_
 
 
 def co2_remaining_fraction(age_years):
+    # Each cohort decays across response timescales, including a persistent fraction.
     remaining_fraction = 0.0
 
     for coefficient, time_constant in CO2_RESPONSE_COMPONENTS:
@@ -69,11 +70,13 @@ def nitrate_annual_step(stock_kg_n, annual_discharge_m3, water_volume_m3, annual
         denitrified_kg_n = 0.0
     else:
         decay_fraction = math.exp(-total_loss_rate_per_year)
+        # These terms integrate constant annual input and stock loss over one full year.
         one_minus_decay = -math.expm1(-total_loss_rate_per_year)
         average_response = one_minus_decay / total_loss_rate_per_year
         next_stock_kg_n = (stock_kg_n * decay_fraction
                            + annual_input_kg_n * average_response)
         if total_loss_rate_per_year < 1e-4:
+            # Use a series near zero to avoid cancellation in the input response term.
             rate = total_loss_rate_per_year
             input_response = (rate / 2 - rate ** 2 / 6 + rate ** 3 / 24
                               - rate ** 4 / 120 + rate ** 5 / 720)

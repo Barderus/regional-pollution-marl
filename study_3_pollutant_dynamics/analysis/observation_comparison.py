@@ -41,6 +41,7 @@ def project_observation_features(environment, region_index, year, variant):
         return {"project_status": int(active_flag) + 2 * int(pending_flag)}
 
     if variant == "project_timing_income":
+        # Encode the nearest activation or expiry window rather than raw project dates.
         if active and pending:
             timing = 5
         elif pending:

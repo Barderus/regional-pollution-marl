@@ -1,6 +1,0 @@
-disruption,economic_or_activity_change,pollutant,emission_change,duration,source_url,interpretation
-US COVID-19 economic shock 2020,major temporary economic disruption,GHG,−10.3% US total emissions estimate,annual 2020 vs 2019,https://rhg.com/research/preliminary-us-emissions-2020/,"Independent preliminary estimate; rebound followed, not permanent collapse"
-US COVID-19 / energy shock 2020,mobility and activity curtailed,CO2,>−10%; almost −500 Mt CO2,annual 2020,https://www.iea.org/articles/global-energy-review-co2-emissions-in-2020,Observed/estimated reduction; emissions resumed with activity
-US COVID perturbation study,pandemic restrictions vs BAU,primary PM2.5,less than 2% annual emissions reduction,Apr 2020–Mar 2021,https://academic.oup.com/pnasnexus/article/3/1/pgad483/7504809,PM2.5 can decline far less than CO2; emissions vs concentration distinction
-US COVID perturbation study,pandemic restrictions vs BAU,ozone/PM precursors,annual emissions down 10–15%,Apr 2020–Mar 2021,https://academic.oup.com/pnasnexus/article/3/1/pgad483/7504809,Co-pollutants outside Study 3; not direct PM mass change
-Abandoned industrial/legacy contamination,reduced active production,Lead/Nitrate stocks,no general retained emission factor,years to decades,https://www.epa.gov/superfund,Separate legacy stock/remediation from current emissions; calibrate site-specific

@@ -1,7 +1,0 @@
-hazard,affected_variable,unit,low,reference,high,duration_or_scale,evidence_basis,classification
-All mitigation hazards,avoided losses per mitigation dollar,BCR,1,6,13,portfolio horizon / present value,FEMA/NIBS mitigation evidence; 1:1 threshold to 13:1 WUI/retrofit/code portfolio values,Empirical portfolio range; not one-event damage multiplier
-Wildfire preparedness,predicted structure loss reduction,percent,,69.1,,annual scenario,USFS study: combined landscape + HIZ treatment,Empirical modeled scenario
-COVID-like activity disruption,US GHG emission change,percent,-10.3,-10.3,-10.3,one annual step,Rhodium 2020 estimate,Empirical estimated analog; not natural catastrophe
-COVID-like activity disruption,US primary PM2.5 emissions change,percent,-2,,0,Apr 2020–Mar 2021,PNAS Nexus estimate: under 2% reduction vs BAU,Empirical estimate; stress analog
-Any natural hazard,regional GDP shock,percent,,,,direct and recovery period,No single transferable rate; event footprint/local output needed,Calibration required
-Volcano / tsunami / earthquake / flood / drought / hurricane / winter storm,Study 3 pollutant-specific event shock,pollutant-specific units,,,,event-specific,No nationwide uniform emission/stock change supported,Calibration required

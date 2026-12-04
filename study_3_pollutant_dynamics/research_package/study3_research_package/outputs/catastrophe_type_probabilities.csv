@@ -1,7 +1,0 @@
-hazard,unique_qualifying_national_episodes,conditional_probability_among_six_NOAA_types,basis
-Drought,68,0.019440,Normalized unique episode IDs; episode qualifies if any state-region meets rule
-Flood,1233,0.352487,Normalized unique episode IDs; episode qualifies if any state-region meets rule
-Hurricane,146,0.041738,Normalized unique episode IDs; episode qualifies if any state-region meets rule
-Tornado,468,0.133791,Normalized unique episode IDs; episode qualifies if any state-region meets rule
-Wildfire,163,0.046598,Normalized unique episode IDs; episode qualifies if any state-region meets rule
-Winter storm,1420,0.405946,Normalized unique episode IDs; episode qualifies if any state-region meets rule
